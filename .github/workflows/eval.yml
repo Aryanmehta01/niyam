@@ -74,7 +74,7 @@ jobs:
             echo "No seed corpus at \`$SEED\`; skipped. Create one with \`make seed-dump\`." >> "$GITHUB_STEP_SUMMARY"
           fi
 
-      - uses: astral-sh/setup-uv@v10
+      - uses: astral-sh/setup-uv@v10.4.2
         if: steps.seed.outputs.found == 'true'
         with:
           version: "0.13.12"
