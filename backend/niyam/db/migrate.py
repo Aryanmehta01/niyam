@@ -1,4 +1,5 @@
 """Apply schema.sql. Usage: uv run python -m niyam.db.migrate"""
+
 from __future__ import annotations
 
 from pathlib import Path

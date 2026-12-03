@@ -1,4 +1,5 @@
 """Plain data shapes shared by ingest, retrieval and evals. Shared: owned by the manager."""
+
 from __future__ import annotations
 
 from dataclasses import dataclass, field

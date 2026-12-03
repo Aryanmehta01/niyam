@@ -1,4 +1,5 @@
 """Async connection pool with pgvector types registered. Shared: owned by the manager."""
+
 from __future__ import annotations
 
 from psycopg import AsyncConnection

@@ -1,4 +1,5 @@
 """Settings, read once from the environment / .env. Shared: owned by the manager."""
+
 from __future__ import annotations
 
 from functools import lru_cache
@@ -16,7 +17,10 @@ RETRIEVAL_CONFIGS: tuple[RetrievalConfig, ...] = ("dense", "bm25", "hybrid", "hy
 
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(
-        env_file=(REPO_ROOT / ".env", ".env"), env_file_encoding="utf-8", extra="ignore"
+        env_file=(REPO_ROOT / ".env", ".env"),
+        env_file_encoding="utf-8",
+        extra="ignore",
+        env_ignore_empty=True,
     )
 
     database_url: str = "postgresql://localhost:5432/niyam"
@@ -38,8 +42,12 @@ class Settings(BaseSettings):
     arm_top_k: int = 50  # candidates taken from each of bm25 / dense
     rrf_k: int = 60
     rerank_top_n: int = 30  # fused candidates passed to the cross-encoder
+    context_twin_cap: int = (
+        2  # max near-identical chunks from different documents in the answer context; 0 disables
+    )
     context_top_k: int = 8
-    max_chunks_per_document: int = 3
+    # 5 since eval v1: long Directions often hold the top 5+ hits, and a cap of 3 pushed the gold passage out of the context
+    max_chunks_per_document: int = 5
     abstain_threshold: float | None = None  # None = use the calibrated value shipped with the eval run
 
     cors_origins: str = "http://localhost:3000"

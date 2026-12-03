@@ -61,9 +61,11 @@ ignore = ["E501"]
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
 testpaths = ["tests"]
 markers = ["db: needs a running Postgres with pgvector", "llm: calls a real LLM"]
 
 [tool.mypy]
+cache_dir = ".mypy_cache.nosync"
 python_version = "3.12"
 ignore_missing_imports = true
