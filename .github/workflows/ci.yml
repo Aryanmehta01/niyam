@@ -1,0 +1,187 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PGVECTOR_IMAGE: pgvector/pgvector:0.8.7-pg18-trixie@sha256:ab49524d18df7200b74ac9a475e1db6297fc1eb57da4c214c63d10ecc4b754fa
+  EMBEDDING_MODEL: BAAI/bge-small-en-v1.5
+  RERANKER_MODEL: Xenova/ms-marco-MiniLM-L-6-v2
+
+jobs:
+  backend:
+    name: backend (ruff, mypy, pytest)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    services:
+      postgres:
+        # Keep in sync with docker-compose.yml (service containers cannot read workflow env).
+        image: pgvector/pgvector:0.8.7-pg18-trixie@sha256:ab49524d18df7200b74ac9a475e1db6297fc1eb57da4c214c63d10ecc4b754fa
+        env:
+          POSTGRES_USER: niyam
+          POSTGRES_PASSWORD: niyam
+          POSTGRES_DB: niyam
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U niyam -d niyam"
+          --health-interval 5s --health-timeout 5s --health-retries 20
+    env:
+      DATABASE_URL: postgresql://niyam:niyam@localhost:5432/niyam
+      LLM_PROVIDER: fake
+      FASTEMBED_CACHE_PATH: ${{ github.workspace }}/.cache/fastembed
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: astral-sh/setup-uv@v10
+        with:
+          version: "0.13.12"
+          python-version: "3.12"
+          enable-cache: true
+          cache-dependency-glob: backend/uv.lock
+
+      - name: Install (from the lock, all extras + dev group)
+        run: uv sync --locked --all-extras
+
+      - name: Cache fastembed models
+        uses: actions/cache@v6
+        with:
+          path: .cache/fastembed
+          key: fastembed-${{ env.EMBEDDING_MODEL }}-${{ env.RERANKER_MODEL }}-${{ hashFiles('backend/uv.lock') }}
+
+      - name: ruff check
+        run: uv run --locked ruff check --output-format=github .
+
+      - name: ruff format --check
+        run: uv run --locked ruff format --check .
+
+      - name: mypy (lenient config in pyproject.toml)
+        run: uv run --locked mypy niyam
+
+      - name: Apply schema
+        run: uv run --locked python -m niyam.db.migrate
+
+      - name: pytest (skip tests marked llm)
+        run: uv run --locked pytest -m "not llm" -ra --junitxml=pytest-report.xml
+
+      - name: Upload test report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: pytest-report
+          path: backend/pytest-report.xml
+          if-no-files-found: ignore
+          retention-days: 7
+
+  web:
+    name: web (lint, typecheck, build)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: web
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+      NEXT_PUBLIC_API_BASE: http://localhost:8000
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - run: npm ci
+      - run: npm run lint
+      - name: typecheck
+        run: npm run typecheck
+      - run: npm run build
+
+  images:
+    name: image (${{ matrix.name }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: api
+            context: .
+            file: backend/Dockerfile
+          - name: web
+            context: web
+            file: web/Dockerfile
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: docker/setup-buildx-action@v4
+
+      - name: Build (no push)
+        uses: docker/build-push-action@v7
+        with:
+          context: ${{ matrix.context }}
+          file: ${{ matrix.file }}
+          push: false
+          load: true
+          tags: niyam-${{ matrix.name }}:ci
+          build-args: |
+            NEXT_PUBLIC_API_BASE=http://localhost:8000
+          cache-from: type=gha,scope=${{ matrix.name }}
+          cache-to: type=gha,scope=${{ matrix.name }},mode=max
+          provenance: false
+
+      - name: Image facts
+        run: |
+          docker image inspect niyam-${{ matrix.name }}:ci --format 'size={{.Size}} user={{.Config.User}}'
+          test "$(docker image inspect niyam-${{ matrix.name }}:ci --format '{{.Config.User}}')" != "" \
+            || { echo "::error::image runs as root"; exit 1; }
+
+      # The api image is booted against a real pgvector and checked with scripts/smoke.sh.
+      # With a committed seed corpus (evals/seed/mini_corpus.dump) the full health/search/ask
+      # contract runs (LLM_PROVIDER=fake, so abstaining is acceptable); otherwise health only.
+      - name: Boot api image and smoke-test
+        if: matrix.name == 'api'
+        run: |
+          set -euo pipefail
+          docker run -d --name db -e POSTGRES_USER=niyam -e POSTGRES_PASSWORD=niyam -e POSTGRES_DB=niyam \
+            -p 5432:5432 "$PGVECTOR_IMAGE"
+          for _ in $(seq 1 60); do docker exec db pg_isready -U niyam -d niyam -h 127.0.0.1 && break; sleep 1; done
+          envs=(-e DATABASE_URL=postgresql://niyam:niyam@127.0.0.1:5432/niyam -e LLM_PROVIDER=fake -e NIYAM_ONNX_THREADS=2)
+          docker run --rm --network host "${envs[@]}" niyam-api:ci python -m niyam.db.migrate
+          allow_empty=1
+          if [ -f evals/seed/mini_corpus.dump ]; then
+            docker exec -i db pg_restore -U niyam -d niyam --data-only --no-owner --no-acl < evals/seed/mini_corpus.dump
+            allow_empty=0
+          fi
+          docker run -d --name api --network host "${envs[@]}" niyam-api:ci
+          for _ in $(seq 1 90); do
+            [ "$(docker inspect -f '{{.State.Health.Status}}' api)" = healthy ] && break
+            [ "$(docker inspect -f '{{.State.Running}}' api)" = true ] || break
+            sleep 2
+          done
+          docker logs api 2>&1 | tail -n 60
+          SMOKE_ALLOW_EMPTY=$allow_empty scripts/smoke.sh http://127.0.0.1:8000
+          docker stats --no-stream api db
+
+      - name: Container logs on failure
+        if: failure() && matrix.name == 'api'
+        run: docker logs api 2>&1 | tail -n 200 || true

@@ -1,0 +1,137 @@
+name: Eval (seed corpus, not headline)
+
+# Manually triggered. Restores the committed seed corpus (evals/seed/mini_corpus.dump: every
+# golden-set document plus ~60 deterministic distractors, see evals/seed/manifest.json and
+# scripts/build_seed.sh) into a pgvector service container, lints the golden set against it and
+# runs the retrieval ablation. Results are uploaded as an artifact and summarised on the run page,
+# labelled "seed corpus, not headline": they are NOT committed and are NOT the headline numbers
+# (those come from the full corpus via `make eval` and live in evals/runs/).
+
+on:
+  workflow_dispatch:
+    inputs:
+      configs:
+        description: Retrieval configs (comma-separated)
+        default: dense,bm25,hybrid,hybrid_rerank
+        type: string
+      seed:
+        description: pg_dump (custom format, data-only documents+chunks) to restore
+        default: evals/seed/mini_corpus.dump
+        type: string
+      answers:
+        description: Also evaluate answers (calls Gemini; needs the GEMINI_API_KEY secret; slow on free tier)
+        default: false
+        type: boolean
+      label:
+        description: Run label
+        default: seed-not-headline
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eval-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  ablation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    services:
+      postgres:
+        image: pgvector/pgvector:0.8.7-pg18-trixie@sha256:ab49524d18df7200b74ac9a475e1db6297fc1eb57da4c214c63d10ecc4b754fa
+        env:
+          POSTGRES_USER: niyam
+          POSTGRES_PASSWORD: niyam
+          POSTGRES_DB: niyam
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U niyam -d niyam"
+          --health-interval 5s --health-timeout 5s --health-retries 20
+    env:
+      DATABASE_URL: postgresql://niyam:niyam@localhost:5432/niyam
+      LLM_PROVIDER: ${{ inputs.answers && 'gemini' || 'fake' }}
+      GEMINI_API_KEY: ${{ inputs.answers && secrets.GEMINI_API_KEY || '' }}
+      FASTEMBED_CACHE_PATH: ${{ github.workspace }}/.cache/fastembed
+      SEED: ${{ inputs.seed }}
+      CONFIGS: ${{ inputs.configs }}
+      LABEL: ${{ inputs.label }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Check for a seed corpus
+        id: seed
+        run: |
+          if [ -f "$SEED" ]; then
+            echo "found=true" >> "$GITHUB_OUTPUT"
+            ls -lh "$SEED"
+          else
+            echo "found=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::No seed corpus at $SEED; nothing to evaluate. Create one with 'make seed-dump'."
+            echo "No seed corpus at \`$SEED\`; skipped. Create one with \`make seed-dump\`." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - uses: astral-sh/setup-uv@v10
+        if: steps.seed.outputs.found == 'true'
+        with:
+          version: "0.13.12"
+          python-version: "3.12"
+          enable-cache: true
+          cache-dependency-glob: backend/uv.lock
+
+      - name: Cache fastembed models
+        if: steps.seed.outputs.found == 'true'
+        uses: actions/cache@v6
+        with:
+          path: .cache/fastembed
+          key: fastembed-${{ hashFiles('backend/uv.lock') }}
+
+      - name: Install, migrate, restore seed
+        if: steps.seed.outputs.found == 'true'
+        working-directory: backend
+        run: |
+          set -euo pipefail
+          uv sync --locked --all-extras
+          uv run --locked python -m niyam.db.migrate
+          # Restore with the server's own pg_restore (the runner's client is older than PG 18).
+          docker exec -i "${{ job.services.postgres.id }}" \
+            pg_restore -U niyam -d niyam --data-only --no-owner --no-acl < "../$SEED"
+          docker exec "${{ job.services.postgres.id }}" \
+            psql -U niyam -d niyam -Atc \
+            "select 'documents', count(*) from documents union all select 'chunks', count(*) from chunks"
+
+      - name: Run ablation
+        if: steps.seed.outputs.found == 'true'
+        working-directory: backend
+        run: |
+          set -euo pipefail
+          uv run --locked python -m niyam.evals lint
+          args=(--configs "$CONFIGS" --label "$LABEL" --out-dir "$RUNNER_TEMP/seed-runs")
+          if [ "${{ inputs.answers }}" = "true" ]; then args+=(--answers); fi
+          uv run --locked python -m niyam.evals run "${args[@]}"
+
+      - name: Summarise
+        if: steps.seed.outputs.found == 'true'
+        run: |
+          counts="$(python3 -c 'import json; m = json.load(open("evals/seed/manifest.json")); print(m["documents"], "documents,", m["chunks"], "chunks")' || echo "see evals/seed/manifest.json")"
+          {
+            echo "## Seed corpus, not headline"
+            echo
+            echo "Measured on \`$SEED\` ($counts: every golden-set document plus deterministic distractors)."
+            echo "These numbers are much easier than the full corpus (far fewer distractors) and are for catching"
+            echo "retrieval regressions only. Headline numbers: evals/runs/ (full corpus, \`make eval\`)."
+            echo
+            for f in "$RUNNER_TEMP"/seed-runs/*"$LABEL"*.md; do [ -f "$f" ] && cat "$f"; done
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload run
+        if: steps.seed.outputs.found == 'true'
+        uses: actions/upload-artifact@v7
+        with:
+          name: eval-${{ inputs.label }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/seed-runs/
+          if-no-files-found: error
+          retention-days: 30
