@@ -1,0 +1,60 @@
+{
+  "packet_id": "p047",
+  "stratum": {
+    "source_type": "faq",
+    "department": "Internal Debt Management Department",
+    "year": "<=2015",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "faq-70",
+    "title": "The Government Securities Act, 2006 and The Government Securities Regulations, 2007",
+    "source_type": "faq",
+    "department": "Internal Debt Management Department",
+    "issued_on": "2012-07-09",
+    "url": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=70",
+    "reference_no": null
+  },
+  "chunk": {
+    "id": 1213,
+    "ordinal": 24,
+    "heading_path": [
+      "23. Can the payment of a Government security be made to minor or insane person?"
+    ],
+    "section_no": null,
+    "token_count": 143,
+    "text": "23. Can the payment of a Government security be made to minor or insane person?\n\nNo. If a Government security is held on behalf of a minor, the payment for the same may be made to the father or mother of such minor and in case neither parent is alive then the payment is made to a person entitled, as per law, to take care of the property of the minor. However, if a Government security, whose principal value does not exceed Rupees One lakh, belongs to a minor or person who is insane and incapable of managing his affairs, RBI may make a vesting order in terms of Regulation 17 of the GS Regulations in favour of a person to represent the minor or insane person."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 1212,
+      "heading_path": [
+        "22. Can a Government securities holder choose to nominate and donate the proceeds of investment to institutions, trusts, etc.?"
+      ],
+      "text": "22. Can a Government securities holder choose to nominate and donate the proceeds of investment to institutions, trusts, etc.?\n\nYes. One can donate the proceeds of his/her investments in Government securities to institution/trust by naming such institution/trust as their nominee subject to the condition that such institution/trust shall be eligible to invest in the particular loan as per the specific Government Loan Notification."
+    },
+    "next": {
+      "chunk_id": 1214,
+      "heading_path": [
+        "24. Whether duplicate Government security can be issued in lieu of a Government security that has been lost, stolen or destroyed, or has been defaced or mutilated?"
+      ],
+      "text": "24. Whether duplicate Government security can be issued in lieu of a Government security that has been lost, stolen or destroyed, or has been defaced or mutilated?\n\nYes. A duplicate Government security may be issued if the holding was in the form of SC and GPN. However, no duplicate Government security will be issued for Bearer Bonds/Prize Bonds. Further, no duplicate Government security will be issued in case of matured loans and the redemption proceeds will be paid to the investor after following the procedure for issuing duplicate Government security."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "faq-70",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p047"
+  }
+}

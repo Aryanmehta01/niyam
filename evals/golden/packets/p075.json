@@ -1,0 +1,63 @@
+{
+  "packet_id": "p075",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Supervision",
+    "year": "2023+",
+    "depth": "2"
+  },
+  "document": {
+    "id": "md-13640",
+    "title": "Reserve Bank of India (Commercial Banks - Internal Audit Function) Directions, 2026",
+    "source_type": "master_direction",
+    "department": "Department of Supervision",
+    "issued_on": "2026-07-31",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13640",
+    "reference_no": "RBI/DoS/2026-27/413; DoS.CO.PPG.7/11.01.005/2026-27"
+  },
+  "chunk": {
+    "id": 18733,
+    "ordinal": 6,
+    "heading_path": [
+      "Chapter III - Risk-Based Internal Audit Framework",
+      "C. Risk Assessment"
+    ],
+    "section_no": "16",
+    "token_count": 316,
+    "text": "16. The risk assessment should, as an independent activity, cover risks at various levels (corporate and branch; the portfolio and individual transactions, etc.) as also the processes in place to identify, measure, monitor, and control the risks.\n\n17. The Board - approved risk assessment methodology shall, inter alia, include the following:\n\n(1) Identification of inherent business risks in various activities undertaken by the bank.\n\n(2) Evaluation of the effectiveness of the control systems for monitoring the inherent risks of the business activities (‘Control risk’).\n\n(3) Drawing up a risk-matrix for considering both the factors viz., inherent business risks and control risks. An illustrative risk-matrix and guidance are given as a box item below:\n\n[image not reproduced]\n\nInherent business risks indicate the intrinsic risk in a particular area / activity of the bank and could be grouped into low, medium and high categories depending on the severity of risk.\n\nControl risks arise out of inadequate control systems, deficiencies / gaps and / or likely failures in the existing control processes. The control risks could also be classified into low, medium, and high categories.\n\nIn the overall risk assessment both the inherent business risks and control risks should be factored in. The overall risk assessment as reflected in each cell of the risk matrix is explained below:\n\nA - High Risk: Although the control risk is low, this is a High Risk area due to high inherent business risks.\n\nB - Very High Risk: The high inherent business risk coupled with medium control risk makes this a Very High Risk area."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 18732,
+      "heading_path": [
+        "Chapter III - Risk-Based Internal Audit Framework",
+        "B. Functional Independence"
+      ],
+      "text": "13. The bank shall distinguish between the functions of the Risk Management Department and the role of RBIA. While the Risk Management Department focuses on areas such as identification, monitoring and measurement of risks, development of policies and procedures, and use of risk management models, RBIA shall undertake an independent risk assessment solely for the purpose of formulating the risk-based audit plan keeping in view the inherent business risks of an activity / location and the effectiveness of the control systems for monitoring the inherent risks of the business activity. While formulating the audit plan, every activity / location of the bank, including the Risk Management function, shall be subjected to risk assessment by the RBIA.\n\n14. The bank shall provide appropriate resources and staff to the IAD to achieve its objectives under the RBIA system. Requisite professional competence, knowledge, and experience of each internal auditor are essential for the effectiveness of a bank's Internal Audit function. They should also be trained periodically to enable them to understand the bank’s business activities, operating procedures, risk management and control systems, and Management Information System (MIS). The desired areas of knowledge and experience may include banking operations, accounting, information technology, data analytics, and forensic investigation, among others. The bank shall ensure that its Internal Audit function has the requisite skills to audit all areas of the bank.\n\n15. The bank shall not link the remuneration of Internal Audit staff to the financial performance of the business lines for which they exercise audit responsibilities. The bank shall structure the remuneration policy in a way that it avoids creating conflict of interest and compromising audit’s independence and objectivity."
+    },
+    "next": {
+      "chunk_id": 18734,
+      "heading_path": [
+        "Chapter III - Risk-Based Internal Audit Framework",
+        "C. Risk Assessment"
+      ],
+      "text": "The high inherent business risk coupled with medium control risk makes this a Very High Risk area.\n\nC - Extremely High Risk: Both the inherent business risk and control risk are high which makes this an Extremely High Risk area. This area would require immediate audit attention, maximum allocation of audit resources besides ongoing monitoring by the bank’s top management.\n\nD - Medium Risk: Although the control risk is low, this is a Medium Risk area due to medium inherent business risks.\n\nE - High Risk: Although the inherent business risk is medium, this is a High Risk area because of control risk also being medium.\n\nF - Very High Risk: Although the inherent business risk is medium, this is a Very High Risk area due to high control risk.\n\nG - Low Risk: Both the inherent business risk and control risk are low.\n\nH - Medium Risk: The inherent business risk is low, and the control risk is medium.\n\nI - High Risk: Although the inherent business risk is low, due to high control risk this becomes a High Risk area.\n\nThe bank should also analyse the inherent business risks and control risks with a view to assess whether these are showing a stable, increasing or decreasing trend. Illustratively, if an area falls within cell ‘B’ or ‘F’ of the Risk Matrix and the risks are showing an increasing trend, this will also require immediate audit attention, maximum allocation of audit resources besides ongoing monitoring by the bank’s top management (as applicable for cell ‘C’). The Risk Matrix shall be prepared for each business activity / location."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13640",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p075"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "packet_id": "p119",
+  "stratum": {
+    "source_type": "faq",
+    "department": "Foreign Exchange Department",
+    "year": "2023+",
+    "depth": "2"
+  },
+  "document": {
+    "id": "faq-176",
+    "title": "Foreign Liabilities and Assets Information Reporting (FLAIR) – Online Web Based Reporting System",
+    "source_type": "faq",
+    "department": "Foreign Exchange Department",
+    "issued_on": "2026-03-25",
+    "url": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=176",
+    "reference_no": null
+  },
+  "chunk": {
+    "id": 3075,
+    "ordinal": 22,
+    "heading_path": [
+      "FAQs Related to “FLA User Registration Form”",
+      "Q 19. What is the procedure to change the details of Authorized Person for FLA return submission?"
+    ],
+    "section_no": null,
+    "token_count": 99,
+    "text": "Q 19. What is the procedure to change the details of Authorized Person for FLA return submission?\n\nAns: Entity needs to send a request mail to RBI (flareturn@rbi.org.in) for deactivating the user, mentioning the entity Name, User Name and entity CIN/LLPIN/UIN in the mail. FLA support team will take necessary action regarding this. Once the account is deactivated, you can re-register as a new user."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 3074,
+      "heading_path": [
+        "FAQs Related to “FLA User Registration Form”",
+        "Q 18. I entered the wrong password several (5) times and now I cannot login the FLA webpage, what should I do?"
+      ],
+      "text": "Q 18. I entered the wrong password several (5) times and now I cannot login the FLA webpage, what should I do?\n\nAns: In case you enter the wrong password several (5) times, then you will receive the message “Your account is locked. Please retry after 15 minutes”. You need to wait for 15 minutes and then retry logging into the portal. If you are still unable to login, click ‘Forgot Password’ Menu available on the screen. Enter the details i.e., username, authorized person’s email ID and valid captcha code (Captcha is case-sensitive). Default password will be generated and same will be forwarded to the authorized person’s email ID. User should change the default password by logging into the portal after password reset. If user is unable to reset password, then he/she can mail to RBI at flareturn@rbi.org.in."
+    },
+    "next": {
+      "chunk_id": 3076,
+      "heading_path": [
+        "FAQs Related to “FLA User Registration Form”",
+        "Q 20. If an entity has forgotten their username and password, should they re-register on the portal?"
+      ],
+      "text": "Q 20. If an entity has forgotten their username and password, should they re-register on the portal?\n\nAns: No, the entity should raise their issue by sending an email to RBI (flareturn@rbi.org.in) mentioning the Company Name and Company CIN/LLPIN/UIN in that mail. FLA support team will provide the company with their username and authorized person’s email id which was used at the time of registration. They can reset the password thereafter."
+    }
+  },
+  "suggested_types": [
+    "procedural",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "faq-176",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p119"
+  }
+}

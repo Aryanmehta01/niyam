@@ -1,0 +1,61 @@
+{
+  "packet_id": "p017",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Financial Markets Regulation Department",
+    "year": "2023+",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "md-13343",
+    "title": "Master Direction - Reserve Bank of India (Unique Identifiers in Financial Markets) Directions, 2026",
+    "source_type": "master_direction",
+    "department": "Financial Markets Regulation Department",
+    "issued_on": "2026-03-27",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13343",
+    "reference_no": "RBI/FMRD/2025-26/392; FMRD.MIOD.No.9/11.01.057/2025-26"
+  },
+  "chunk": {
+    "id": 16818,
+    "ordinal": 4,
+    "heading_path": [
+      "Section – B: Unique Transaction Identifier"
+    ],
+    "section_no": "6",
+    "token_count": 284,
+    "text": "6. UTI is a unique identifier assigned to an OTC derivative transaction. It has been conceived as one of the key data elements identified globally for reporting OTC derivative transactions with a view to enable policy makers to obtain a comprehensive view of the OTC derivatives market.\n\n7. Scope of UTI\n\n(1) UTI shall be applicable to all OTC derivative transactions undertaken in terms of the following directions (hereinafter “Governing Directions”):\n\n(a) Foreign Exchange Management (Foreign Exchange Derivative Contracts) Regulations, 2000 (Notification no. FEMA.25/RB-2000 dated May 3, 2000) and Master Direction – Risk Management and Inter-Bank Dealings (Notification no. FMRD Master Direction No. 1/2016-17 dated July 05, 2016), as amended from time to time.\n\n(b) Master Direction – Reserve Bank of India (Rupee Interest Rate Derivatives) Directions, 2025 (Notification no. FMRD.DIRD.No.06/14.03.046/2025-26 dated December 09, 2025), as amended from time to time;\n\n(c) Reserve Bank of India (Forward Contracts in Government Securities) Directions, 2025 (Notification no. FMRD.DIRD.17/14.03.042/2024-25 dated February 21, 2025), as amended from time to time."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 16817,
+      "heading_path": [
+        "Section – A: Legal Entity Identifier",
+        "5. Framework for implementation of LEI"
+      ],
+      "text": "(3) Entities involved in / responsible for executing transactions, reporting or for depository functions in the markets regulated by the Reserve Bank shall capture the LEI code of the transacting participants in their systems.\n\n(4) Entities without an LEI code shall not be eligible to undertake transactions in the financial markets regulated by the Reserve Bank. Entities shall ensure that their LEI code is considered current under the rules of the global LEI system and has not lapsed."
+    },
+    "next": {
+      "chunk_id": 16819,
+      "heading_path": [
+        "Section – B: Unique Transaction Identifier"
+      ],
+      "text": "FMRD.DIRD.17/14.03.042/2024-25 dated February 21, 2025), as amended from time to time.\n\n(d) Master Direction – Reserve Bank of India (Credit Derivatives) Directions, 2022 (Notification no. FMRD.DIRD.11/14.03.004/2021-22 dated February 10, 2022), as amended from time to time.\n\n(e) Any other Direction(s), as may be specified by the Reserve Bank.\n\n8. Framework for implementation of UTI\n\n(1) UTI shall be generated / reported for all transactions in OTC derivatives market undertaken in terms of the Governing Directions. The directions shall be applicable to OTC derivative transactions entered into on or after the date the directions come into effect.\n\n(2) UTI shall be generated in accordance with the UTI Technical Guidance issued by the Committee on Payments and Market Infrastructures (CPMI) - International Organisation of Securities Commissions (IOSCO) in February 2017. It shall have a maximum of 52 characters comprising the LEI of the generating entity followed by a unique identifier and shall be unique to a derivative transaction throughout its lifecycle."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13343",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p017"
+  }
+}

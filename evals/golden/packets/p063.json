@@ -1,0 +1,66 @@
+{
+  "packet_id": "p063",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Regulation",
+    "year": "2023+",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "md-13005",
+    "title": "Reserve Bank of India (Rural Co-operative Banks – Cash Reserve Ratio and Statutory Liquidity Ratio) Directions, 2025",
+    "source_type": "master_direction",
+    "department": "Department of Regulation",
+    "issued_on": "2025-11-28",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13005",
+    "reference_no": "RBI/DOR/2025-26/299; DOR.RET.REC.218/12-01-001/2025-26"
+  },
+  "chunk": {
+    "id": 8508,
+    "ordinal": 5,
+    "heading_path": [
+      "Chapter I - Preliminary",
+      "C. Definitions",
+      "Explanation"
+    ],
+    "section_no": "(iii)",
+    "token_count": 299,
+    "text": "(iii) any balances maintained by a Co-operative bank, which is a scheduled bank, with the Reserve Bank in excess of the balance required to be maintained by it under Section 42 of the Reserve Bank of India Act, 1934 (2 of 1934);\n\n(iv) any balances maintained by a Co-operative bank, not being a scheduled bank, with the Reserve Bank in excess of the balance required to be maintained by it under Section 18 of the Banking Regulation Act, 1949 (10 of 1949) read with Section 56 thereof;\n\n(v) “Net balances in current accounts” as defined in the Explanation to sub- section (1) of Section 18 of the Banking Regulation Act, 1949 (10 of 1949) read with Section 56 thereof, in excess of the balance required to be maintained by it under the said section; and\n\n(vi) any balances held by a co-operative bank with the RBI under the Standing Deposit Facility (SDF)\n\n(9) ‘Cash in India / Cash in hand’ shall consist of total amount of rupee notes and coins held by bank branches / ATMs / Cash deposit machines maintained by banks in India, including transit cash on the bank’s books as also cash with Business Correspondents (BCs), but shall exclude cash, where physical possession is with outsourced vendors / BCs, which is not replenished in the bank’s ATM and / or is not reflected on the bank’s books."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 8507,
+      "heading_path": [
+        "Chapter I - Preliminary",
+        "C. Definitions",
+        "Explanation"
+      ],
+      "text": "(ii) any other amounts due from the banking system which cannot be classified under any of the above items are also to be taken as assets with the banking system.\n\n(5) ‘Average daily balance’ means average of the balances held at the close of business on each day of a fortnight.\n\n(6) ‘Bank credit in India’ shall mean all outstanding loans and advances including advances for which provisions have been made and / or refinance has been received {but excludes rediscounted bills without recourse and advances written off at Head Office level (i.e. technical write off)}.\n\n(7) ‘Banking System’ or ’Bank/s’ wherever it appears in the prescribed Form B Return shall mean the banks and any other financial institutions referred to in sub-clause (i) to (vi) of the Explanation below Section 42(1) (e) of the Reserve Bank of India Act, 1934.\n\n(8) ‘Cash’ to be maintained by StCBs and DCCBs shall include:\n\n(i) cash in hand maintained by a co-operative bank, which is a scheduled bank,\n\n(ii) cash in hand maintained by a co-operative bank, not being a scheduled bank, in excess of the cash or balance required to be maintained under Section 18 of the Banking Regulation Act, 1949 (10 of 1949) read with Section 56 thereof;"
+    },
+    "next": {
+      "chunk_id": 8509,
+      "heading_path": [
+        "Chapter I - Preliminary",
+        "C. Definitions",
+        "Explanation"
+      ],
+      "text": "(10) ‘Corresponding new bank’ shall mean a corresponding new bank constituted under Section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act,1970 (5 of 1970); or under Section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980 (40 of 1980).\n\n(11) ‘Demand Deposit’ shall mean a deposit received by the bank which is withdrawable on demand and shall include current deposits, demand portion of savings deposits, credit balances in overdrafts, cash credit accounts, deposits payable at call, overdue deposits, cash certificates, etc.\n\n(12) ‘Demand Liabilities’ shall mean liabilities of a bank which are payable on demand and shall include the following:\n\n(i) current deposits,\n\n(ii) demand liabilities portion of savings bank deposits,\n\n(iii) margins held against letters of credit / guarantees,\n\n(iv) balances in overdue fixed deposits, cash certificates and cumulative / recurring deposits,\n\n(v) outstanding Telegraphic Transfers (TTs), Mail Transfers (MTs), Demand Drafts (DDs),\n\n(vi) unclaimed deposits,\n\n(vii) credit balances in the Cash Credit account,\n\n(viii) deposits held as security for advances which are payable on demand.\n\nExplanation: Money at Call and Short Notice from outside the banking system shall be shown against liability to others."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13005",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p063"
+  }
+}

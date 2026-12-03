@@ -1,0 +1,63 @@
+{
+  "packet_id": "p117",
+  "stratum": {
+    "source_type": "faq",
+    "department": "Foreign Exchange Department",
+    "year": "2016-2019",
+    "depth": "2"
+  },
+  "document": {
+    "id": "faq-100",
+    "title": "Liaison / Branch / Project Offices of foreign entities in India",
+    "source_type": "faq",
+    "department": "Foreign Exchange Department",
+    "issued_on": "2016-12-26",
+    "url": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=100",
+    "reference_no": null
+  },
+  "chunk": {
+    "id": 2224,
+    "ordinal": 3,
+    "heading_path": [
+      "(As on December 26, 2016)",
+      "Q.3. Are LO/BO/PO required to register/report with Police authorities?"
+    ],
+    "section_no": null,
+    "token_count": 110,
+    "text": "Q.3. Are LO/BO/PO required to register/report with Police authorities?\n\nAns. Only applicants from Bangladesh, Sri Lanka, Afghanistan, Iran, China, Hong, Kong, Macau and Pakistan shall have to register with the State Police authorities. Copy of approval letter for persons from these countries shall be marked by the AD Category I bank to the Ministry of Home Affairs, Internal Security Division – I, Government of India, New Delhi for necessary action and record. All other countries are exempted from registering with the State Police authorities."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 2223,
+      "heading_path": [
+        "(As on December 26, 2016)",
+        "Q.2. Can LO/BO maintain more than one account in India?"
+      ],
+      "text": "Q.2. Can LO/BO maintain more than one account in India?\n\nAns. No, if an LO/BO wants to open more than one account it has to obtain prior permission of the Reserve Bank through its AD Category I bank justifying the reason for additional account."
+    },
+    "next": {
+      "chunk_id": 2225,
+      "heading_path": [
+        "(As on December 26, 2016)",
+        "Q.4. Can an LO/BO/PO acquire property for its operation?"
+      ],
+      "text": "Q.4. Can an LO/BO/PO acquire property for its operation?\n\nAns. The BO /PO of a foreign entity, excluding an LO, are permitted to acquire property for their own use and to carry out permitted/incidental activities but not for leasing or renting out the property. However, entities from Pakistan, Bangladesh, Sri Lanka, Afghanistan, Iran, Nepal, Bhutan, China, Hong Kong and Macau require prior approval of the Reserve Bank to acquire immovable property in India for a BO/PO. BOs/LOs/POs have general permission to carry out permitted/ incidental activities from leased property subject to lease period not exceeding five years."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "faq-100",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p117"
+  }
+}

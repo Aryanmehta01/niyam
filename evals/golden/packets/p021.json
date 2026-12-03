@@ -1,0 +1,54 @@
+{
+  "packet_id": "p021",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Payment and Settlement Systems",
+    "year": "2023+",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "md-12616",
+    "title": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024",
+    "source_type": "master_direction",
+    "department": "Department of Payment and Settlement Systems",
+    "issued_on": "2024-02-29",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12616",
+    "reference_no": "RBI/DPSS/2023-24/111; CO.DPSS.POLC.No.S1114/02-27-020/2023-2024"
+  },
+  "chunk": {
+    "id": 4435,
+    "ordinal": 0,
+    "heading_path": [
+      "Covering Letter"
+    ],
+    "section_no": "2",
+    "token_count": 323,
+    "text": "The Chairman / Managing Director / Chief Executive\nAll Scheduled Commercial Banks including RRBs /\nUrban Cooperative Banks / State Cooperative Banks / District Central Cooperative Banks /\nNPCI Bharat BillPay Limited / Non-bank Payment System Participants\n\nDear Sir / Madam,\n\nThe current regulations covering Bharat Bill Payment System (BBPS) (RBI Circular DPSS.CO.PD.No.940/02.27.020/2014-15 dated November 28, 2014) provide for a tiered structure with (a) NPCI Bharat Bill Pay Ltd (NBBL) as a Central Unit (BBPCU) (b) Bharat Bill Payment Operating Units (BBPOUs) and (c) Agent network/s of the BBPOUs.\n\n2. In view of significant developments in the payments landscape, a need was felt to review and update these regulations. Accordingly, as announced in Statement on Developmental and Regulatory Policies dated June 08, 2023, it has been decided to put in place a revised regulatory framework - Bharat Bill Payment Systems Directions, 2024, as annexed hereto.\n\n3. These Directions seek to streamline the process of bill payments, enable greater participation, and enhance customer protection among other changes.\n\n4. These Directions shall be applicable from April 01, 2024 and shall supersede the regulations cited in para 1. This is issued under Section 18 read with Section 10(2) of the Payment and Settlement Systems (PSS) Act, 2007 (Act 51 of 2007).\n\nYours faithfully,\n\n(Gunveer Singh)\nChief General Manager-in-Charge"
+  },
+  "neighbours": {
+    "prev": null,
+    "next": {
+      "chunk_id": 4436,
+      "heading_path": [
+        "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024"
+      ],
+      "text": "CO.DPSS.POLC.No.S1114/02-27-020/2023-2024 dated February 29, 2024"
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-12616",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p021"
+  }
+}

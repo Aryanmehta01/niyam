@@ -1,0 +1,54 @@
+{
+  "packet_id": "p020",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "unknown",
+    "year": "2020-2022",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "md-12427",
+    "title": "Master Direction – Foreign Exchange Management (Hedging of Commodity Price Risk and Freight Risk in Overseas Markets) Directions, 2022",
+    "source_type": "master_direction",
+    "department": null,
+    "issued_on": "2022-12-12",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12427",
+    "reference_no": "RBI/2022-2023/94; A. P. (DIR Series) Circular No. 20"
+  },
+  "chunk": {
+    "id": 4353,
+    "ordinal": 0,
+    "heading_path": [
+      "Covering Letter"
+    ],
+    "section_no": "2",
+    "token_count": 311,
+    "text": "All Authorised Dealer Category – I Banks\n\nMadam / Sir,\n\nAttention of Authorised Dealer Category - I (AD Cat-I) banks is invited to Regulation 6 and 6A of the Foreign Exchange Management (Foreign Exchange Derivative Contracts) Regulations, 2000 dated May 3, 2000 (Notification No. FEMA. 25/RB-2000 dated May 3, 2000), as amended from time to time, issued under clause (h) of sub-section (2) of Section 47 of Foreign Exchange Management Act, 1999 (Act 42 of 1999) as amended from time to time.\n\n2. Within the contours of the Regulations, the Reserve Bank issues directions to Authorised Persons under Section 11 of the Foreign Exchange Management Act, 1999 (Act 42 of 1999). These Directions lay down the modalities for the AD Cat-I banks for facilitating hedging of commodity price risk and freight risk in overseas markets by their customers / constituents.\n\n3. The Master Direction – Foreign Exchange Management (Hedging of Commodity Price Risk and Freight Risk in Overseas Markets) Directions, 2022 are enclosed herewith. AD Cat-I banks may bring the contents of these Directions to the notice of their customers / constituents concerned.\n\n4. The directions contained in this circular have been issued under Sections 10(4) and 11(1) of the Foreign Exchange Management Act, 1999 (42 of 1999) and are without prejudice to permissions/ approvals, if any, required under any other law.\n\nYours faithfully,\n\n(Dimple Bhandia)\nChief General Manager"
+  },
+  "neighbours": {
+    "prev": null,
+    "next": {
+      "chunk_id": 4354,
+      "heading_path": [
+        "A. P. (DIR Series) Circular No. 21 dated December 12, 2022"
+      ],
+      "text": "The Reserve Bank of India, in exercise of the powers conferred under Sections 10(4) and 11(1) of the Foreign Exchange Management Act (FEMA), 1999 (42 of 1999), hereby issues the following Directions.\n\n1. Short title and commencement\n\n(i) These Directions shall be called the Master Direction – Foreign Exchange Management (Hedging of Commodity Price Risk and Freight Risk in Overseas Markets) Directions, 2022.\n\n(ii) These Directions shall come into force on December 12, 2022.\n\n2. Definitions\n\n(i) Hedging – The activity of undertaking a derivative transaction to reduce an identifiable and measurable risk. For the purpose of these directions, the relevant risks are commodity price risk and freight risk.\n\n(ii) Eligible entities – Eligible entities refers to residents other than Individuals.\n\n(iii) Direct Exposure to Commodity Price Risk – An eligible entity will be said to have direct exposure to commodity price risk if\n\n(a) It purchases/sells a commodity (in India or abroad) whose price is fixed by reference to an international benchmark; or\n\n(b) It purchases/sells a product (in India or abroad) which contains a commodity and the price of the product is linked to an international benchmark of the commodity.\n\n(iv) Indirect Exposure to Commodity Price Risk – An eligible entity will be said to have indirect exposure to commodity price risk if it purchases/sells a product (in India or abroad) which contains the commodity and the price of the product is not linked to an international benchmark of the commodity."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-12427",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p020"
+  }
+}

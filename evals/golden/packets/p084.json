@@ -1,0 +1,55 @@
+{
+  "packet_id": "p084",
+  "stratum": {
+    "source_type": "notification",
+    "department": "Department of Banking Regulation",
+    "year": "2016-2019",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "n-11199",
+    "title": "XBRL Returns – Harmonization of Banking Statistics",
+    "source_type": "notification",
+    "department": "Department of Banking Regulation",
+    "issued_on": "2018-01-04",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11199&Mode=0",
+    "reference_no": "RBI/2017-18/117; DBR.No.BP.BC.99/08.13.100/2017-18"
+  },
+  "chunk": {
+    "id": 19203,
+    "ordinal": 0,
+    "heading_path": [
+      "Covering Letter"
+    ],
+    "section_no": "2",
+    "token_count": 227,
+    "text": "All Scheduled Commercial Banks\n(Excluding Regional Rural Banks),\n\nMadam/Dear Sir,\n\nThe Reserve Bank of India had constituted an inter-departmental Task-force in December 2014, to provide “harmonised” definitions of major balance sheet/ profit and loss/ off-balance sheet items covered in the banking/ regulatory returns received across RBI departments. A set of harmonised definitions for 106 data elements reported in multiple returns was released vide press release dated March 30, 2017. The Reserve Bank has now harmonized the definitions for another set of 83 data elements (Annex) which are reported in multiple returns.\n\n2. Interpretation of a few data elements may be contextual, depending upon the purpose of the return and requirements of the user departments. For granular details, relevant master circulars/ directions/ guidance notes need to be referred. In the event of conflict between the definition of a term provided in this circular vis-à-vis the statutory/accounting/regulatory (provided in the relevant circulars) definition, the latter would prevail.\n\nYours faithfully,\n\n(S.S. Barik)\nChief General Manager-in-Charge"
+  },
+  "neighbours": {
+    "prev": null,
+    "next": {
+      "chunk_id": 19204,
+      "heading_path": [
+        "Annex",
+        "Banking Statistics – Harmonized Definitions of Data Elements – Phase II"
+      ],
+      "text": "| Srl. | Data Element | Harmonised Definition |\n| --- | --- | --- |\n| 1 | Consumer Credit | Consumer credit refers to the loans given to individuals, which consists of (a) loans for consumer durables, (b) credit card receivables, (c) auto loans (other than loans for commercial use), (d) personal loans secured by gold, gold jewellery, immovable property, fixed deposits (including FCNR(B)), shares and bonds, etc., (other than for business / commercial purposes), (e) personal loans to professionals (excluding loans for business purposes), and (f) loans given for other consumptions purposes (e.g., social ceremonies, etc.). However, it excludes (a) education loans, (b) loans given for creation/ enhancement of immovable assets (e.g., housing, etc.), (c) loans given for investment in financial assets (shares, debentures, etc.), and (d) consumption loans given to farmers under KCC. For risk weighting purposes under the Capital Adequacy Framework, the extant regulatory guidelines will be applicable. |\n| 2 | Personal loans | Personal loans refers to loans given to individuals and consist of (a) consumer credit, (b) education loan, (c) loans given for creation/ enhancement of immovable assets (e.g., housing, etc.), and (d) loans given for investment in financial assets (shares, debentures, etc.). |\n| 3 | Funded Credit | Funded credit implies amount actually lent or credited to a borrower's account or debited to borrower's loan/ cash credit/ overdraft or any other borrowing account for payment on behalf of the borrower. |"
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "n-11199",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p084"
+  }
+}

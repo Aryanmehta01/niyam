@@ -1,0 +1,62 @@
+{
+  "packet_id": "p133",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Foreign Exchange Department",
+    "year": "2016-2019",
+    "depth": "2"
+  },
+  "document": {
+    "id": "md-10395",
+    "title": "Master Direction – Export of Goods and Services",
+    "source_type": "master_direction",
+    "department": "Foreign Exchange Department",
+    "issued_on": "2016-01-01",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10395",
+    "reference_no": "RBI/FED/2015-16/11; FED Master Direction No. 16/2015-16"
+  },
+  "chunk": {
+    "id": 3687,
+    "ordinal": 68,
+    "heading_path": [
+      "PART-C Obligations of Authorised Dealers",
+      "[^39]C.26 Set-off of export receivables against import payables"
+    ],
+    "section_no": null,
+    "token_count": 347,
+    "text": "The set-off shall be subject to the following conditions:\n\n(a) The arrangement shall be operationalised/supervised through/by one AD Category – I bank only (b) AD Category – I bank is satisfied with the bonafides of the transactions and ensures that there are no KYC/AML/CFT concerns; (c) The invoices under the transaction are not under investigation by Directorate of Enforcement/Central Bureau of Investigation or any other investigative agency; (d) Import/export of goods/services has been undertaken as per the extant Foreign Trade policy (e) The export / import transactions with ACU countries are kept outside the arrangement; (f) Set-off of export receivables against goods shall not be allowed against import payables for services and vice versa. (g) AD Category – I bank shall ensure that import payables/export receivables are outstanding at the time of allowing set-off. Further, set-off shall be allowed between the export and import legs taking place during the same calendar year. (h) In case of bilateral settlement, the set-off shall be in respect of same overseas buyer/supplier subject to it being supported by verifiable agreement/mutual consent. (i) In case of settlement within the group/associates companies, the arrangement shall be backed by a written, legally enforceable agreement/contract. AD Category – I bank shall ensure that the terms of agreement are strictly adhered to; (j) Set-off shall not result in tax evasion/avoidance by any of the entities involved in such arrangement. (k) Third party guidelines shall be adhered to by the concerned entities, wherever applicable;"
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 3686,
+      "heading_path": [
+        "PART-C Obligations of Authorised Dealers"
+      ],
+      "text": "C.25 Write-off – relaxation\n\nAs announced in the Foreign Trade Policy (FTP), 2015-20, realization of export proceeds shall not be insisted upon under any of the Export Promotion Schemes under the said FTP, subject to the following conditions:\n\na) The write off on the basis of merits is allowed by the Reserve Bank or by AD Category – I bank on behalf of the Reserve Bank, as per extant guidelines;\n\nb) The exporter produces a certificate from the Foreign Mission of India concerned, about the fact of non-recovery of export proceeds from the buyer; and\n\nc) This would not be applicable in self write off cases.\n\n[^39]C.26 Set-off of export receivables against import payables\n\nC.26.1. AD category –I banks may deal with the following requests received from their Exporter/Importer constituents for allowing set-off of outstanding export receivables against outstanding import payables:\n\n(i) Set-off of outstanding export receivables against outstanding import payables from/to the same overseas buyer/supplier.\n(ii) Set-off of outstanding export receivables against outstanding import payables with their overseas group/associate companies either on net basis or gross basis, through an in-house or outsourced centralized settlement arrangement."
+    },
+    "next": {
+      "chunk_id": 3688,
+      "heading_path": [
+        "PART-C Obligations of Authorised Dealers",
+        "[^39]C.26 Set-off of export receivables against import payables"
+      ],
+      "text": "(j) Set-off shall not result in tax evasion/avoidance by any of the entities involved in such arrangement. (k) Third party guidelines shall be adhered to by the concerned entities, wherever applicable;\n\n(l) AD Category – I bank shall ensure compliance with all the regulatory requirement relating to the transactions; (m) AD Category – I bank may seek Auditors/CA certificate wherever felt necessary. (n) Each of the export and import transaction shall be reported separately (gross basis) in FETERS/EDPMS/IDPMS, as applicable. (o) AD Category – I bank to settle the transaction in E/IDPMS by utilizing the ‘set-off indicator’ and mentioning the details of shipping bills/bill of entry/invoice details being settled in the remark column (including details of entities involved)."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-10395",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p133"
+  }
+}

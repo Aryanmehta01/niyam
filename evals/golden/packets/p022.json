@@ -1,0 +1,63 @@
+{
+  "packet_id": "p022",
+  "stratum": {
+    "source_type": "faq",
+    "department": "unknown",
+    "year": "<=2015",
+    "depth": "2"
+  },
+  "document": {
+    "id": "faq-94",
+    "title": "Clarifications to Queries on Guidelines for Licensing of New Banks in the Private Sector",
+    "source_type": "faq",
+    "department": null,
+    "issued_on": "2013-06-03",
+    "url": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=94",
+    "reference_no": null
+  },
+  "chunk": {
+    "id": 1993,
+    "ordinal": 197,
+    "heading_path": [
+      "(ii) Many existing commercial banks have feet-on-street employees on the rolls of wholly owned subsidiaries –we assume that the new banks could, if they wish, adopt a similar model, unless specifically advised otherwise.",
+      "Q.234. Whether NOFHC, being NBFC-CIC, shall be allowed to sponsor Company C (a newly incorporated IDF-NBFC) in compliance with the Banking Guidelines?"
+    ],
+    "section_no": null,
+    "token_count": 94,
+    "text": "Q.234. Whether NOFHC, being NBFC-CIC, shall be allowed to sponsor Company C (a newly incorporated IDF-NBFC) in compliance with the Banking Guidelines?\n\nA.Yes, but the NOFHC shall not be permitted to set up any new financial services entity for at least three years from the date of commencement of business of the NOFHC. [para 2 (C) (vi) of the guidelines]."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 1992,
+      "heading_path": [
+        "(ii) Many existing commercial banks have feet-on-street employees on the rolls of wholly owned subsidiaries –we assume that the new banks could, if they wish, adopt a similar model, unless specifically advised otherwise.",
+        "Q.233. With reference to paragraph 2 (C) (vi), is the condition applicable for setting up new business lines even within existing businesses eg. Health Insurance (where a regulatory approval is required) as part of the existing Life insurance businesses"
+      ],
+      "text": "Q.233. With reference to paragraph 2 (C) (vi), is the condition applicable for setting up new business lines even within existing businesses eg. Health Insurance (where a regulatory approval is required) as part of the existing Life insurance businesses\n\nA. The stipulation that the NOFHC shall not be permitted to set up any new financial services entity for at least three years from the date of commencement of business of NOFHC means that the NOFHC cannot undertake a new financial service activity [para banking activities as defined in Master circular DBOD.No.FSD.BC.24/24.01.001/2012-13 dated July 2, 2012 and those financial services activities that must be undertaken from outside the bank [para 2 (C) (iv) (a) of the guidelines] and set up a new financial services entity for this purpose during the specified period.\n\nHowever, adding a new business line within existing business line would be as per the rules and regulations laid down by the concerned financial sector regulator."
+    },
+    "next": {
+      "chunk_id": 1994,
+      "heading_path": [
+        "(ii) Many existing commercial banks have feet-on-street employees on the rolls of wholly owned subsidiaries –we assume that the new banks could, if they wish, adopt a similar model, unless specifically advised otherwise.",
+        "Q.235. While the RBI has made an exception for bank’s setting up subsidiaries where it is legally required, would the same be applicable for other businesses under the NOFHC where it is legally required for that business to set up a subsidiary / joint venture to undertake certain businesses."
+      ],
+      "text": "Q.235. While the RBI has made an exception for bank’s setting up subsidiaries where it is legally required, would the same be applicable for other businesses under the NOFHC where it is legally required for that business to set up a subsidiary / joint venture to undertake certain businesses.\n\nA. Yes, subject to RBI approval and subject to the regulations / approvals of the concerned financial sector regulators."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "faq-94",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p022"
+  }
+}

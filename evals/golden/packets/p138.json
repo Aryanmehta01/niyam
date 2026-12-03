@@ -1,0 +1,63 @@
+{
+  "packet_id": "p138",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Regulation",
+    "year": "2023+",
+    "depth": "2"
+  },
+  "document": {
+    "id": "md-13089",
+    "title": "Reserve Bank of India (Payments Banks - Responsible Business Conduct) Directions, 2025",
+    "source_type": "master_direction",
+    "department": "Department of Regulation",
+    "issued_on": "2025-11-28",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13089",
+    "reference_no": "RBI/DOR/2025-26/219; DOR.MCS.REC.No.138/01-01-034/2025-26"
+  },
+  "chunk": {
+    "id": 11882,
+    "ordinal": 38,
+    "heading_path": [
+      "Chapter IV – Financial Inclusion and Accessibility",
+      "C. Banking facilities for senior citizens and differently abled Persons"
+    ],
+    "section_no": "75",
+    "token_count": 246,
+    "text": "C.5 Additional facilities to visually impaired customers\n\n73.The facilities provided to sick / old / incapacitated persons vide paragraphs 57 to 59 of these directions by the PB (regarding operations of accounts through identification of thumb / toe impression / mark by two independent witnesses and authorising a person who would withdraw the amount on behalf of such customers) shall also be extended to the visually impaired customers.\n\nC.6 Ease of filing Form 15G/H\n\n74.A PB shall provide Form 15G / H to senior citizens and differently abled persons once in a year (preferably in April) to enable them to submit the same, where applicable, within the stipulated time.\n\nC.7 Doorstep banking services for senior citizens and differently abled persons\n\n75. A PB shall make concerted efforts to offer certain basic banking services, such as pick up of cash and instruments against receipt, delivery of cash against withdrawal from account, delivery of demand drafts, submission of KYC documents and Life certificate at the premises / residence of such customers, to senior citizens of more than 70 years of age and differently abled persons or infirm persons (having medically certified chronic illness or disability) including those who are visually impaired."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 11881,
+      "heading_path": [
+        "Chapter IV – Financial Inclusion and Accessibility",
+        "C. Banking facilities for senior citizens and differently abled Persons"
+      ],
+      "text": "C.2 Ease of submitting Life certificate\n\n67. A PB shall ensure that when a Life certificate is submitted in any branch, including a non-home branch, of the pension paying bank, the same is updated / uploaded promptly in CBS by the receiving branch itself, to avoid any delay in credit of pension.\n\nC.3 Cheque book facility\n\n68. A PB shall issue cheque books to customers, whenever a request is received, through a requisition slip which is part of the cheque book issued earlier.\n\n69. A PB shall provide minimum 25 cheque leaves every year, if requested, in a savings bank account, free of charge.\n\n70. A PB shall not insist on physical presence of any customer including senior citizens and differently abled persons for getting cheque books.\n\n71. A PB shall issue cheque books, on requisition, by any other mode as per the PB’s laid down policy..\n\nC.4 Automatic conversion of status of accounts\n\n72. A PB shall convert a fully KYC compliant account automatically into a ‘Senior Citizen Account’ based on the date of birth available in its records."
+    },
+    "next": {
+      "chunk_id": 11883,
+      "heading_path": [
+        "Chapter IV – Financial Inclusion and Accessibility"
+      ],
+      "text": "C. Banking facilities for senior citizens and differently abled Persons\n\nC.7 Doorstep banking services for senior citizens and differently abled persons\n\n76. A PB shall incorporate the following aspects in its policy, approved by its Board or a Committee to which powers have been delegated by the Board[^11], for such services and report the progress made in this regard to the Customer Service Committee of the Board every quarter:\n\n(1) The PB shall offer doorstep banking services on pan India basis. The PB shall develop a framework, approved by its Board or a Committee to which powers have been delegated by the Board[^12], for determining the nature of branches where these services will be provided mandatorily and those where it shall be provided on a best effort basis and make the policy public. The list of branches offering such doorstep banking services shall be displayed / updated on the bank’s website regularly.\n\n(2) The PB shall give adequate publicity to the availability of these services in its public awareness campaigns. The charges, in this regard, shall also be prominently indicated in brochures and published on its website.\n\nD. Rights of Transgender persons – Changes in bank forms / applications etc.\n\n77. A PB shall include ‘third gender’ in all forms / applications etc. prescribed by the Reserve Bank or the PB itself, wherein any gender classification is envisaged.\n\n[^11] Substituted with effect from October 1, 2026, consequent to Reserve Bank of India (Payments Banks – Governance) Amendment Directions, 2026 dated July 14, 2026\n[^12] Substituted with effect from October 1, 2026, consequent to Reserve Bank of India (Payments Banks – Governance) Amendment Directions, 2026 dated July 14, 2026"
+    }
+  },
+  "suggested_types": [
+    "numeric",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13089",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p138"
+  }
+}

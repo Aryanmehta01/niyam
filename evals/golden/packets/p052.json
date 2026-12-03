@@ -1,0 +1,66 @@
+{
+  "packet_id": "p052",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Financial Inclusion and Development Department",
+    "year": "2016-2019",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "md-11060",
+    "title": "Master Direction - Lending to Micro, Small & Medium Enterprises (MSME) Sector",
+    "source_type": "master_direction",
+    "department": "Financial Inclusion and Development Department",
+    "issued_on": "2017-07-24",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11060",
+    "reference_no": "RBI/FIDD/2017-2018/56; Master Direction FIDD.MSME & NFS.12/06.02.31/2017-18"
+  },
+  "chunk": {
+    "id": 3970,
+    "ordinal": 15,
+    "heading_path": [
+      "Chapter - V",
+      "5. Institutional arrangements",
+      "5.5 Cluster Approach"
+    ],
+    "section_no": "i)",
+    "token_count": 313,
+    "text": "A cluster shall mean a cluster identified by the Ministry of Micro, Small and Medium Enterprises, Government of India or the respective State /UT Governments. SLBC/UTLBC Convenor banks shall display the list of these clusters on their portals and update them semi-annually as at end-March and end-September. The updated list of clusters identified by Ministry of MSME may be accessed from Ministry's official website, while information on clusters recognized by State Governments/Union Territories shall be obtained directly from the respective authorities.\n\ni) The lead bank of a district shall promote 'credit-linkage' in all clusters located within the district. The initiatives under promotion of the credit-linkage, shall include but not be restricted to the following measures:\n\n- Assessing the credit requirements of the MSE units in the clusters and addressing their credit needs directly or facilitating their linkage with other banks operating in the area for credit proposals.\n- Creating awareness among the MSE units in the clusters regarding the importance of formal credit linkage through various forums including financial literacy camps.\n- Enabling coverage under various skill development initiatives in the district.\n- Focused attention and proactive measures to improve financial services in the underbanked clusters.\n\nii) The banks shall ensure that the credit needs of clusters are appropriately included in the exercise of preparation of branch/block level plans so that the same can be aggregated by lead banks to form the District Credit Plan (DCP) and subsequently by SLBC /UTLBC Convenor banks to prepare the Annual Credit Plan (ACP)."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 3969,
+      "heading_path": [
+        "Chapter - V",
+        "5. Institutional arrangements",
+        "5.4 Micro and Small Enterprises Sector – The imperative of Financial Literacy and consultancy support"
+      ],
+      "text": "Keeping in view the high extent of financial exclusion in the MSME sector, it is imperative for banks that the excluded units are brought within the fold of the formal banking sector. The lack of financial literacy, operational skills, including accounting and finance, business planning etc. represent formidable challenge for MSE borrowers underscoring the need for facilitation by banks in these critical financial areas. Moreover, MSE enterprises are further handicapped in this regard by absence of scale and size. To effectively and decisively address these handicaps, scheduled commercial banks were advised vide our circular RPCD.MSME & NFS.BC.No.20/06.02.31/2012-13 dated August 1, 2012 that they could either separately set up special cells at their branches, or vertically integrate this function in the Financial Literacy Centres (FLCs) set up by them, as per their comparative advantage. The bank staff should also be trained through customised training programs to meet the specific needs of the sector. Further, Financial Literacy Centres operated by Scheduled commercial Banks have been advised vide our circular FIDD.FLC.BC.No.22/12.01.018/2016-17 dated March 2, 2017 to conduct target specific financial literacy camps, where one of the target groups is small entrepreneurs."
+    },
+    "next": {
+      "chunk_id": 3971,
+      "heading_path": [
+        "Chapter - V",
+        "5. Institutional arrangements"
+      ],
+      "text": "5.5 Cluster Approach\n\niii) The SLBC /UTLBC Convenor banks shall disclose the credit extended to clusters in the State/UT on their portal every quarter in the prescribed format (Annex II).\n\n5.6 Delayed Payment\n\nIn the Micro, Small and Medium Enterprises Development (MSMED), Act 2006, the provisions of The Interest on Delayed Payment to Small Scale and Ancillary Industrial Undertakings Act, 1998, have been strengthened as under:\n\n(i) The buyer has to make payment to the supplier on or before the date agreed upon between him and the supplier in writing or, in case of no agreement, before the appointed day. The period agreed upon between the supplier and the buyer shall not exceed forty-five days from the date of acceptance or the day of deemed acceptance.\n(ii) In case the buyer fails to make payment of the amount to the supplier, he shall be liable to pay compound interest with monthly rests to the supplier on the amount from the appointed day or, on the date agreed on, at three times of the Bank Rate notified by Reserve Bank.\n(iii) For any goods supplied or services rendered by the supplier, the buyer shall be liable to pay the interest as advised at (ii) above.\n(iv) In case of dispute with regard to any amount due, a reference shall be made to the Micro and Small Enterprises Facilitation Council, constituted by the respective State Government.\n\nFurther, banks are advised to fix sub-limits within the overall working capital limits to the large borrowers specifically for meeting the payment obligation in respect of purchases from MSMEs."
+    }
+  },
+  "suggested_types": [
+    "definition",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-11060",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p052"
+  }
+}

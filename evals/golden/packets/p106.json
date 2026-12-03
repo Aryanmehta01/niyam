@@ -1,0 +1,63 @@
+{
+  "packet_id": "p106",
+  "stratum": {
+    "source_type": "faq",
+    "department": "Department of Currency Management",
+    "year": "2016-2019",
+    "depth": "2"
+  },
+  "document": {
+    "id": "faq-122",
+    "title": "Withdrawal of Legal Tender Character of the Old Bank Notes in the denominations of ₹ 500 and ₹ 1000 and The Specified Bank Notes (Cessation of Liabilities) Act 2017 & Specified Bank Notes (Deposit of Confiscated Notes) Rules 2017",
+    "source_type": "faq",
+    "department": "Department of Currency Management",
+    "issued_on": "2017-05-26",
+    "url": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=122",
+    "reference_no": null
+  },
+  "chunk": {
+    "id": 2399,
+    "ordinal": 11,
+    "heading_path": [
+      "This facility will not be available for Indian citizens resident in Nepal, Bhutan, Pakistan and Bangladesh.",
+      "8. How to deposit the confiscated SBNs?"
+    ],
+    "section_no": "(i)",
+    "token_count": 152,
+    "text": "8. How to deposit the confiscated SBNs?\n\n(i) have been noted by the law enforcement agency which confiscated or produced them before the court; and\n\n(ii) are mentioned in the direction of the court.\n\nThese rules do not apply to specified bank notes confiscated or seized after the 30th day of December, 2016.\n\nThe RBI Offices where the confiscated Specified Banknotes will be accepted in terms of the Specified Banknotes (Deposit of confiscated Notes) Rules 2017 are:\n\nAhmedabad, Bengaluru, Belapur, Bhopal, Bhubaneswar, Chandigarh, Chennai, Guwahati, Hyderabad, Jaipur, Jammu, Kanpur, Kolkata, Lucknow, Mumbai, Nagpur, New Delhi, Patna and Thiruvananthapuram"
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 2398,
+      "heading_path": [
+        "This facility will not be available for Indian citizens resident in Nepal, Bhutan, Pakistan and Bangladesh.",
+        "8. How to deposit the confiscated SBNs?"
+      ],
+      "text": "8. How to deposit the confiscated SBNs?\n\nIn terms of the Specified Bank Notes (Deposit of Confiscated Notes) Rules 2017 notified by GoI on May 12, 2017, where specified bank notes have been confiscated or seized by a law enforcement agencies or produced before a court on or before the 30th day of December 2016, such specified bank notes may be tendered for deposit in a bank account or exchange of the value thereof with legal tender, subject to the following conditions, namely:—\n\n(a) in case confiscated specified bank notes are returned by the court to a person who is a party in case pending before that court, then, the person shall be entitled, on production of the direction of the court, to deposit or exchange such specified bank notes, the serial numbers of which—\n\n(i) have been noted by the law enforcement agency which confiscated or produced them before the court; and\n\n(ii) are mentioned in the direction of the court;\n\n(b) in case specified bank notes are forfeited in favour of the Central Government or the State Government by an order of the court, then, that Government shall be entitled, on production of the direction of the court, to deposit or exchange such specified bank notes; or\n\n(c) in case specified bank notes are placed in custody of any other person by an order of the court on or before the 30th day of December, 2016, then, the person shall be entitled, on production of the direction of the court, to deposit or exchange such specified bank notes, the serial numbers of which—"
+    },
+    "next": {
+      "chunk_id": 2400,
+      "heading_path": [
+        "This facility will not be available for Indian citizens resident in Nepal, Bhutan, Pakistan and Bangladesh.",
+        "9. How much amount can I withdraw from an ATM?"
+      ],
+      "text": "9. How much amount can I withdraw from an ATM?\n\nWith effect from February 1, 2017 limits on cash withdrawals from ATMs have been removed. Banks may, at their discretion, have their own operating limits as was the case before November 8, 2016, subject to the overall cash withdrawal limit for an account."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "faq-122",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p106"
+  }
+}

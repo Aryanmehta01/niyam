@@ -1,0 +1,60 @@
+{
+  "packet_id": "p089",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Regulation",
+    "year": "2023+",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "md-13071",
+    "title": "Reserve Bank of India (Local Area Banks – Classification, Valuation and Operation of Investment Portfolio) Directions, 2025",
+    "source_type": "master_direction",
+    "department": "Department of Regulation",
+    "issued_on": "2025-11-28",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13071",
+    "reference_no": "RBI/DOR/2025-26/236; DOR.MRG.REC.No.155/00-00-001/2025-26"
+  },
+  "chunk": {
+    "id": 11183,
+    "ordinal": 42,
+    "heading_path": [
+      "Chapter VI: Subsequent Measurement"
+    ],
+    "section_no": "47",
+    "token_count": 313,
+    "text": "A. HTM\n\n47. A bank shall carry securities classified under HTM at cost and such securities shall not be marked to market (MTM) after initial recognition.\n\nProvided that these securities shall be subject to income recognition, asset classification, and provisioning norms as specified in paragraphs 94 to 103 of these Directions.\n\n48. A bank shall amortise any discount or premium on securities classified under HTM over the remaining life of the instrument. The amortised amount shall be reflected in the financial statements under item II ‘Income on Investments’ of Schedule 13 : ‘Interest Earned’ with a contra in Schedule 8 : ’Investments’.\n\nB. AFS\n\n49. A bank shall fair value securities classified under AFS at least on a quarterly basis, if not more frequently. Any discount or premium on the acquisition of debt securities under AFS shall be amortised over the remaining life of the instrument. The amortised amount shall be reflected in the financial statements under item II ‘Income on Investments’ of Schedule 13 : ‘Interest Earned’ with a contra in Schedule 8 : ’Investments’.\n\n50. A bank shall aggregate the valuation gains and losses across all performing investments held under AFS, irrespective of classification (e.g., Government Securities, Other approved securities, Bonds, and Debentures). The net appreciation or depreciation (adjusted for the effect of applicable taxes, if any) shall be directly credited or debited to a reserve named AFS-Reserve without routing through the Profit and Loss Account."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 11182,
+      "heading_path": [
+        "Chapter V: Initial Recognition"
+      ],
+      "text": "An equity share which is acquired in satisfaction of a debt is listed and actively traded on the National Stock Exchange (NSE) and Bombay Stock Exchange (BSE). How should it be recognised? What if the share is not listed?\n\nAns: As the transaction has taken place outside the principal market for the equity shares, it should be recognised at its fair value. The fair value shall be determined in terms of paragraphs 72 to 86 of these Directions. Thus, where the share is listed its fair value shall be the quoted price on NSE / BSE. Where the share is unlisted, the fair value for the purpose of these Directions shall be the break-up value."
+    },
+    "next": {
+      "chunk_id": 11184,
+      "heading_path": [
+        "Chapter VI: Subsequent Measurement"
+      ],
+      "text": "B. AFS\n\n51. Securities under AFS shall be subject to income recognition, asset classification, and provisioning norms as specified in paragraphs 94 to 103 of these Directions.\n\n52. A bank shall reckon AFS-Reserve as part of Common Equity Tier 1 (CET 1) capital subject to paragraph 86 of these Directions. The unrealised gains transferred to AFS-Reserve shall not be available for any distribution such as dividend and coupon on Additional Tier 1 instruments.\n\n53. Upon sale or maturity of a debt instrument in AFS category, the accumulated gain / loss for that security in the AFS-Reserve shall be transferred from the AFS-Reserve and recognized in the Profit and Loss Account under item II Profit on sale of investments under Schedule 14 - Other Income.\n\n54. In the case of equity instruments designated under AFS at the time of initial recognition, any gain or loss on sale of such investments shall not be transferred from AFS-Reserve to the Profit and Loss Account. Instead, such gain or loss shall be transferred from AFS-Reserve to the Capital Reserve.\n\nC. FVTPL\n\n55. A bank shall fair value securities classified under FVTPL and the net gain or loss arising from such valuation shall be directly credited or debited to the Profit and Loss Account. Securities that are classified under the HFT sub-category within FVTPL shall be fair valued on a daily basis, whereas other securities in FVTPL shall be fair valued at least on a quarterly, if not on a more frequent basis."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13071",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p089"
+  }
+}

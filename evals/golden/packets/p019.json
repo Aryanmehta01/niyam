@@ -1,0 +1,63 @@
+{
+  "packet_id": "p019",
+  "stratum": {
+    "source_type": "notification",
+    "department": "Financial Markets Regulation Department",
+    "year": "2023+",
+    "depth": "2"
+  },
+  "document": {
+    "id": "n-12730",
+    "title": "Scheme for Trading and Settlement of Sovereign Green Bonds in the International Financial Services Centre in India",
+    "source_type": "notification",
+    "department": "Financial Markets Regulation Department",
+    "issued_on": "2024-08-29",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12730&Mode=0",
+    "reference_no": "RBI/2024-25/72; CO.FMRD.FMIA.No.S242/11-01-051/2024-2025"
+  },
+  "chunk": {
+    "id": 19782,
+    "ordinal": 2,
+    "heading_path": [
+      "[Annex to Notification CO.FMRD.FMIA.No.S242/11-01-051/2024-2025 dated August 29, 2024]",
+      "2. Definitions"
+    ],
+    "section_no": "(a)",
+    "token_count": 340,
+    "text": "(a) For the purpose of this Scheme, unless the context otherwise requires:\n\n(i) Authorised depository shall mean any depository operating in the IFSC that is authorised by the International Financial Services Centres Authority (IFSCA) to participate in the Scheme. (ii) Authorised clearing corporation shall mean any clearing corporation operating in the IFSC that is authorised by IFSCA to participate in the Scheme. (iii) Back-to-back arrangement shall mean an arrangement under which an eligible IFSC Banking Unit (IBU) undertakes a transaction in eligible securities under this Scheme with an eligible investor and, in turn, enters into an off-setting transaction with its parent bank in India in case of an IBU of an Indian bank or with the branch / subsidiary in India of its parent bank in case of an IBU of a foreign bank. (iv) Beneficial owner shall have the meaning assigned in Section 2(fa) of the Prevention of Money Laundering Act, 2002, as amended from time to time. (v) Constituents' Subsidiary General Ledger (CSGL) account shall have the meaning assigned in Section 2(d) of the Government Securities Act, 2006, as amended from time to time. (vi) IFSC Banking Unit (IBU) shall mean a banking unit set up in the IFSC. (vii) High-Risk jurisdictions subject to a Call for Action shall mean the countries or jurisdictions identified as such by the Financial Action Task Force (FATF). (viii) Over-the-Counter (OTC) markets shall mean markets where transactions are undertaken in any manner other than on stock exchanges and shall include transactions undertaken on electronic trading platforms authorised by IFSCA."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 19781,
+      "heading_path": [
+        "[Annex to Notification CO.FMRD.FMIA.No.S242/11-01-051/2024-2025 dated August 29, 2024]"
+      ],
+      "text": "The Reserve Bank of India (hereinafter called ‘the Reserve Bank’), hereby, introduces the ‘Scheme for Trading and Settlement of Sovereign Green Bonds in the International Financial Services Centre (IFSC) in India’ (hereinafter referred to as ‘Scheme’) in exercise of the powers conferred under Section 45W of the Reserve Bank of India Act, 1934 (hereinafter called ‘the Act’) read with Section 45U of the Act and of all the powers enabling it in this behalf. A reference is also invited to the Foreign Exchange Management Act, 1999 (42 of 1999), Government Securities Act, 2006, Foreign Exchange Management (Debt Instruments) Regulations, 2019 notified, vide Notification No. FEMA. 396/2019-RB dated October 17, 2019, and as amended from time to time. The details of the Scheme are as under:\n\n1. Scope\n\nThe Scheme shall apply to investments in Sovereign Green Bonds issued by the Government of India by eligible investors in the IFSC in India."
+    },
+    "next": {
+      "chunk_id": 19783,
+      "heading_path": [
+        "[Annex to Notification CO.FMRD.FMIA.No.S242/11-01-051/2024-2025 dated August 29, 2024]",
+        "2. Definitions"
+      ],
+      "text": "(viii) Over-the-Counter (OTC) markets shall mean markets where transactions are undertaken in any manner other than on stock exchanges and shall include transactions undertaken on electronic trading platforms authorised by IFSCA.\n\n(ix) Subsidiary General Ledger (SGL) account shall mean an account opened and held with the Reserve Bank in terms of Section 4 of the Government Securities Act, 2006, for holding or / and transacting in Government Securities. (x) Value Free Transfer (VFT) of Government Securities shall have the meaning assigned in the Reserve Bank Notification No. 108 dated October 5, 2021, on ‘Value Free Transfer (VFT) of Government Securities – Guidelines’, as amended from time to time.\n\n(b) Words and expressions used but not defined in the Scheme shall have the meaning assigned to them in the Reserve Bank of India Act, 1934, Foreign Exchange Management Act, 1999 and Government Securities Act, 2006 or the rules and regulations made thereunder."
+    }
+  },
+  "suggested_types": [
+    "definition",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "n-12730",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p019"
+  }
+}

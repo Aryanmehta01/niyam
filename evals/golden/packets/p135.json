@@ -1,0 +1,63 @@
+{
+  "packet_id": "p135",
+  "stratum": {
+    "source_type": "faq",
+    "department": "Internal Debt Management Department",
+    "year": "2020-2022",
+    "depth": "2"
+  },
+  "document": {
+    "id": "faq-145",
+    "title": "Retail Direct Scheme",
+    "source_type": "faq",
+    "department": "Internal Debt Management Department",
+    "issued_on": "2021-11-12",
+    "url": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=145",
+    "reference_no": null
+  },
+  "chunk": {
+    "id": 2740,
+    "ordinal": 18,
+    "heading_path": [
+      "Know Your Customer (KYC) related queries",
+      "19. How can I link my bank account with my Retail Direct Gilt (RDG) account?"
+    ],
+    "section_no": null,
+    "token_count": 89,
+    "text": "19. How can I link my bank account with my Retail Direct Gilt (RDG) account?\n\nTo link your bank account, you can either upload a picture of your bank account’s cancelled cheque from where the system will automatically read the required details or enter the bank account details yourself. The system will then transfer a token amount to your account. Confirming this token amount on the next screen will lead to automatic verification and linking."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 2739,
+      "heading_path": [
+        "Know Your Customer (KYC) related queries",
+        "18. Why do I need to provide my bank account details?"
+      ],
+      "text": "18. Why do I need to provide my bank account details?\n\nThe funds will be settled through this rupee savings bank account in case of any purchase/sale. Periodic coupon payments and redemption amount of the invested security will also be credited to this bank account."
+    },
+    "next": {
+      "chunk_id": 2741,
+      "heading_path": [
+        "Know Your Customer (KYC) related queries",
+        "20. What if my KYC process does not get completed in one session?"
+      ],
+      "text": "20. What if my KYC process does not get completed in one session?\n\nYour progress during KYC verification process will be saved so that you do not have to re-enter the details if you start again. The saved progress can be accessed using the link in the email which you received after registration, intimating you about KYC initiation. However, when you start again, you will have to keep clicking on ‘Next’ to move ahead without re-entering the previously saved details."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "faq-145",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p135"
+  }
+}

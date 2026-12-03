@@ -1,0 +1,63 @@
+{
+  "packet_id": "p077",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Foreign Exchange Department",
+    "year": "2016-2019",
+    "depth": "2"
+  },
+  "document": {
+    "id": "md-10404",
+    "title": "Master Direction - Establishment of Branch Office (BO)/ Liaison Office (LO)/ Project Office (PO) or any other place of business in India by foreign entities",
+    "source_type": "master_direction",
+    "department": "Foreign Exchange Department",
+    "issued_on": "2016-01-01",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10404",
+    "reference_no": "RBI/FED/2015-16/6; FED Master Direction No.10/2015-16"
+  },
+  "chunk": {
+    "id": 3717,
+    "ordinal": 10,
+    "heading_path": [
+      "Master Direction - Establishment of Branch Office (BO) / Liaison Office (LO) / Project Office (PO) in India by foreign entities",
+      "3. Opening of bank account by BO/LO/PO"
+    ],
+    "section_no": null,
+    "token_count": 424,
+    "text": "ii. A BO may approach any AD Category-I Bank in India to open an account for its operations in India. Credits to the account should represent the funds received from Head Office through normal banking channels for meeting the expenses of the office and any legitimate receivables arising in the process of its business operations. Debits to this account shall be for the expenses incurred by the BO and towards remittance of profit/winding up proceeds.\n\niii. Any foreign entity except an entity from Pakistan who has been awarded a contract for a project by the Government authority/Public Sector Undertakings or are permitted by the AD to operate in India may open a bank account without any prior approval of the Reserve Bank. An entity from Pakistan shall need prior approval of Reserve Bank of India to open a bank account for its project office in India.\n\niv. AD Category – I banks can open non-interest bearing foreign currency account for POs in India subject to the following:\n\n(a) The PO has been established in India, with the general / specific permission of Reserve Bank of India, having the requisite approval from the concerned Project Sanctioning Authority concerned as per these Regulations.\n(b) The contract governing the project specifically provides for payment in foreign currency.\n(c) Each PO can open two foreign currency accounts, usually one denominated in USD and other in home currency of the project awardee, provided both are maintained with the same AD Category–I bank.\n(d) The permissible debits to the account shall be payment of project related expenditure and credits shall be foreign currency receipts from the Project Sanctioning Authority and remittances from parent/group company abroad or bilateral / multilateral international financing agency.\n(e) The responsibility of ensuring that only the approved debits and credits are allowed in the foreign currency account shall rest solely with the AD Category–I bank. Further, the accounts shall be subject to 100 per cent scrutiny by the Concurrent Auditor of the respective AD Category–I bank.\n(f) The foreign currency accounts have to be closed at the completion of the project."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 3716,
+      "heading_path": [
+        "Master Direction - Establishment of Branch Office (BO) / Liaison Office (LO) / Project Office (PO) in India by foreign entities"
+      ],
+      "text": "2. Procedure for applying\n\n(b) such BOs comply with Chapter XXII of the Companies Act, 2013; and (c) such BOs function on a stand-alone basis.\n\nIn the event of winding-up of business and for remittance of winding-up proceeds, the branch shall approach an AD Category – I bank with the documents as mentioned in para 10 under \"Closure of Liaison / Branch Office\".\n\n3. Opening of bank account by BO/LO/PO\n\ni. An LO may approach the designated AD Category I Bank in India to open an account to receive remittances from its Head Office outside India. It may be noted that an LO shall not maintain more than one bank account at any given time without the prior permission of Reserve Bank of India. The permitted Credits and Debits to the account shall be:\n\na. Credits\n\n1. Funds received from Head Office through normal banking channels for meeting the expenses of the office.\n2. Refund of security deposits paid from LO’s account or directly by the Head Office through normal banking channels.\n3. Refund of taxes, duties etc., received from tax authorities, paid from LO’s bank account.\n4. Sale proceeds of assets of the LO.\n\nb. Debits\n\nOnly for meeting the local expenses of the office."
+    },
+    "next": {
+      "chunk_id": 3718,
+      "heading_path": [
+        "Master Direction - Establishment of Branch Office (BO) / Liaison Office (LO) / Project Office (PO) in India by foreign entities",
+        "4. Annual Activity Certificate by BO/LO/PO"
+      ],
+      "text": "i. The Annual Activity Certificate (AAC) as at the end of March 31 each year along with the required documents needs to be submitted by the following:\n\n(a) In case of a sole BO/ LO/PO, by the BO/LO/PO concerned;\n(b) In case of multiple BOs / LOs, a combined AAC in respect of all the offices in India by the nodal office of the BOs / LOs.\n\nThe LO/BO needs to submit the AAC to the designated AD Category -I bank as well as Director General of Income Tax (International Taxation), New Delhi whereas the PO needs to submit the AAC only to the designated AD Category -I bank.\n\nii. The designated AD Category - I bank shall scrutinize the AACs and ensure that the activities undertaken by the BO/LO are being carried out in accordance with the terms and conditions of the approval given. In the event of any adverse findings reported by the auditor or noticed by the designated AD Category -I bank, the same should immediately be reported to the General Manager, Reserve Bank of India, CO Cell, New Delhi, along with the copy of the AAC and their comments thereon."
+    }
+  },
+  "suggested_types": [
+    "numeric",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-10404",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p077"
+  }
+}

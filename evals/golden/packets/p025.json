@@ -1,0 +1,61 @@
+{
+  "packet_id": "p025",
+  "stratum": {
+    "source_type": "faq",
+    "department": "Consumer Education and Protection Department",
+    "year": "2023+",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "faq-153",
+    "title": "Reserve Bank - Integrated Ombudsman Scheme, 2026",
+    "source_type": "faq",
+    "department": "Consumer Education and Protection Department",
+    "issued_on": "2026-07-01",
+    "url": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=153",
+    "reference_no": null
+  },
+  "chunk": {
+    "id": 2812,
+    "ordinal": 9,
+    "heading_path": [
+      "10. What is the Contact Center of RBI and how can it be accessed by complainants?"
+    ],
+    "section_no": null,
+    "token_count": 126,
+    "text": "10. What is the Contact Center of RBI and how can it be accessed by complainants?\n\nThe Contact Center assists complainants in obtaining information about the RBI grievance redress mechanism, the procedure for filing complaints and the status of complaints. The IVRS facility on Toll Free No. 14448 is available 24x7. The facility to connect to Contact Center personnel is available from 8:00 AM to 10:00 PM, Monday to Saturday except National Holidays, in English, Hindi and ten regional languages (Assamese, Bengali, Gujarati, Kannada, Marathi, Malayalam, Odia, Punjabi, Telugu, Tamil)."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 2811,
+      "heading_path": [
+        "9. What is the procedure for filing a complaint before the RBI Ombudsman?"
+      ],
+      "text": "9. What is the procedure for filing a complaint before the RBI Ombudsman?\n\n- Online: through the CMS portal at https://cms.rbi.org.in.\n- E-mail: by sending the complaint to crpc@rbi.org.in.\n- Physical mode: by sending the duly signed complaint form with supporting documents to Centralised Receipt and Processing Centre, Reserve Bank of India, Central Vista, Sector 17, Chandigarh - 160017."
+    },
+    "next": {
+      "chunk_id": 2813,
+      "heading_path": [
+        "11. Can complaints under RB-IOS, 2026 be filed through the Contact Center?"
+      ],
+      "text": "11. Can complaints under RB-IOS, 2026 be filed through the Contact Center?\n\nNo. Complaints cannot be filed directly through the Contact Center. The Contact Center can assist complainants by providing guidance on the procedure for filing complaints through CMS, e-mail or physical mode and by providing information on the status of complaints."
+    }
+  },
+  "suggested_types": [
+    "procedural",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "faq-153",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p025"
+  }
+}

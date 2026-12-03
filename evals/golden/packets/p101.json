@@ -1,0 +1,52 @@
+{
+  "packet_id": "p101",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Consumer Education and Protection Department",
+    "year": "2023+",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "md-13276",
+    "title": "Reserve Bank of India (Credit Information Companies - Internal Ombudsman) Directions, 2026",
+    "source_type": "master_direction",
+    "department": "Consumer Education and Protection Department",
+    "issued_on": "2026-01-14",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13276",
+    "reference_no": "RBI/CEPD/2025-26/386; CEPD.PRD.No.S1032/13.01.019/2025-26"
+  },
+  "chunk": {
+    "id": 16753,
+    "ordinal": 0,
+    "heading_path": [],
+    "section_no": null,
+    "token_count": 111,
+    "text": "In exercise of the powers conferred by Section 11 of the Credit Information Companies (Regulation) Act, 2005, the Reserve Bank of India, being satisfied that it is necessary and expedient in the public interest so to do, hereby, issues the Directions hereinafter specified.\n\nThese Directions are issued with a view to strengthen the Internal Grievance Redress mechanism within a Credit Information Companies (CIC) and ensure a speedy and meaningful resolution of customer complaints by enabling a review before their rejection, by an apex level authority within the CIC."
+  },
+  "neighbours": {
+    "prev": null,
+    "next": {
+      "chunk_id": 16754,
+      "heading_path": [
+        "Chapter I Preliminary"
+      ],
+      "text": "1. Short Title and Commencement\n\n(1) These Directions shall be called the Reserve Bank of India (Credit Information Companies - Internal Ombudsman) Directions, 2026.\n\n(2) These Directions shall come into force with immediate effect except clause 7(2), 14(2) and 14(4) which shall be complied with, latest by June 30, 2026.\n\n2. Suspension\n\n(1) The Reserve Bank, if it is satisfied that it is expedient so to do, may, by an order, suspend for such period as may be specified in the order, the operation of any or all of the provisions of these Directions, either generally or in relation to any specified regulated entity.\n\n(2) The Reserve Bank may by an order, extend from time to time, the period of any suspension ordered as aforesaid by such period, as it may deem fit.\n\n3. Applicability\n\n(1) The provisions of these Directions shall be applicable to Credit Information Companies, hereinafter collectively referred to as ‘CICs’ and individually as a ‘CIC’."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13276",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p101"
+  }
+}

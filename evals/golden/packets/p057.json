@@ -1,0 +1,69 @@
+{
+  "packet_id": "p057",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Internal Debt Management Department",
+    "year": "2016-2019",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "md-10476",
+    "title": "Master Direction – Operational Guidelines for Primary Dealers",
+    "source_type": "master_direction",
+    "department": "Internal Debt Management Department",
+    "issued_on": "2016-07-01",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10476",
+    "reference_no": "RBI/IDMD/2016-17/29; Master Direction IDMD.PDRD.01/03.64.00/2016-17"
+  },
+  "chunk": {
+    "id": 3747,
+    "ordinal": 8,
+    "heading_path": [
+      "Section I – Regulations governing Primary Dealers",
+      "2. Primary Market Activities",
+      "2.1 Underwriting of Dated G-Sec",
+      "2.1.1 Dated securities of Central Government"
+    ],
+    "section_no": null,
+    "token_count": 355,
+    "text": "(vi) Underwriting commission: All successful bidders in the ACU auction will be paid underwriting commission on the ACU segment as per the auction rules.\n\nThose PDs who succeed in the ACU for 4 per cent and above of the notified amount of the issue, will be paid commission on the MUC at the weighted average of all the accepted bids in the ACU. Others will get commission on the MUC at the weighted average rate of the three lowest accepted bids in the ACU. (vii) In the GOI securities auction, a PD should bid for an amount not less than its total underwriting obligation. If two or more issues are floated on the same day, the minimum bid amount will be applied to each issue separately. (viii) Underwriting commission will be paid on the amount accepted for underwriting by the RBI, irrespective of the actual amount of devolvement, by credit to the current account of the respective PDs at the RBI, Fort, Mumbai, on the date of issue of security. (ix) In case of devolvement, PDs would be allowed to set-off the accepted bids in the auction against their shortfall in underwriting commitment accepted by the RBI. Devolvement of securities, if any, on PDs will take place on pro-rata basis, depending upon the amount of underwriting obligation of each PD after setting off the successful bids in the auction. (x) RBI reserves the right to accept any amount of underwriting up to 100 per cent of the notified amount or even reject all the bids tendered by PDs for underwriting, without assigning any reason. (xi) An illustration on underwriting procedure is given in Annex III."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 3746,
+      "heading_path": [
+        "Section I – Regulations governing Primary Dealers",
+        "2. Primary Market Activities"
+      ],
+      "text": "PDs are expected to support the primary issues of dated securities of Central Government and State Government, T-Bills and CMBs through underwriting/bidding commitments. The related guidelines are as under:\n\n2.1 Underwriting of Dated G-Sec\n\n2.1.1 Dated securities of Central Government\n\n(i) The underwriting commitment on dated securities of Central Government will be divided into two parts - a) Minimum Underwriting Commitment (MUC), and b) Additional Competitive Underwriting (ACU). (ii) The MUC of each PD will be computed to ensure that at least 50 percent of the notified amount of each issue is mandatorily underwritten equally by all the PDs. The share under MUC will be uniform for all PDs, irrespective of their capital or balance sheet size. The remaining portion of the notified amount will be underwritten through an ACU auction. (iii) RBI will announce the MUC of each PD. In the ACU auction, each PD would be required to bid for an amount at least equal to its share of MUC. A PD cannot bid for more than 30 per cent of the notified amount in the ACU auction. (iv) The auction could be either uniform price-based or multiple price-based depending upon the market conditions and other relevant factors, which will be announced before the underwriting auction for each issue. (v) Bids will be tendered by the PDs within the stipulated time, indicating both the amount of the underwriting commitment and underwriting commission rates. A PD can submit multiple bids for underwriting. Depending upon the bids submitted for underwriting, RBI will decide the cut-off rate of commission and inform the PDs. (vi) Underwriting commission: All successful bidders in the ACU auction will be paid underwriting commission on the ACU segment as per the auction rules."
+    },
+    "next": {
+      "chunk_id": 3748,
+      "heading_path": [
+        "Section I – Regulations governing Primary Dealers",
+        "2. Primary Market Activities",
+        "2.1 Underwriting of Dated G-Sec",
+        "2.1.2 Dated securities of State Governments"
+      ],
+      "text": "(i) On announcement of an auction of State Development Loans (SDLs), which are dated securities of the State Governments, RBI may invite PDs to collectively bid to underwrite up to 100 per cent of the notified amount.\n(ii) The auction could be either uniform price-based or multiple price-based depending upon the market conditions and other relevant factors, which will be announced before the underwriting auction for each issue.\n(iii) A PD can bid to underwrite up to 30 per cent of the notified amount of the issue. If two or more issues are floated on the same day, the limit of 30% is applied by taking the notified amounts separately.\n(iv) Bids will be tendered by PDs within the stipulated time, indicating both the amount of the underwriting commitments and underwriting commission rates. A PD can submit multiple bids for underwriting.\n(v) Depending upon the bids submitted for underwriting, the RBI will decide the cut-off rate of commission and the underwriting amount up to which bids would be accepted and inform the PDs.\n(vi) RBI reserves the right to accept any amount of underwriting up to 100 per cent of the notified amount or even reject all the bids tendered by PDs for underwriting, without assigning any reason.\n(vii) In case of devolvement, PDs would be allowed to set-off the accepted bids in the auction against their shortfall in underwriting commitment accepted by the RBI. Devolvement of securities, if any, on PDs will take place on pro-rata basis, depending upon the amount of underwriting obligation of each PD after setting off the successful bids in the auction.\n(viii) Underwriting commission will be paid on the amount accepted for underwriting by the RBI, irrespective of the actual amount of devolvement, by credit to the current account of the respective PDs at the RBI, Fort, Mumbai, on the date of issue of security."
+    }
+  },
+  "suggested_types": [
+    "numeric",
+    "procedural",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-10476",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p057"
+  }
+}

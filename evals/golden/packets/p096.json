@@ -1,0 +1,64 @@
+{
+  "packet_id": "p096",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Regulation",
+    "year": "2023+",
+    "depth": "2"
+  },
+  "document": {
+    "id": "md-13078",
+    "title": "Reserve Bank of India (Local Area Banks – Credit Facilities) Directions, 2025",
+    "source_type": "master_direction",
+    "department": "Department of Regulation",
+    "issued_on": "2025-11-28",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13078",
+    "reference_no": "RBI/DOR/2025-26/229; DOR.CRE.REC.148/07-01-003/2025-26"
+  },
+  "chunk": {
+    "id": 11407,
+    "ordinal": 2,
+    "heading_path": [
+      "Chapter I - Preliminary",
+      "C. Definitions"
+    ],
+    "section_no": "(vii)",
+    "token_count": 321,
+    "text": "(vii)‘Default Loss Guarantee’ (DLG) means a contractual arrangement, called by whatever name, between the bank and another entity, under which the latter guarantees to compensate the bank, for the loss due to default up to a certain percentage of the loan portfolio of the bank, specified upfront. Any other implicit guarantee of similar nature, linked to the performance of the loan portfolio of the bank and specified upfront, shall also be covered under the definition of DLG.\n\n(viii) ‘Digital Lending’ means a remote and automated lending process, largely by use of seamless digital technologies for customer acquisition, credit assessment, loan approval, disbursement, recovery, and associated customer service.\n\n(ix) ‘Digital Lending Apps / Platforms’ (DLAs) means a mobile and / or web-based applications, on a standalone basis or as a part of suite of functions of an application with user interface that facilitate digital lending services. DLAs shall include applications of the bank as well as those operated by Lending Service Provider (LSP) engaged by bank for extending any credit facilitation services in conformity with extant outsourcing guidelines issued by the Reserve Bank.\n\n(x) ‘‘Guarantee’ means a contract to perform the promise, or discharge the liability, of a third person in the contingent case of his non-performance or default, in terms of The Indian Contract Act, 1872.\n\n(xi) ‘Guarantor’ means the party which issues the guarantee.\n\n(xii)‘Jewellery’ means items that are designed to be worn as personal adornments."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 11406,
+      "heading_path": [
+        "Chapter I - Preliminary"
+      ],
+      "text": "A. Short Title and Commencement\n\n1. These Directions shall be called the Reserve Bank of India (Local Area Banks– Credit Facilities) Directions, 2025.\n\n2. These Directions shall come into effect immediately upon its issuance, unless indicated otherwise.\n\nB. Applicability\n\n3. These Directions shall be applicable to Local Area Banks (hereinafter collectively referred to as ‘LABs’ / ‘banks’ and individually as a ‘LAB’ / ‘bank’).\n\nC. Definitions\n\n4.\n\n(1) For the purpose of these Directions, following definitions shall apply:\n\n(i) ‘Annual Percentage Rate’ (APR) means the same as defined under the Reserve Bank of India (Local Area Banks– Responsible Business Conduct) Directions, 2025.\n\n(ii) ‘Beneficiary’ means the party in whose favour the NFB facility is issued by a bank.\n\n(iii) ‘Bullet Repayment Loans’ means loans where both principal and interest are due for payment at the maturity of the loan.\n\n(iv) ‘Co-acceptance of bills’ means an undertaking to make payment to the drawer of the bill (seller / exporter) on due date if the buyer / importer fails to make the payment on that date.\n\n(v) ‘Collateral Security’ or ‘Collateral’ means an existing asset of the borrower pledged to the lender for availing and securing a credit facility extended by the lender to the borrower.\n\n(vi) ‘Consumption Loan’ means any permissible loan that does not fit the definition of ‘income generating loan’ as defined subsequently."
+    },
+    "next": {
+      "chunk_id": 11408,
+      "heading_path": [
+        "Chapter I - Preliminary",
+        "C. Definitions"
+      ],
+      "text": "(xiii) ‘Income Generating Loan’ means loans extended for the purpose of productive economic activities, such as farm credit, loans for business or commercial purposes, loans for creation or acquisition of productive assets etc.\n\n(xiv) ‘Lending Service Provider (LSP)’ means an agent of the bank (including another bank) who carries out one or more of bank’s digital lending functions, or part thereof, in customer acquisition, services incidental to underwriting and pricing, servicing, monitoring, recovery of specific loan or loan portfolio on behalf of the bank in conformity with extant outsourcing guidelines issued by the Reserve Bank.\n\nProvided that, while entities offering only Payment Aggregator (PA) services in terms of the extant instructions issued by the Reserve Bank shall remain out of the ambit of these Directions, any PA also performing the role of an LSP shall comply with Chapter III of these Directions.\n\n(xv) ‘Obligor’ means a party against whose obligations, financial or otherwise, a NFB facility has been issued. In the case of guarantees, the obligor may also be termed as ‘principal debtor’, as defined under the Indian Contract Act, 1872.\n\n(xvi) ‘Ornaments’ means items meant for use as adornment of any object, decorative items, or utensils, excluding those items that fall under the definition of jewellery as defined previously.\n\n(xvii) ‘Primary Gold’ and ‘Primary Silver’ means gold and silver in any form other than in the form of a jewellery, ornaments and coins."
+    }
+  },
+  "suggested_types": [
+    "definition",
+    "procedural",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13078",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p096"
+  }
+}

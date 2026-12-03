@@ -1,0 +1,55 @@
+{
+  "packet_id": "p113",
+  "stratum": {
+    "source_type": "faq",
+    "department": "unknown",
+    "year": "<=2015",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "faq-148",
+    "title": "QA 22 Accounts",
+    "source_type": "faq",
+    "department": null,
+    "issued_on": "2002-11-16",
+    "url": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=148",
+    "reference_no": null
+  },
+  "chunk": {
+    "id": 2792,
+    "ordinal": 4,
+    "heading_path": [
+      "5. In the absence of QA 22 account how the salary of foreign nationals be remitted?"
+    ],
+    "section_no": null,
+    "token_count": 120,
+    "text": "5. In the absence of QA 22 account how the salary of foreign nationals be remitted?\n\nIn terms of GOI notification No.SO.301(E) dated March 30, 2001, banks are free to allow remittance for maintenance of close relatives abroad not exceeding net salary (after deduction of taxes, contribution to provident fund and other deductions) of a person who is resident but not permanently resident in India and is a citizen of a foreign state other than Pakistan.\n\nTherefore, independent of QA 22 procedure, they may allow remittance of net salary."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 2791,
+      "heading_path": [
+        "4. Can ADs (banks) remit proceeds of such accounts on closure?"
+      ],
+      "text": "4. Can ADs (banks) remit proceeds of such accounts on closure?\n\nYes. But ADs (banks) should ensure that the funds to be repatriated outside India were either received from abroad or are of repatriable in nature or are permissible in terms of RBI notification No.FEMA.13/2000 dated 3rd May 2000."
+    },
+    "next": null
+  },
+  "suggested_types": [
+    "procedural",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "faq-148",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p113"
+  }
+}

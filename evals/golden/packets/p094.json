@@ -1,0 +1,68 @@
+{
+  "packet_id": "p094",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Foreign Exchange Department",
+    "year": "2016-2019",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "md-10205",
+    "title": "Master Direction – Opening and Maintenance of Rupee/Foreign Currency Vostro Accounts of Non-resident Exchange Houses",
+    "source_type": "master_direction",
+    "department": "Foreign Exchange Department",
+    "issued_on": "2016-01-01",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10205",
+    "reference_no": "RBI/FED/2015-16/16; FED Master Direction No.2/2015-16"
+  },
+  "chunk": {
+    "id": 3602,
+    "ordinal": 12,
+    "heading_path": [
+      "Master Direction - Opening and Maintenance of Rupee/ Foreign Currency Vostro Accounts of Non-resident Exchange Houses",
+      "4. Permitted Transactions",
+      "Note: No cash disbursement of remittances received is allowed under Rupee / Foreign Currency Drawing Arrangements.",
+      "A. Designated Depository Agency (DDA) Procedure"
+    ],
+    "section_no": "(c)",
+    "token_count": 287,
+    "text": "(c) The Exchange House will send to the drawee bank information about the total number and the aggregate value of drafts drawn and daily deposits in the DDA account. Transfer from the DDA account should be as frequently as possible and is subject to the stipulation as at 1(e) below.\n\n(d) The funds will be held in the DDA account under lien to the drawee bank. The only debits allowed from the DDA account will be (i) on account of transfer to the nostro account of the drawee bank where the DDA account is maintained with a bank other than the drawee bank, (ii) for crediting the Rupee vostro account of the Exchange House by selling permitted foreign currency to the drawee bank where the DDA account is maintained with the drawee bank.\n\n(e) It will be the responsibility of the Exchange House to arrange for the transfer of the sum collected on any particular day to the DDA account. The float period for the funds with DDA account will be decided by the drawee bank in consultation with the Exchange House subject to a maximum of five days.\n\n(f) The interest earned on the amount deposited by the Exchange House with the DDA as provided for at 1 (b) above, up to the date of transfer to the nostro account of the drawee bank will accrue to the Exchange House."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 3601,
+      "heading_path": [
+        "Master Direction - Opening and Maintenance of Rupee/ Foreign Currency Vostro Accounts of Non-resident Exchange Houses",
+        "4. Permitted Transactions",
+        "Note: No cash disbursement of remittances received is allowed under Rupee / Foreign Currency Drawing Arrangements."
+      ],
+      "text": "All other requirements under KYC/AML/CFT guidelines issued by the Reserve Bank of India from time to time shall be adhered to by the Partner Bank.\n\nvi. The Recipient Bank may seek additional information from the Partner Bank and shall report suspicious transactions to the FIU-IND with details of the Partner Bank through which they received the remittances.\n\n5 Types of Rupee Drawing Arrangements and Collateral Cover\n\nRupee Drawing Arrangements can be conducted under the Designated Depository Agency (DDA), Non-Designated Depository Agency (Non-DDA) and Speed Remittance procedures.\n\nA. Designated Depository Agency (DDA) Procedure\n\n(a) The Exchange House will be required to open a bank account in a convertible foreign currency (known as DDA account) in the name of the drawee bank (a/c - Exchange House) with an international bank acceptable to the drawee bank at a centre mutually agreed upon or with the drawee bank itself at the branch where the corresponding Rupee vostro account is maintained, with the prior approval of the Reserve Bank.\n\n(b) The Exchange House will, at the end of each day, arrive at the total drawings in Indian Rupees for the day and will convert the same into foreign currency which shall be deposited into the account of the drawee bank (a/c-Exchange House) [known as DDA account, as described at 1(a) above] on the next working day before noon."
+    },
+    "next": {
+      "chunk_id": 3603,
+      "heading_path": [
+        "Master Direction - Opening and Maintenance of Rupee/ Foreign Currency Vostro Accounts of Non-resident Exchange Houses",
+        "4. Permitted Transactions",
+        "Note: No cash disbursement of remittances received is allowed under Rupee / Foreign Currency Drawing Arrangements.",
+        "A. Designated Depository Agency (DDA) Procedure"
+      ],
+      "text": "(g) To ensure compliance of the above, the drawee bank in India will appoint a firm of practicing Chartered Accountants/ Auditors, operating in the country concerned to examine the daily drawings and deposits in the accounts with the DDA as well as transfer to the nostro account of the drawee bank. For this purpose, the Exchange House will undertake to allow the auditors to inspect the books, pay in vouchers, etc., of the Exchange House in so far as they pertain to Rupee drawing arrangement. Such inspections will be done at least once or twice every week by the auditors.\n\n(h) As an alternative to the appointment of auditors as mentioned in paragraph 1(g) above, the AD Category-I bank may depute a suitable official as their representative to the Exchange House to take up such functions so as to safeguard the interests of the AD Category-I bank.\n\n(i) The auditors / representative will promptly report the findings to the drawee bank. In case of default on the part of the Exchange House, the drawee bank will as per terms and conditions of agreement, terminate the agency arrangement under notice to the Exchange House. The termination will also be promptly reported to the Reserve Bank.\n\n(j) So long as the Exchange House complies with the guidelines, the drawee bank will ensure that the drafts issued are honoured at the branches mutually agreed to.\n\n(k) The remuneration payable to the auditors will be borne by the drawee banks."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-10205",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p094"
+  }
+}

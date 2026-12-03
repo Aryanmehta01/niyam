@@ -1,0 +1,66 @@
+{
+  "packet_id": "p006",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Regulation",
+    "year": "2023+",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "md-13111",
+    "title": "Reserve Bank of India (Small Finance Banks - Financial Statements: Presentation and Disclosures) Directions, 2025",
+    "source_type": "master_direction",
+    "department": "Department of Regulation",
+    "issued_on": "2025-11-28",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13111",
+    "reference_no": "RBI/DOR/2025-26/198; DOR.ACC.REC.No.117/21.04.018/2025-26"
+  },
+  "chunk": {
+    "id": 12987,
+    "ordinal": 68,
+    "heading_path": [
+      "Chapter-III Disclosure in financial statements – Notes to Accounts",
+      "C. Disclosure requirements",
+      "(i) Classification of advances and provisions held"
+    ],
+    "section_no": null,
+    "token_count": 449,
+    "text": "| Particulars |  | Loan outstanding |  | Average ticket size (₹ crore) | Average LTV ratio | Gross NPA (%) |\n| Particulars | Particulars | ₹ crore | As % of Total Loans | Average ticket size (₹ crore) | Average LTV ratio | Gross NPA (%) |\n| 1. Opening balance of the FY [(a)+(b)] |  |  |  |  |  |  |\n| (a) Consumption loans |  |  |  |  |  |  |\n|  | of which bullet repayment loans |  |  |  |  |  |\n| (b) Income generating loans |  |  |  |  |  |  |\n| 2. New loans sanctioned and disbursed during the FY [(c)+(d)] |  |  |  |  |  | NA |\n| (c) Consumption loans |  |  |  |  |  | NA |\n|  | of which bullet repayment loans |  |  |  |  |  |\n| (d) Income generating loans |  |  |  |  |  | NA |\n| 3. Renewals sanctioned and disbursed during the FY |  |  |  |  |  | NA |\n| 4. Top-up loans sanctioned and disbursed during the FY |  |  |  |  |  | NA |\n| 4. Loans repaid during the FY [(e)+(f)] |  |  |  |  | NA | NA |\n| (e) Consumption loans |  |  |  |  | NA | NA |\n|  | of which bullet repayment loans |  |  |  | NA | NA |\n| (f) Income generating loans |  |  |  |  | NA | NA |\n| 5. Non-Performing Loans recovered during the FY [(g) + (h)] |  |  |  |  | NA | NA |\n| (g) Consumption loans |  |  |  |  | NA | NA |\n|  | of which bullet repayment loans |  |  |  | NA | NA |\n| (h) Income generating loans |  |  |  |  | NA | NA |\n| 6. Loans written off during the FY [(i) + (j)] |  |  |  |  | NA | NA |\n| (i) Consumption loans |  |  |  |  | NA | NA |"
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 12986,
+      "heading_path": [
+        "Chapter-III Disclosure in financial statements – Notes to Accounts",
+        "C. Disclosure requirements",
+        "(i) Classification of advances and provisions held"
+      ],
+      "text": "(Amounts in ₹ crore)\n| Particulars | Current Year | Previous Year |\nTotal unsecured advances of the bank\nOut of the above, amount of advances for which intangible securities such as charge over the rights, licenses, authority, etc. have been taken\nEstimated value of such intangible securities\n\n(v) Factoring exposures\n\nFactoring exposures shall be separately disclosed.\n\n(vi) Intra-group exposures\n\nA bank shall make the following disclosures for the current year with comparatives for the previous year:\n\n(a) Total amount of intra-group exposures\n\n(b) Total amount of top 20 intra-group exposures\n\n(c) Percentage of intra-group exposures to total exposure of the bank on borrowers / customers\n\n(d) Details of breach of limits on intra-group exposures and regulatory action thereon, if any.\n\n(vii) Unhedged foreign currency exposure\n\nA bank shall disclose its policies to manage currency induced credit risk. The bank shall also disclose the incremental provisioning and capital held by it towards this risk.\n\n(viii) Loans against gold and silver collateral\n\n(a) Details of loans extended against eligible gold and silver collateral"
+    },
+    "next": {
+      "chunk_id": 12988,
+      "heading_path": [
+        "Chapter-III Disclosure in financial statements – Notes to Accounts",
+        "C. Disclosure requirements",
+        "(i) Classification of advances and provisions held"
+      ],
+      "text": "|  | of which bullet repayment loans |  |  |  | NA | NA |\n| (j) Income generating loans |  |  |  |  | NA | NA |\n7. Closing balance at the end of FY [(k) + (l)]\n(k) Consumption loans\nof which bullet repayment loans\n(l) Income generating loans\n\nNote:\n\n(i) The bank shall be guided by the Reserve Bank of India (Small Finance Banks – Credit Facilities) Directions, 2025, as amended from time to time.\n\n(ii) Information may be disclosed separately for loans against gold collateral and loans against silver collateral\n\n(iii) Average LTV ratio is calculated as ratio of sum of LTVs of loans at the time of sanction to total number of such loans.\n\n(b) Details of gold and silver collateral and auctions\n\n| Sr. No. | Particulars |  |  |\n| --- | --- | --- | --- |\n| (a) | Unclaimed gold or silver collateral at the end of the financial year (in grams) |  |  |\n| (b) | Number of loan accounts in which auctions were conducted |  |  |\n| (c) | Total outstanding in loan accounts mentioned in (b) |  |  |\n| (d) | Gold or silver collateral acquired during the FY due to default of loans (in grams) |  |  |\n| (e) | Gold or silver collateral auctioned during the FY (in grams) |  |  |\n| (f) | Recovery made through auctions during the FY (in ₹ crore) |  |  |\n| (g) | Recovery percentage: |  |  |\n| (h) |  | as % of value of gold or silver collateral |  |\n| (i) |  | as % of outstanding loan |  |"
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13111",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p006"
+  }
+}

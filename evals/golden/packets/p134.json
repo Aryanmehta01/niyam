@@ -1,0 +1,60 @@
+{
+  "packet_id": "p134",
+  "stratum": {
+    "source_type": "faq",
+    "department": "Internal Debt Management Department",
+    "year": "<=2015",
+    "depth": "2"
+  },
+  "document": {
+    "id": "faq-93",
+    "title": "Additional FAQs on Inflation Indexed Bonds (Accounting Norms)",
+    "source_type": "faq",
+    "department": "Internal Debt Management Department",
+    "issued_on": "2013-06-03",
+    "url": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=93",
+    "reference_no": null
+  },
+  "chunk": {
+    "id": 1787,
+    "ordinal": 1,
+    "heading_path": [
+      "Valuation (para nos. given are from our MC on investments)",
+      "3.1 Held to Maturity"
+    ],
+    "section_no": "i)",
+    "token_count": 120,
+    "text": "3.1 Held to Maturity\n\ni) Investments classified under HTM need not be marked to market and will be carried at acquisition cost, unless it is more than the face value, in which case the premium should be amortised over the period remaining to maturity. The banks should reflect the amortised amount in 'Schedule 13 - Interest Earned: Item II - Income on Investments', as a deduction. However, the deduction need not be disclosed separately. The book value of the security should continue to be reduced to the extent of the amount amortised during the relevant accounting period."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 1786,
+      "heading_path": [],
+      "text": "1. How will the daily changes in the inflation adjusted principal be accounted for, regarding\n\n(a) MTM\n(b) Interest\n(c) Book Value\n\nAns: The valuation criteria as specified for HTM, AFS and HFT would apply."
+    },
+    "next": {
+      "chunk_id": 1788,
+      "heading_path": [
+        "In the case of IIBs, face value will mean the inflation adjusted principal.",
+        "3.2 Available for Sale"
+      ],
+      "text": "3.2 Available for Sale\n\nThe individual scrips in the Available for Sale category will be marked to market at quarterly or at more frequent intervals. Domestic Securities under this category shall be valued scrip-wise and depreciation / appreciation shall be aggregated for each classification referred to in item 2(i) above and foreign investments under this category shall be valued scrip-wise and depreciation / appreciation shall be aggregated for five classifications (viz. Government securities (including local authorities), Shares, Debentures & Bonds, Subsidiaries and / or joint ventures abroad and Other investments (to be specified)). Further, the investment in a particular classification, both in domestic and foreign securities, may be aggregated for the purpose of arriving at net depreciation / appreciation of investments under that category. Net depreciation, if any, shall be provided for Net appreciation, if any, should be ignored. Net depreciation required to be provided for in any one classification should not be reduced on account of net appreciation in any other classification. The banks may continue to report the foreign securities under three categories (Government securities (including local authorities), Subsidiaries and / or joint ventures abroad and other investments (to be specified)) in the balance sheet. The book value of the individual securities would not undergo any change after the marking of market."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "faq-93",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p134"
+  }
+}

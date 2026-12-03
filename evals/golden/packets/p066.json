@@ -1,0 +1,62 @@
+{
+  "packet_id": "p066",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Financial Markets Regulation Department",
+    "year": "2023+",
+    "depth": "2"
+  },
+  "document": {
+    "id": "md-12784",
+    "title": "Reserve Bank of India (Forward Contracts in Government Securities) Directions, 2025",
+    "source_type": "master_direction",
+    "department": "Financial Markets Regulation Department",
+    "issued_on": "2025-02-21",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12784",
+    "reference_no": "RBI/2024-25/117; FMRD.DIRD.16/14.03.042/2024-25"
+  },
+  "chunk": {
+    "id": 4568,
+    "ordinal": 8,
+    "heading_path": [
+      "Notification No. FMRD.DIRD.17/14.03.042/2024-25 dated February 21, 2025 Reserve Bank of India (Forward Contracts in Government Securities) Directions, 2025 (Updated as on September 22, 2026)",
+      "5. Settlement and Unwinding"
+    ],
+    "section_no": "(iv)",
+    "token_count": 277,
+    "text": "(iv) A market participant may exit its position in a bond forward by unwinding the position with the original counterparty. A market maker may also exit its position in a bond forward by assigning the position to any other eligible market maker through novation subject to the following:\n\n(a) The novation shall be done at the prevailing market rates and with the prior consent of the remaining party, with the amount corresponding to the mark-to-market of the OTC derivative exchanged upfront between the transferor and the transferee.\n(b) The parties to a novation shall enter into a tripartite agreement wherein the transferee steps in the contract to face the remaining party and the transferor steps out. The original contract shall stand extinguished and shall be replaced by a new contract with identical terms/parameters to the original contract, except for the change in counterparty for the remaining party.\n(c) The transferor and the transferee may agree on the charge/fee between them for the transfer of the trade. The fees and their settlement terms may not form part of the novation agreement.\n(d) Market participants shall use any standard agreement devised or recommended by FIMMDA in consultation with market participants, or by a central counterparty for the purpose. Market participants may, alternatively, use a standard master agreement for novation transactions.[^1]"
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 4567,
+      "heading_path": [
+        "Notification No. FMRD.DIRD.17/14.03.042/2024-25 dated February 21, 2025 Reserve Bank of India (Forward Contracts in Government Securities) Directions, 2025 (Updated as on September 22, 2026)"
+      ],
+      "text": "4. Market-makers and Users\n\n4.2 Users\n\n4.2.1 Directions for Users\n\n(i) An eligible resident user may undertake long positions in bond forwards without any limit.\n(ii) An eligible user (resident and non-resident) may undertake covered short positions in bond forwards only for the purpose of hedging.\n(iii) To ensure that short positions undertaken by a user is covered, market-makers may call for any relevant information/documents from the user, who, in turn, shall be obliged to provide such information/document.\n(iv) A user with a covered short position in a bond forward shall exit its short position in case it ceases to hold the underlying government security.\n\n5. Settlement and Unwinding\n\n(i) A bond forward transaction may be physically-settled or cash-settled.\n\n(ii) A physically-settled bond forward transaction shall be settled through the Clearing Corporation of India Ltd. (CCIL) or any other clearing agency or clearing arrangement approved by the Reserve Bank for the purpose.\n\n(iii) A cash-settled bond forward transaction may be settled bilaterally or through any clearing arrangement approved by the Reserve Bank for the purpose."
+    },
+    "next": {
+      "chunk_id": 4569,
+      "heading_path": [
+        "Notification No. FMRD.DIRD.17/14.03.042/2024-25 dated February 21, 2025 Reserve Bank of India (Forward Contracts in Government Securities) Directions, 2025 (Updated as on September 22, 2026)"
+      ],
+      "text": "5. Settlement and Unwinding\n\nMarket participants may, alternatively, use a standard master agreement for novation transactions.[^1]\n\n(v) The settlement basis and market conventions for bond forward transactions shall be specified by the Fixed Income Money Market and Derivatives Association of India (FIMMDA), in consultation with market participants. FIMMDA may also prescribe standard documentation procedures for bond forward transactions. Market participants may, alternatively, use a standard master agreement for bond forward transactions.\n\n6. Market timing\n\nThe market timing for undertaking bond forward transactions shall be the market timing specified by the Reserve Bank for undertaking OTC Rupee Interest Rate Derivative transactions.\n\n7. Reporting\n\n(i) A market-maker shall report all bond forward transactions undertaken during the day to the Trade Repository (TR) of the CCIL before closure of the TR for the day. The reporting shall include, inter alia, details of the counterparties, the underlying government security, settlement type (cash-settled or physically- settled) and whether a short position is a covered or uncovered short position.\n\n(ii) Market-makers shall also report instances of unwinding, novation, bilateral settlement and settlement default to the TR."
+    }
+  },
+  "suggested_types": [
+    "procedural",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-12784",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p066"
+  }
+}

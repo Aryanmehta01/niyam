@@ -1,0 +1,62 @@
+{
+  "packet_id": "p088",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Financial Inclusion and Development Department",
+    "year": "2023+",
+    "depth": "2"
+  },
+  "document": {
+    "id": "md-12799",
+    "title": "Master Directions - Reserve Bank of India (Priority Sector Lending – Targets and Classification) Directions, 2025",
+    "source_type": "master_direction",
+    "department": "Financial Inclusion and Development Department",
+    "issued_on": "2025-03-24",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12799",
+    "reference_no": "RBI/FIDD/2024-25/128; Master Directions FIDD.CO.PSD.BC.13/04.09.001/2024-25"
+  },
+  "chunk": {
+    "id": 4579,
+    "ordinal": 5,
+    "heading_path": [
+      "CATEGORIES AND TARGETS UNDER PRIORITY SECTOR",
+      "6. Computation of Adjusted Net Bank Credit (ANBC)"
+    ],
+    "section_no": null,
+    "token_count": 442,
+    "text": "| Bank Credit in India [as prescribed in item No.VI of Form `A’ under Section 42(2) of the RBI Act, 1934] | I |\n| --- | --- |\n| Bills rediscounted with RBI and other approved Financial Institutions | II |\n| Net Bank Credit (NBC)* | III(I-II) |\n| Outstanding Deposits under RIDF and other eligible funds with NABARD, NHB, SIDBI and MUDRA Ltd in lieu of non-achievement of priority sector lending targets/sub-targets + outstanding PSLCs | IV |\n| Eligible amount for exemptions on issuance of long-term bonds for infrastructure and affordable housing as per [Reserve Bank of India (Resource Raising Norms) Directions, 2025 as applicable to Commercial Banks and Small Finance Banks][^2] | V |\n| [Advances extended in India out of the fresh FCNR (B) / NRE deposits (including deposits that are renewed upon maturity), qualifying for exemption from Cash Reserve Ratio (CRR) and Statutory Liquidity Ratio (SLR) requirements, as per the Reserve Bank of India (Cash Reserve Ratio and Statutory Liquidity Ratio) Fourth Amendment Directions dated August 25, 2026, as applicable to various banks. Note: The amount to be excluded from ANBC for computation of priority sector targets shall not exceed the outstanding FCNR (B) / NRE deposits eligible for exemption from maintenance of CRR / SLR in terms of the above Amendment Directions.] [^3] [^44] | VI |\n\n[^2] Substituted vide Reserve Bank of India (Priority Sector Lending – Targets and Classification) (Amendment) Directions, 2026 dated January 19, 2026\n[^3] Deleted vide Reserve Bank of India (Priority Sector Lending – Targets and Classification) Second Amendment Directions, 2026 dated August 07, 2026\n[^44] Modified vide Reserve Bank of India (Priority Sector Lending – Targets and Classification) Second Amendment Directions, 2026 dated August 07, 2026 and Reserve Bank of India (Priority Sector Lending – Targets and Classification) Third Amendment Directions, 2026 dated September 11, 2026"
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 4578,
+      "heading_path": [
+        "CATEGORIES AND TARGETS UNDER PRIORITY SECTOR"
+      ],
+      "text": "5. Categories under Priority Sector\n\nThe categories under priority sector are as follows:\n\n(i) Agriculture\n(ii) Micro, Small and Medium Enterprises\n(iii) Export Credit\n(iv) Education\n(v) Housing\n(vi) Social Infrastructure\n(vii) Renewable Energy\n(viii) Others\n\nThe details of eligible activities under the above categories are specified in Chapter III.\n\n6. Computation of Adjusted Net Bank Credit (ANBC)\n\n6.1 For the purpose of priority sector lending, ANBC shall be computed as follows:"
+    },
+    "next": {
+      "chunk_id": 4580,
+      "heading_path": [
+        "CATEGORIES AND TARGETS UNDER PRIORITY SECTOR",
+        "6. Computation of Adjusted Net Bank Credit (ANBC)"
+      ],
+      "text": "| Bank Credit in India [as prescribed in item No.VI of Form `A’ under Section 42(2) of the RBI Act, 1934] | I |\n| --- | --- |\n| Investments made by public sector banks in the Recapitalization Bonds floated by Government of India | VII |\n| Other investments eligible to be treated as priority sector (e.g. investments in securitisation notes) | VIII |\n| Bonds/debentures in Non-SLR categories under HTM category | IX |\n| For UCBs: Investments made after August 30, 2007 in permitted non SLR bonds held under ‘Held to Maturity’ (HTM) category | X |\nANBC (Other than UCBs) III + IV- (V+VI+VII) +VIII + IX\nANBC for UCBs III + IV - VI + X\n* For the purpose of priority sector computation only. Banks shall not deduct / net any amount like provisions, accrued interest, etc. from NBC."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-12799",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p088"
+  }
+}

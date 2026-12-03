@@ -1,0 +1,61 @@
+{
+  "packet_id": "p054",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Financial Markets Regulation Department",
+    "year": "2023+",
+    "depth": "2"
+  },
+  "document": {
+    "id": "md-12581",
+    "title": "Reserve Bank of India (Financial Benchmark Administrators) Directions, 2023",
+    "source_type": "master_direction",
+    "department": "Financial Markets Regulation Department",
+    "issued_on": "2023-12-28",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12581",
+    "reference_no": "RBI/2023-24/98; FMRD.FMSD.07/03.07.35/2023-24"
+  },
+  "chunk": {
+    "id": 4386,
+    "ordinal": 13,
+    "heading_path": [
+      "Notification No. FMRD.FMSD.08/03.07.035/2023-24 dated December 28, 2023",
+      "8. Directions for FBAs for administration of ‘non-significant benchmarks’"
+    ],
+    "section_no": null,
+    "token_count": 309,
+    "text": "FBAs shall develop an appropriate oversight function for the various aspects of the benchmark determination process and shall undertake a review of the methodology of the benchmark, at least once in a year.\n\niii. FBAs shall ensure effective internal controls over data collection, storage, processing and dissemination to maintain data security, confidentiality and integrity. FBAs shall have a business continuity plan and contingency procedures to overcome disruptions to normal business.\n\niv. FBAs shall have a Board approved policy to handle complaints related to benchmark administration.\n\nv. FBAs shall preserve all data in their possession in connection with the benchmarks they administer for a period of three years from the date of receipt/creation of data. Data related to any litigation/ dispute / arbitration / adjudication shall be preserved for a period of two years after final disposal of the case / litigation / dispute / arbitration / adjudication.\n\nvi. FBAs shall carry out periodic audit to verify the compliance to these Directions, their policies as well as any instructions that may be issued by the Reserve Bank from time to time.\n\nvii. The Reserve Bank, on being satisfied that it is necessary to do so, may mandate FBAs administering ‘non- significant benchmarks’ to comply with other provisions of these Directions as applicable to FBAs administering ‘significant benchmarks’. The Reserve Bank may also notify a ‘non-significant benchmark’ as a ‘significant benchmark’ and mandate its administrator to seek authorization from the Bank as an FBA administering ‘significant benchmark’."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 4385,
+      "heading_path": [
+        "Notification No. FMRD.FMSD.08/03.07.035/2023-24 dated December 28, 2023"
+      ],
+      "text": "7. Directions for administering ‘significant benchmarks’\n\nvii. Audit Trail and Data Preservation\n\na. FBAs shall retain all written records relating to the benchmarks for a period of five years, which shall be made readily available to the Reserve Bank.\n\nb. FBAs shall preserve all data in their possession in connection with ‘significant benchmarks’ for a period of ten years from the date of receipt/creation of data. Data related to any litigation/ dispute / arbitration / adjudication shall be preserved for a period of two years after final disposal of the case / litigation / dispute / arbitration / adjudication.\n\nviii. Benchmark Publication\n\na. FBAs shall make public the ‘significant benchmarks’, either on the day of their release or with a lag not exceeding 15 days from the release.\n\n8. Directions for FBAs for administration of ‘non-significant benchmarks’\n\ni. FBAs shall ensure that the benchmark is designed to be an accurate and reliable representation of the referenced (specified) financial instrument. FBAs shall document the methodology for calculating the benchmark that they are administering, including the procedure regarding the hierarchy of data inputs, exercise of expert judgment used and code of conduct for submitters of inputs, and publish the same on their official website. Any amendment to the methodology shall also be published at least 15 days prior to coming into effect of such amendments.\n\nii. FBAs shall develop an appropriate oversight function for the various aspects of the benchmark determination process and shall undertake a review of the methodology of the benchmark, at least once in a year."
+    },
+    "next": {
+      "chunk_id": 4387,
+      "heading_path": [
+        "Notification No. FMRD.FMSD.08/03.07.035/2023-24 dated December 28, 2023"
+      ],
+      "text": "9. Regulatory Oversight Framework\n\ni. All FBAs authorised under these Directions shall be subject to a regulatory oversight framework of the Reserve Bank under which the Reserve Bank may, inter alia, conduct onsite inspection or direct a special audit of the FBAs.\n\nii. The Reserve Bank may impose additional conditions or restrictions on an FBA if the FBA is found to be violating the conditions of these Directions or any other rules, regulations of conditions of authorisation.\n\n10. Reporting\n\ni. All FBAs authorised under these Directions shall submit to the Reserve Bank such data and reports within such timelines and in such formats as advised from time to time.\n\nii. FBAs shall also submit periodic return/report on their compliance with the directions/instructions issued by the Reserve Bank within such timelines and in such formats as advised from time to time."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-12581",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p054"
+  }
+}

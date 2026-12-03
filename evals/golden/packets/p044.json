@@ -1,0 +1,60 @@
+{
+  "packet_id": "p044",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Supervision",
+    "year": "2023+",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "md-13591",
+    "title": "Reserve Bank of India (Non-Banking Financial Companies – Digital Payment Security Controls) Directions, 2026",
+    "source_type": "master_direction",
+    "department": "Department of Supervision",
+    "issued_on": "2026-07-31",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13591",
+    "reference_no": "RBI/DoS/2026-27/462; DoS.CO.CSITEG.56/31.01.015/2026-27"
+  },
+  "chunk": {
+    "id": 17477,
+    "ordinal": 1,
+    "heading_path": [
+      "Chapter I - Preliminary"
+    ],
+    "section_no": "1",
+    "token_count": 256,
+    "text": "A. Short Title and Commencement\n\n1. These Directions shall be called the Reserve Bank of India (Non-Banking Financial Companies – Digital Payment Security Controls) Directions, 2026.\n\n2. These Directions shall come into effect immediately upon issuance.\n\nB. Applicability\n\n3. These Directions shall be applicable to Credit-Card issuing Non-Banking Financial Companies (hereinafter collectively referred to as ‘NBFCs’ and individually as ‘NBFC’).\n\n4. These Directions are applicable for digital payment products and services provided by the NBFC as detailed below:\n\n(1) Any digital payment product or service offered by the Credit-Card issuing NBFC to customers for carrying out financial transactions or non-financial transactions such as balance enquiry, set / change Personal Identification Number (PIN), mobile application registration, generation of one-time password (OTP), mini-statement, facility of checking transaction status, and option to the customer to raise dispute / grievance. Such digital payment products and services offered directly by the NBFC, or a system operated by any of the RBI authorised Payment System Operators (PSOs), and the associated IT assets (applications, systems, infrastructure) shall be considered for the scope of these Directions."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 17476,
+      "heading_path": [],
+      "text": "In exercise of the powers conferred under extant provisions of Chapter III-B of the Reserve Bank of India Act, 1934, Chapter IV of the Payment and Settlement Systems Act, 2007, Section 6 of the Factoring Regulation Act, 2011, and all other provisions / laws enabling the Reserve Bank of India (‘RBI’) in this regard, RBI being satisfied that it is necessary and expedient in the public interest so to do, hereby issues Directions hereinafter specified."
+    },
+    "next": {
+      "chunk_id": 17478,
+      "heading_path": [
+        "Chapter I - Preliminary",
+        "C. Definitions"
+      ],
+      "text": "5. The following definitions are sourced from Financial Stability Board (FSB) Cyber Lexicon unless explicitly mentioned otherwise. In these Directions, unless the context states otherwise, the terms herein shall bear the meaning assigned to them below:\n\n(1) ‘Availability’ - Property of being accessible and usable on demand by an authorised entity.\n\n(2) ‘Confidentiality’ - Property that information is neither made available nor disclosed to unauthorised individuals, entities, processes, or systems.\n\n(3) ‘Cyber’ - Relating to, within, or through the medium of the interconnected information infrastructure of interactions among persons, processes, data, and information systems.\n\n(4) ‘Cybersecurity’ - Preservation of confidentiality, integrity, and availability of information and / or information systems through the cyber medium. In addition, other properties, such as authenticity, accountability, non-repudiation, and reliability can also be involved.\n\n(5) ‘Cyber-attack’ - Malicious attempt(s) to exploit vulnerabilities through the cyber medium to damage, disrupt, or gain unauthorised access to assets.\n\n(6) ‘Distributed Denial of Service (DDoS)’ - A denial of service that is carried out using numerous sources simultaneously.\n\n(7) ‘Framework’ - A framework is a structured set of strategies, policies, procedures, methods, and best practices that guides organisational activities, enables governance, and supports the achievement of defined objectives.\n\n(Source: adapted from ISACA glossary)"
+    }
+  },
+  "suggested_types": [
+    "procedural",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13591",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p044"
+  }
+}

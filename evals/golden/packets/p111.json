@@ -1,0 +1,64 @@
+{
+  "packet_id": "p111",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Financial Markets Regulation Department",
+    "year": "2020-2022",
+    "depth": "2"
+  },
+  "document": {
+    "id": "md-12061",
+    "title": "Master Direction - Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2021",
+    "source_type": "master_direction",
+    "department": "Financial Markets Regulation Department",
+    "issued_on": "2021-04-01",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12061",
+    "reference_no": "RBI/2021-22/78; FMRD.DIRD.01/14.01.001/2021-22"
+  },
+  "chunk": {
+    "id": 4253,
+    "ordinal": 3,
+    "heading_path": [
+      "FINANCIAL MARKETS REGULATION DEPARTMENT Notification No. FMRD.DIRD.02 /14.01.001/2021-22 dated April 01, 2021",
+      "2. Definitions"
+    ],
+    "section_no": "(vii)",
+    "token_count": 334,
+    "text": "(vii) “Negotiated Dealing System-CALL” or “NDS-CALL” is the electronic trading platform for execution and reporting of transactions in Call, Notice and Term Money Markets;\n\n(viii) “Net Owned Fund” shall have the meaning assigned to it under the Explanation to section 45-IA of the Reserve Bank of India Act, 1934;\n\n(ix) “Notice Money” means borrowing or lending in unsecured funds for tenors up to and inclusive of 14 days excluding overnight borrowing or lending;\n\n(x) “Over-the-Counter markets” or “OTC markets” refers to markets where transactions are undertaken in any manner other than on exchanges and shall include those executed on electronic trading platforms;\n\n(xi) “Payment Bank” means a bank licensed under section 22 of the Banking Regulation Act, 1949 and governed by the terms of the “Reserve Bank Guidelines for Licensing of Payments Banks” dated November 27, 2014, as amended from time to time;\n\n(xii) “Primary Dealer” means a Non-Banking Financial Company that holds a letter of authorisation issued by the Reserve Bank to act as a Primary Dealer, in terms of the \"Guidelines for Primary Dealer in Government Securities Market\" dated March 29, 1995, as amended from time to time;\n\n(xiii) “Small Finance Bank” means a bank licensed under section 22 of the Banking Regulation Act, 1949 and governed by the terms of the “Reserve Bank Guidelines for Licensing of Small Finance Banks” dated November 27, 2014, as amended from time to time;\n\n(xiv) “Term Money” means borrowing or lending in unsecured funds for periods exceeding 14 days and up to one year."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 4252,
+      "heading_path": [
+        "FINANCIAL MARKETS REGULATION DEPARTMENT Notification No. FMRD.DIRD.02 /14.01.001/2021-22 dated April 01, 2021",
+        "2. Definitions"
+      ],
+      "text": "(a) For the purpose of these Directions, unless the context otherwise requires:\n\n(i) “Bank” means a banking company (including a Payment Bank and a Small Finance Bank) as defined in clause (c) of section 5 of the Banking Regulation Act, 1949 or a “regional rural bank”, a “corresponding new bank” or “State Bank of India” as defined in clauses (ja), (da) and (nc), of section 5 respectively thereof, or a “cooperative bank” as defined in clause (cci) of section 5 read with section 56 of the said Act;\n\n(ii) “Call Money” means borrowing or lending in unsecured funds on overnight basis;\n\n(iii) “Capital Funds” shall have the meaning assigned in the applicable capital regulations issued by the Department of Regulation of the Reserve Bank as amended from time to time and shall be calculated as per the latest audited balance sheet;\n\n(iv) “Electronic Trading Platform” or “ETP” shall have the meaning assigned in paragraph 2 (1) (iii) of the Electronic Trading Platform (Reserve Bank) Directions, 2018 dated October 05, 2018, as modified from time to time;\n\n(v) “Exchange” shall mean ‘recognised stock exchange’ and shall have the same meaning as assigned to in Section 2 (f) of the Securities Contract Regulation Act, 1956.\n\n(vi) “Fortnight” shall have the meaning assigned to it under section 42 of the Reserve Bank of India Act, 1934;"
+    },
+    "next": {
+      "chunk_id": 4254,
+      "heading_path": [
+        "FINANCIAL MARKETS REGULATION DEPARTMENT Notification No. FMRD.DIRD.02 /14.01.001/2021-22 dated April 01, 2021"
+      ],
+      "text": "2. Definitions\n\n(b) Words and expressions used but not defined in these Directions shall have the meaning assigned to them in the Reserve Bank of India Act, 1934.\n\n3. Participants\n\nThe following entities shall be eligible to participate in the Call, Notice and Term Money Markets, both as borrowers and lenders:\n\n(a) Scheduled Commercial Banks (excluding Local Area Banks);\n\n(b) Payment Banks;\n\n(c) Small Finance Banks;\n\n(d) Regional Rural Banks;\n\n(e) State Co-operative Banks, District Central Co-operative Banks and Urban Co-operative Banks (hereinafter Co-operative Banks); and\n\n(f) Primary Dealers.\n\n4. Prudential limits\n\n(a) Prudential limits in respect of outstanding lending transactions in the Call, Notice and Term Money Markets shall be decided by the participants with the approval of their Board within the regulatory framework of the exposure norms prescribed by the Department of Regulation of the Reserve Bank for the eligible participant concerned.\n\n(b) Prudential limits for outstanding borrowing transactions in the Call, Notice and Term Money Markets are set out in Table 1."
+    }
+  },
+  "suggested_types": [
+    "numeric",
+    "definition",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-12061",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p111"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "packet_id": "p109",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Currency Management",
+    "year": "2023+",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "md-13362",
+    "title": "Master Direction – Facility for Exchange of Notes and Coins",
+    "source_type": "master_direction",
+    "department": "Department of Currency Management",
+    "issued_on": "2026-04-01",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13362",
+    "reference_no": "RBI/DCM/2026-27/395; DCM (NE) No.G-2/08.07.18/2026-27"
+  },
+  "chunk": {
+    "id": 16906,
+    "ordinal": 15,
+    "heading_path": [
+      "Index",
+      "1.Facility for Exchange of Notes and Coins at Bank Branches",
+      "15. Digital Personal Data Protection Act, 2023"
+    ],
+    "section_no": "15.2",
+    "token_count": 86,
+    "text": "15.2 Wherever the collection of personal data is necessitated for compliance with forms under NRR, 2009 (as amended in 2018) and the instructions contained in this Master Direction, including, inter alia, the requirements prescribed under paragraphs 8.1 and 10.3, banks shall ensure that such data is processed in accordance with the applicable provisions of the DPDP Act, 2023, and the rules framed thereunder."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 16905,
+      "heading_path": [
+        "Index",
+        "1.Facility for Exchange of Notes and Coins at Bank Branches"
+      ],
+      "text": "13. Display of Notice Board\n\nAll bank branches are required to display at their branch premises, at a prominent place, a board indicating the availability of note and coin exchange facility with the legend, \"SOILED/ MUTILATED NOTES AND COINS ARE ACCEPTED AND EXCHANGED HERE\" for information of general public.\n\n14. Monitoring and Control\n\n14.1 The Senior Officers/ Zonal Managers/ Regional Managers of banks shall pay surprise visits to the branches/ CCs, record the position of compliance to the above measures in their visit reports and ensure prompt remedial action, wherever necessary.\n\n14.2 Non-compliance with any provision of this Master Direction shall be viewed as violation of instructions issued by the Reserve Bank of India and penalty, as applicable in terms of Master Direction on Incentives for Currency Distribution and Exchange and Penalties/ Penal Provisions for Bank Branches and Currency Chests for Deficiency in Rendering Customer Service and Reporting of Transactions/ Balances, shall be imposed.\n\n15. Digital Personal Data Protection Act, 2023\n\n15.1 The Digital Personal Data Protection (DPDP) Act, 2023, governs processing of digital personal data in a manner that recognizes both the right of individuals to protect their personal data and the need to process such personal data for lawful purposes. The rules under DPDP Act, 2023 have been notified by the Government on November 13, 2025."
+    },
+    "next": {
+      "chunk_id": 16907,
+      "heading_path": [
+        "Annex II",
+        "List of Circulars/ Master Directions/ Master Circulars withdrawn"
+      ],
+      "text": "| Sr. No. | Circular/ Notification No. | Date | Subject |\n| --- | --- | --- | --- |\n| 1. | DCM(NE)No. G-5/08.07.18/2025-26 | 01.04.2025 | Master Direction on Facilities for Exchange of Notes and Coins (including earlier Master Directions/ Master Circulars on the subject) |\n| 2. | DCM (CC) No.97527/03.41.01/2021-22 | 27.08.2021 | Review of incentive and other measures to enhance distribution of coins |\n| 3. | DCM (RMMT) No.S153/11.01.01/2021-22 | 10.08.2021 | Monitoring of Availability of Cash in ATMs |\n| 4. | DCM (NE) No.3057/08.07.18/2018-19 | 26.06.2019 | Acceptance of coins |\n| 5. | DCM (NE) No.657/08.07.18/2018-19 | 07.09.2018 | Amendments to Reserve Bank of India (Note Refund) Rules, 2009 |\n| 6. | RBI/2017-18/132 DCM (RMMT) No.2945/11.37.01/2017-18 | 15.02.2018 | Acceptance of coins |\n| 7. | DCM(NE)No.120/08.07.18/2016-17 | 14.07.2016 | Facility for Exchange of Soiled/ Mutilated/ Imperfect Notes |\n| 8. | DCM(NE)No.3498/08.07.18/2012-13 | 28.01.2013 | Facility for exchange of notes and coins |\n| 9. | DCM (Plg) No. G - 14/10.65.03/2013-14 | 10.10.2013 | Monetary Policy Statement for 2013-14- Distribution of Banknotes and Coins- Alternate Avenues |\n| 10. | DCM (Plg) No.G12/10.65.03/2013-14 | 10.09.2013 | Monetary Policy Statement for 2013-14- Distribution of Banknotes and Coins- Alternate Avenues |"
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13362",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p109"
+  }
+}

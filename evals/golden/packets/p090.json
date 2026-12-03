@@ -1,0 +1,67 @@
+{
+  "packet_id": "p090",
+  "stratum": {
+    "source_type": "notification",
+    "department": "Department of Banking Regulation",
+    "year": "<=2015",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "n-10084",
+    "title": "Gold Monetization Scheme, 2015",
+    "source_type": "notification",
+    "department": "Department of Banking Regulation",
+    "issued_on": "2015-10-22",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=10084&Mode=0",
+    "reference_no": "RBI/2015-16/211; Master Direction No.DBR.IBD.No.45/23.67.003/2015-16"
+  },
+  "chunk": {
+    "id": 19151,
+    "ordinal": 16,
+    "heading_path": [
+      "Chapter II Revamped Gold Deposit Scheme (R-GDS)",
+      "2.2 Types of deposits",
+      "2.2.2 Medium and Long Term Government Deposit (MLTGD)"
+    ],
+    "section_no": "(ii)",
+    "token_count": 329,
+    "text": "(ii) After lock-in period: The applicable interest rate shall be as under:\n\n| Type of deposit | Lock-in period | Actual period for which the deposit has run |  |\n| Type of deposit | Lock-in period | >3 years and < 5 years | ≥5 years and < 7 years |\n| --- | --- | --- | --- |\n| MTGD | 3 years | Applicable rate for MTGD at the time of deposit minus 0.25% | Applicable rate for MTGD at the time of deposit minus 0.125% |\n\n| Type of deposit | Lock-in period | Actual period for which the deposit has run |  |  |\n| Type of deposit | Lock-in period | >5 years and < 7 years | ≥ 7 years and < 12 years | ≥12 years and < 15 years |\n| --- | --- | --- | --- | --- |\n| LTGD | 5 years | Applicable rate for MTGD at the time of deposit minus 0.125% | Applicable rate for LTGD at the time of deposit minus 0.25% | Applicable rate for LTGD at the time of deposit minus 0.125% |\n\n(g) Interest on premature closure of the deposit due to default of loan taken against MLTGD before and after lock-in period\n\nThe amount payable to the depositor shall be calculated as a sum of (A) and (B), as indicated below:\n\n(A) Actual market value of the gold deposit on the day of withdrawal."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 19150,
+      "heading_path": [
+        "Chapter II Revamped Gold Deposit Scheme (R-GDS)",
+        "2.2 Types of deposits",
+        "2.2.2 Medium and Long Term Government Deposit (MLTGD)"
+      ],
+      "text": "(B) Interest payable on the value of the gold for the period of deposit at the applicable rate.\n\n(i) Before lock-in period: The applicable interest rate shall be as under:\n\n| Type of Deposit | Lock-in period | Actual period for which the deposit has run |  |  |  |\n| Type of Deposit | Lock-in period | Up to 6 months | >6 months and <1 year | ≥1 year and <2 years | ≥2 years and <3 years |\n| --- | --- | --- | --- | --- | --- |\n| MTGD | 3 years | No interest | Applicable rate for MTGD at the time of deposit minus 1.25% | Applicable rate for MTGD at the time of deposit minus 1.00% | Applicable rate for MTGD at the time of deposit minus 0.75% |\n\n| Type of Deposit | Lock-in period | Actual period for which the deposit has run |  |  |  |\n| Type of Deposit | Lock-in period | Up to 1 year | >1 year and <2 years | ≥2 years and <3 years | ≥3 years and <5 years |\n| --- | --- | --- | --- | --- | --- |\n| LTGD | 5 years | No interest | Applicable rate for MTGD at the time of deposit minus 1.00% | Applicable rate for MTGD at the time of deposit minus 0.75% | Applicable rate for MTGD at the time of deposit minus 0.25% |"
+    },
+    "next": {
+      "chunk_id": 19152,
+      "heading_path": [
+        "Chapter II Revamped Gold Deposit Scheme (R-GDS)",
+        "2.2 Types of deposits",
+        "2.2.2 Medium and Long Term Government Deposit (MLTGD)"
+      ],
+      "text": "(B) Interest payable on the value of the gold for the period of deposit at the applicable rate.\n\n(i) Before lock-in period: The applicable interest rate shall be as under:\n\n| Type of Deposit | Lock-in period | Actual period for which the deposit has run |  |  |  |\n| Type of Deposit | Lock-in period | Up to 6 months | >6 months and <1 year | ≥1 year and <2 years | ≥2 years and <3 years |\n| --- | --- | --- | --- | --- | --- |\n| MTGD | 3 years | No interest | Applicable rate for MTGD at the time of deposit minus 1.375% | Applicable rate for MTGD at the time of deposit minus 1.125% | Applicable rate for MTGD at the time of deposit minus 0.875% |\n\n| Type of Deposit | Lock-in period | Actual period for which the deposit has run |  |  |  |\n| Type of Deposit | Lock-in period | Up to 1 year | >1 year and <2 years | ≥2 years and <3 years | ≥3 years and <5 years |\n| --- | --- | --- | --- | --- | --- |\n| LTGD | 5 years | No interest | Applicable rate for MTGD at the time of deposit minus 1.125% | Applicable rate for MTGD at the time of deposit minus 0.875% | Applicable rate for MTGD at the time of deposit minus 0.375% |"
+    }
+  },
+  "suggested_types": [
+    "numeric",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "n-10084",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p090"
+  }
+}

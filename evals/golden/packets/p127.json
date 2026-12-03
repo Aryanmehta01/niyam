@@ -1,0 +1,65 @@
+{
+  "packet_id": "p127",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Financial Markets Regulation Department",
+    "year": "2016-2019",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "md-10485",
+    "title": "Master Direction - Risk Management and Inter-Bank Dealings",
+    "source_type": "master_direction",
+    "department": "Financial Markets Regulation Department",
+    "issued_on": "2016-07-05",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10485",
+    "reference_no": "RBI/FMRD/2016-17/31; FMRD Master Direction No. 1/2016-17"
+  },
+  "chunk": {
+    "id": 3844,
+    "ordinal": 26,
+    "heading_path": [
+      "PART C",
+      "[^8]3A. Transaction in Non-deliverable derivative contracts (NDDC)",
+      "4. Foreign Currency Accounts/ Investments in Overseas Markets"
+    ],
+    "section_no": "(i)",
+    "token_count": 382,
+    "text": "(i) Inflows into foreign currency accounts arise primarily from client-related transactions, swap deals, deposits, borrowings, etc. Authorised Dealers may maintain balances in foreign currencies up to the levels approved by the Board. They are free to manage the surplus in these accounts through overnight placement and investments with their overseas branches/correspondents subject to adherence to the gap limits approved by the Reserve Bank.\n\n(ii) Authorised Dealers are free to undertake investments in overseas markets up to the limits approved by their Board. Such investments may be made in overseas money market instruments and/or debt instruments issued by a foreign state with a residual maturity of less than one year and rated at least as AA (-) by Standard & Poor / FITCH IBCA or Aa3 by Moody's. For the purpose of investments in debt instruments other than the money market instruments of any foreign state, Authorised Dealers' Board may lay down country ratings and country - wise limits separately wherever necessary.\n\nNOTE: For the purpose of this clause, 'money market instrument' would include any debt instrument whose life to maturity does not exceed one year as on the date of purchase.\n\n(iii) AD Category-I banks may also invest the un-deployed FCNR (B) funds in overseas markets in long-term fixed income securities subject to the condition that the maturity of the securities invested in do not exceed the maturity of the underlying FCNR (B) deposits.\n\n(iv) Foreign currency funds representing surpluses in the nostro accounts may be utilised by Authorised Dealer Category-I banks for:\n\na) making loans to resident constituents for meeting their foreign exchange requirements or for the Rupee working capital/capital expenditure needs of exporters/ corporates who have a natural hedge or a risk management policy for managing the exchange risk subject to the prudential/interest-rate norms, credit discipline and credit monitoring guidelines in force."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 3843,
+      "heading_path": [
+        "PART C",
+        "[^8]3A. Transaction in Non-deliverable derivative contracts (NDDC)"
+      ],
+      "text": "Authorised Dealer Category-I banks having an IFSC Banking Unit (IBU) (as specified in circular no.RBI/2014-15/533.DBR.IBD.BC.14570/23.13.004/2014-15 dated April 1, 2015 (as amended from time to time)) and Standalone Primary Dealers authorised as Authorised Dealer Category-III may transact in Non-deliverable derivative contracts (NDDCs) with other AD Category-I banks having IBUs, Standalone Primary Dealers authorised as Authorised Dealer Category-III and banks overseas. Banks can undertake such transactions through their IBUs or through their branches in India or through their foreign branches (in case of foreign banks operating in India, through any branch of the parent bank). Such transactions can be cash-settled in INR or any foreign currency."
+    },
+    "next": {
+      "chunk_id": 3845,
+      "heading_path": [
+        "PART C",
+        "[^8]3A. Transaction in Non-deliverable derivative contracts (NDDC)",
+        "4. Foreign Currency Accounts/ Investments in Overseas Markets"
+      ],
+      "text": "b) extending credit facilities to Indian wholly owned subsidiaries/ joint ventures abroad in which at least 51 per cent equity is held by a resident company, subject to the guidelines issued by Reserve Bank (Department of Regulation).\n\n(v) Authorised Dealers may write-off/transfer to unclaimed balances account, un-reconciled debit/credit entries as per instructions issued by Department of Regulation, from time to time."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-10485",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p127"
+  }
+}

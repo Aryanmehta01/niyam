@@ -1,0 +1,63 @@
+{
+  "packet_id": "p108",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Financial Markets Regulation Department",
+    "year": "2023+",
+    "depth": "2"
+  },
+  "document": {
+    "id": "md-12765",
+    "title": "Master Direction - Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2025",
+    "source_type": "master_direction",
+    "department": "Financial Markets Regulation Department",
+    "issued_on": "2025-01-07",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12765",
+    "reference_no": "RBI/2024-25/126; FMRD.FMD.No.10/14.01.006/2024-25"
+  },
+  "chunk": {
+    "id": 4535,
+    "ordinal": 21,
+    "heading_path": [
+      "Part – 5A[^ix]",
+      "7A. Special Rupee Vostro Account Route"
+    ],
+    "section_no": "(i)",
+    "token_count": 325,
+    "text": "[***][^xxxiv] (ii) The primary responsibility of complying with all applicable limits for investment in Government securities shall lie with the SRVA holders and the AD Category – I banks where these accounts are maintained.\n\n7A.4.1 Investments in non-convertible debentures/bonds and commercial papers issued by an Indian company shall be in terms of the following:\n\n(i) The investments shall be subject to the investment limit and stipulations specified for FPI investments under the General Route as set out in paragraphs 4.2 and 4.4 of these Directions respectively.\nProvided that the minimum residual maturity requirement as set out in paragraph 4.4 (i) and the issue-wise limit as set out in paragraph 4.4 (iv) of these Directions shall not apply to investments made under the SRVA route.\n(ii) The primary responsibility of complying with all applicable limits for such investments shall lie with the SRVA holders and the AD Category – I banks where these accounts are maintained.[^xiii]\n\n7A.5. The amount of consideration for purchase of eligible instruments[^xiv] shall be paid out of the rupee surplus balance held in the SRVA and all sale/maturity proceeds and interest payments shall be credited to the same account.\n\n7A.6. AD Category – I banks shall:\n\n(i) open separate security accounts for SRVA holders for holding all their investments in Central Government securities (including Treasury Bills). Such accounts shall be opened by the AD Category – I banks only for persons that maintain SRVAs with them;"
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 4534,
+      "heading_path": [
+        "Part – 5A[^ix]",
+        "7A. Special Rupee Vostro Account Route"
+      ],
+      "text": "7A.1. Eligible investors: Persons resident outside India that maintain a Special Rupee Vostro Account (SRVA) in terms of A.P. (DIR Series) Circular No. 10 dated July 11, 2022 (hereinafter referred to as ‘SRVA holders’), using the rupee surplus balance maintained in the SRVA.\n\n7A.2. Eligible instruments: Central Government Securities (including Treasury Bills) and non-convertible debentures/bonds and commercial papers issued by an Indian company.\n\nExplanation: “non-convertible debentures/bonds issued by an Indian company” and “commercial papers issued by an Indian company” shall mean instruments as specified respectively at paragraph 1A(b) and paragraph 1A(c) of Schedule 1 to Foreign Exchange Management (Debt Instruments) Regulations, 2019 notified, vide, Notification No. FEMA. 396/2019-RB dated October 17, 2019.[^xii]\n\n7A.3. Investments in ‘specified securities’ included under the FAR shall be in terms of the same stipulations prescribed for FPIs in paragraph 6.3 of these Directions.\n\n7A.4. Investments in Central Government securities (including Treasury Bills) other than the ‘specified securities’ included under the FAR shall be in terms of the following:\n\n(i) The investments shall be subject to the investment limit and stipulations specified for FPI investments under the General Route as set out in paragraph 4.2 and 4.3 of these Directions respectively.\n[***][^xxxiv]\n(ii) The primary responsibility of complying with all applicable limits for investment in Government securities shall lie with the SRVA holders and the AD Category – I banks where these accounts are maintained."
+    },
+    "next": {
+      "chunk_id": 4536,
+      "heading_path": [
+        "Part – 5A[^ix]",
+        "7A. Special Rupee Vostro Account Route"
+      ],
+      "text": "Such accounts shall be opened by the AD Category – I banks only for persons that maintain SRVAs with them;\n\n(i-a) facilitate opening of separate demat accounts for SRVA holders for holding all their investments in non-convertible debentures/bonds and commercial papers issued by an Indian company;[^xv]\n\n(ii) facilitate SRVA holders to access Negotiated Dealing System-Order Matching (NDS-OM) Electronic Trading Platform for undertaking transactions in Central Government securities (including Treasury Bills);\n\n(iii) report to NDS-OM all over-the-counter transactions in Central Government securities (including Treasury Bills), undertaken by the SRVA holders outside that platform, in terms of extant guidelines;\n\n(iii-a) report the transactions by SRVA holders in non-convertible debentures/bonds and commercial papers issued by an Indian company to depository(ies) registered with SEBI, for reckoning them under the investment limits for corporate debt securities under the General Route;[^xvi]\n\n(iv) furnish any report/information relating to these transactions in such format and within such timelines as the Reserve Bank may prescribe; and\n\n(v) ensure that investment by SRVA holders in eligible instruments[^xvii] are in compliance with all applicable regulations and legal provisions."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-12765",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p108"
+  }
+}

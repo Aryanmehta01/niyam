@@ -1,0 +1,64 @@
+{
+  "packet_id": "p048",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Foreign Exchange Department",
+    "year": "2016-2019",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "md-11200",
+    "title": "Master Direction – Foreign Investment in India",
+    "source_type": "master_direction",
+    "department": "Foreign Exchange Department",
+    "issued_on": "2018-01-04",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11200",
+    "reference_no": "RBI/FED/2017-18/60; FED Master Direction No.11/2017-18"
+  },
+  "chunk": {
+    "id": 4064,
+    "ordinal": 86,
+    "heading_path": [
+      "Annex 7",
+      "Investment by a person resident outside India in an Investment Vehicle",
+      "3. Remittance of sale/ maturity proceeds"
+    ],
+    "section_no": null,
+    "token_count": 103,
+    "text": "The sale/ maturity proceeds (net of taxes) of the units may be remitted outside India or credited to the [^14]any repatriable foreign currency or Rupee account of the person concerned maintained in accordance with the Foreign Exchange Management (Deposit) Regulations, 2016.\n\n[^14] Modified vide Notification No. FEMA 395(3)/2025-RB dated January 15, 2025. Prior to modification it read as “NRE or FCNR(B)”."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 4063,
+      "heading_path": [
+        "Annex 7",
+        "Investment by a person resident outside India in an Investment Vehicle"
+      ],
+      "text": "1. Investment in units of an Investment Vehicle\n\n1.1 A person resident outside India (other than a citizen of Pakistan or Bangladesh) or an entity incorporated outside India (other than an entity incorporated in Pakistan or Bangladesh) is permitted, with effect from November 13, 2016, to invest in units of Investment Vehicles.\n\n1.2 The sale/ transfer/ redemption of units acquired/ purchased in accordance with this annex are subject to the regulations framed by SEBI or the directions issued by the RBI.\n\n1.3 An Investment vehicle can issue its units to a person resident outside India against swap of equity instruments of a Special Purpose Vehicle (SPV) proposed to be acquired by such Investment Vehicle.\n\n1.4 The portfolio investment by an AIF (Cat III) which has foreign investment is restricted to the securities/ instruments permitted for FPIs under NDI Rules.\n\n2. Mode of payment\n\n2.1 The amount of consideration should be paid as inward remittance from abroad through banking channels or by way of swap of shares of a Special Purpose Vehicle or out of funds held in [^13]any repatriable foreign currency or Rupee account maintained in accordance with the Foreign Exchange Management (Deposit) Regulations, 2016.\n\n[^13] Modified vide Notification No. FEMA 395(3)/2025-RB dated January 15, 2025. Prior to modification it read as “NRE or FCNR(B)”."
+    },
+    "next": {
+      "chunk_id": 4065,
+      "heading_path": [
+        "Annex 8",
+        "Investment in Depository receipts by a person resident outside India"
+      ],
+      "text": "1. Issue/ transfer of eligible instruments to a foreign depository for the purpose of issuance of depository receipts by eligible person(s)\n\n1.1 In terms of Depository Receipts Scheme, 2014 (DR Scheme, 2014), Depository Receipts can be issued against any security or unit in which a person resident outside India is allowed to invest under NDI Rules. These will be referred to as ‘eligible instruments’ for the purpose of this annex.\n\n1.2 A person is permitted to issue or transfer eligible instruments to a foreign depository for the purpose of issuance of depository receipts in accordance with the DR Scheme, 2014 and guidelines issued by Central Government in this regard.\n\n1.3 A domestic custodian can purchase eligible instruments on behalf of a person resident outside India, for the purpose of converting the instruments so purchased into depository receipts in terms of DR Scheme 2014.\n\n1.4 The aggregate of eligible instruments which may be issued or transferred to foreign depositories, along with eligible instruments already held by persons resident outside India, shall not exceed the limit on foreign holding of such eligible instruments under the Act, rules or regulations framed thereunder.\n\n1.5 The eligible instruments shall not be issued or transferred to a foreign depository for the purpose of issuing depository receipts at a price less than the price applicable to a corresponding mode of issue or transfer of such instruments to domestic investors under the applicable laws.\n\n2. Saving\n\n2.1 Depository Receipts issued under the Issue of Foreign Currency Convertible Bonds and Ordinary Shares (Through Depository Receipt Mechanism) Scheme, 1993 shall be deemed to have been issued under the corresponding provisions of DR Scheme 2014 and have to comply with the provisions laid out in this annex."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-11200",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p048"
+  }
+}

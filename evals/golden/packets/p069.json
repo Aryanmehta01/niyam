@@ -1,0 +1,65 @@
+{
+  "packet_id": "p069",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Financial Markets Regulation Department",
+    "year": "2023+",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "md-13214",
+    "title": "Master Direction – Reserve Bank of India (Rupee Interest Rate Derivatives) Directions, 2025",
+    "source_type": "master_direction",
+    "department": "Financial Markets Regulation Department",
+    "issued_on": "2025-12-08",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13214",
+    "reference_no": "RBI/FMRD/2025-26/380; FMRD.DIRD.No.06/14.03.046/2025-26"
+  },
+  "chunk": {
+    "id": 16640,
+    "ordinal": 14,
+    "heading_path": [
+      "Master Direction – Reserve Bank of India (Rupee Interest Rate Derivatives) Directions, 2025",
+      "5. Interest Rate Derivatives in the OTC Market",
+      "5.5 Transactions with Non-residents"
+    ],
+    "section_no": "(b)",
+    "token_count": 303,
+    "text": "(b) IRD transactions, including transactions in FCS-IRD, by non-residents with market-makers undertaken for purposes other than hedging, shall be subject to an overall limit, as specified below:\n\ni. The Price Value of a Basis Point (PVBP) of all outstanding IRD positions, including FCS-IRD positions shall not exceed the amount of ₹1,000 crore (PVBP cap).\n\nExplanation: The PVBP cap shall be calculated by making a gross addition, ignoring mathematical signs, of the PVBP of each non-resident.\n\nii. Market-makers shall not offer any IRD/ FCS-IRD to a non-resident for purposes other than hedging after the PVBP cap is reached.\n\niii. CCIL shall monitor and publish the utilisation of the PVBP limit on a daily basis. CCIL shall also publish the methodology for calculation of the PVBP limit.\n\n(c) Other Conditions\n\ni. All payments related to interest rate derivative transactions of a non-resident, excluding FCS-IRD transactions, may be routed through an INR account of the non-resident or, where the non-resident does not have an INR account in India, through a vostro account maintained with an Authorised Dealer bank in India. All payments related to FCS-IRD transactions may be routed through normal banking channels. The market-makers shall maintain complete details of such transactions."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 16639,
+      "heading_path": [
+        "Master Direction – Reserve Bank of India (Rupee Interest Rate Derivatives) Directions, 2025",
+        "5. Interest Rate Derivatives in the OTC Market"
+      ],
+      "text": "5.4 Purpose\n\nProvided that market-makers shall offer an IRD contract on Government Securities to a non-resident only for the purpose of hedging.\n\n(iv) A market-maker shall offer IRD products based on MMIFOR to users only for the purpose of hedging.\n\n5.5 Transactions with Non-residents\n\n(a) A market-maker may undertake IRD transactions, including FCS-IRD transactions with a non-resident directly or by way of a back-to-back arrangement for the purpose of hedging interest rate risk or otherwise, subject to the following:\n\n(i) The back-to-back arrangement may be put in place through an overseas entity (including overseas branches, IFSC Banking Units (IBUs), wholly owned subsidiaries or joint ventures of market-makers) provided that the overseas entity is eligible to deal with derivatives in the capacity of a dealer / market-maker as per the host jurisdiction laws and regulations.\n(ii) The wholly owned subsidiary / joint venture of a market-maker incorporated in India may undertake such transactions provided the wholly owned subsidiary / joint venture is a banking entity;\n(iii) IRD transactions undertaken globally by the offshore related parties of the market-maker in India shall be reported individually by either the market-maker in India or its related party(ies) to the Trade Repository (TR) of Clearing Corporation of India Ltd. (CCIL) in terms of the Annex-II; and\n(iv) The market-maker shall provide information regarding IRD transactions, including FCS-IRD transactions, undertaken through the overseas entity (including overseas branches, IBUs, wholly owned subsidiaries and joint ventures of the market-makers), as may be required by the Reserve Bank in the prescribed manner and time."
+    },
+    "next": {
+      "chunk_id": 16641,
+      "heading_path": [
+        "Master Direction – Reserve Bank of India (Rupee Interest Rate Derivatives) Directions, 2025",
+        "5. Interest Rate Derivatives in the OTC Market"
+      ],
+      "text": "5.5 Transactions with Non-residents\n\nAll payments related to FCS-IRD transactions may be routed through normal banking channels. The market-makers shall maintain complete details of such transactions.\n\nii. A non-resident shall ensure that its IRD transactions, including FCS-IRD transactions, conform to the applicable provisions of Foreign Exchange Management Act, 1999, and the rules, regulations and directions issued thereunder.\n\n5.6 Other Guidelines for Transactions in OTC markets\n\n(i) Any floating interest rate or price or index used in IRDs in OTC markets shall be a benchmark published by an FBA.\n\n(ii) A market-maker undertaking an IRD transaction through a broker shall ensure that the broker has been accredited by the Fixed Income Money Market and Derivatives Association of India (FIMMDA) for the purpose.\n\n(iii) An IRD transaction shall be settled bilaterally or through any clearing arrangement approved by the Reserve Bank for the purpose. An FCS-IRD transaction may also be settled as decided bilaterally by the counterparties.\n\n(iv) A market participant may exit its position in IRDs by unwinding the position with the original counterparty. A market maker may also exit its position in IRDs by assigning the position to any other eligible market maker(s) through novation subject to the following:\n\n(a) The novation shall be done at the prevailing market rates and with the prior consent of the remaining party, with the amount corresponding to the mark-to-market of the OTC derivative exchanged upfront between the transferor and the transferee."
+    }
+  },
+  "suggested_types": [
+    "numeric",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13214",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p069"
+  }
+}

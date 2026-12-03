@@ -1,0 +1,69 @@
+{
+  "packet_id": "p061",
+  "stratum": {
+    "source_type": "notification",
+    "department": "Financial Markets Regulation Department",
+    "year": "2023+",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "n-12594",
+    "title": "Risk Management and Inter-Bank Dealings – Hedging of foreign exchange risk",
+    "source_type": "notification",
+    "department": "Financial Markets Regulation Department",
+    "issued_on": "2024-01-05",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12594&Mode=0",
+    "reference_no": "RBI/2023-24/108; A. P. (DIR Series) Circular No. 13"
+  },
+  "chunk": {
+    "id": 19581,
+    "ordinal": 12,
+    "heading_path": [
+      "SECTION I",
+      "Facilities for Persons Resident in India (other than Authorised Dealers) and for Persons Resident outside India",
+      "2. Directions for OTC foreign exchange transactions",
+      "2.4 Other Directions"
+    ],
+    "section_no": "(i)",
+    "token_count": 310,
+    "text": "(i) While offering a foreign exchange derivative contract involving INR to a user, other than NDDCs involving INR offered to non-resident users, and during the life of such contracts, Authorised Dealers shall ensure that:\n\n(a) The same exposure has not been hedged using any another derivative contract;\n\n(b) The notional amount and tenor of the derivative contract does not exceed the value and tenor of the exposure;\n\n(c) In case the exposure ceases to exist, in full or in part, the user has appropriately adjusted the hedge to ensure adherence to (b) above, unless the original derivative contract is assigned against any other unhedged exposure. No adjustment to the hedge is required to be made if, in the considered opinion of the Authorised Dealer, the change in exposure is not material;\n\n(d) In cases where the value of the exposure falls below the notional of the derivative, the notional should be suitably adjusted unless such divergence has occurred on account of changes in the market value of the exposure, in which case the user may, at his discretion, continue with the derivative contract till its original maturity. No adjustment to the hedge is required to be made if, in the considered opinion of the Authorised Dealer, the change in exposure is not material;\n\n(e) Where the value of the exposure is not ascertainable with certainty, derivative contracts may be booked on the basis of reasonable estimates. Such estimates should be reviewed periodically to ensure compliance with (c) and (d) above."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 19580,
+      "heading_path": [
+        "SECTION I",
+        "Facilities for Persons Resident in India (other than Authorised Dealers) and for Persons Resident outside India",
+        "2. Directions for OTC foreign exchange transactions",
+        "2.3 Purpose"
+      ],
+      "text": "(i) Authorised Dealers may offer foreign exchange cash, tom and spot contracts, involving INR or otherwise, to users for permissible current or capital account transactions.\n\n(ii) Authorised Dealers may offer deliverable foreign exchange derivative contracts involving INR to users for the purpose of hedging.\n\n(iii) Authorised Dealer Category-I banks with an operating IFSC Banking Unit may offer NDDCs involving INR to resident users for the purpose of hedging and to non-resident users without any restriction in terms of purpose.\n\n(iv) Authorised Dealers may offer deliverable and non-deliverable foreign exchange derivative contracts not involving INR to users without any restriction in terms of purpose.\n\n(v) Authorised Dealers may offer foreign currency interest rate derivatives to users without any restriction in terms of purpose.\n\n(vi) Authorised Dealers may offer currency swaps to resident users, other than individuals, for the purpose of converting their INR liability into a foreign currency liability. In case of resident retail users, such conversion shall be subject to the existence of a natural hedge."
+    },
+    "next": {
+      "chunk_id": 19582,
+      "heading_path": [
+        "SECTION I",
+        "Facilities for Persons Resident in India (other than Authorised Dealers) and for Persons Resident outside India",
+        "2. Directions for OTC foreign exchange transactions",
+        "2.4 Other Directions"
+      ],
+      "text": "Such estimates should be reviewed periodically to ensure compliance with (c) and (d) above.\n\nProvided that Authorised Dealers shall permit users to take position up to USD 100 million equivalent of notional value (outstanding at any point of time), across all Authorised Dealers, for hedging contracted exposure without the requirement to establish the existence of underlying exposure. Authorised Dealers shall inform users that while they are not required to establish the existence of underlying exposure, they must ensure the existence of a valid underlying contracted exposure which has not been hedged using any other derivative contract and should be in a position to establish the same, if required.\n\n(ii) Authorised Dealers shall allow users to freely cancel and rebook derivative contracts. However, net gains (gains over and above losses, if any) on derivative contracts booked to hedge an anticipated exposure shall be passed on to the eligible user only at the time of the cash flow of the anticipated transaction. In case of part delivery, net gains shall be transferred on a pro-rata basis.\n\n(iii) Authorised Dealers may, in exceptional cases, pass on the net gains, if any, on derivative contracts booked to hedge an anticipated exposure whose underlying cash flow has not materialised, provided the Authorised Dealer is satisfied that the absence of cash flow is on account of factors which are beyond the control of the user. Such instances along with specific justification, shall be kept on record by the Authorised Dealer.\n\n(iv) Authorised Dealers may call for such documents from users as they deem necessary for complying with the requirements of these Directions."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "n-12594",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p061"
+  }
+}

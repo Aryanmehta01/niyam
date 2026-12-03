@@ -1,0 +1,61 @@
+{
+  "packet_id": "p014",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Regulation",
+    "year": "2023+",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "md-13141",
+    "title": "Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 2025",
+    "source_type": "master_direction",
+    "department": "Department of Regulation",
+    "issued_on": "2025-11-28",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13141",
+    "reference_no": "RBI/DOR/2025-26/169; DOR.AML.REC.No.88/14.01.002/2025-26"
+  },
+  "chunk": {
+    "id": 15097,
+    "ordinal": 95,
+    "heading_path": [
+      "Chapter X – Other Instructions"
+    ],
+    "section_no": "(3)",
+    "token_count": 264,
+    "text": "(3) The bank shall obtain the prior approval from senior management for establishing new correspondent banking relationships. However, the bank shall also take post facto-approval of the Board or the Committee empowered for this purpose.\n\n(4) The bank shall clearly document and understand the respective AML / CFT responsibilities of institutions involved.\n\n(5) In the case of payable-through-accounts, the correspondent bank shall be satisfied that the respondent bank has conducted CDD on the customers having direct access to the accounts of the correspondent bank and is undertaking ongoing 'due diligence' on them.\n\n(6) The correspondent bank shall ensure that the respondent bank is able to provide the relevant CDD information immediately on request.\n\n(7) The bank shall not enter into or continue a correspondent relationship with a shell bank.\n\n(8) The bank shall ensure that the respondent banks do not permit their accounts to be used by shell banks.\n\n(9) The bank shall be cautious of correspondent banking relationships with institutions located in jurisdictions which have strategic deficiencies or have not made sufficient progress in implementation of FATF Recommendations.\n\n(10) The bank shall ensure that respondent banks have KYC / AML policies and procedures in place and apply enhanced 'due diligence' procedures for transactions carried out through the correspondent accounts."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 15096,
+      "heading_path": [
+        "Chapter X – Other Instructions"
+      ],
+      "text": "72. Introduction of New Technologies: The bank shall identify and assess the ML / TF risks that may arise in relation to the development of new products and new business practices, including new delivery mechanisms, and the use of new or developing technologies for both new and existing products. Further, the bank shall ensure:\n\n(1) to undertake the ML / TF risk assessments prior to the launch or use of such products, practices, services, technologies; and\n\n(2) adoption of a risk-based approach to manage and mitigate the risks through appropriate EDD measures and transaction monitoring, etc.\n\n73. Correspondent Banking: The bank shall have a policy approved by its Boards, or by a committee headed by the Chairman / CEO / MD, to lay down parameters for approving cross-border correspondent banking and other similar relationships. In addition to performing normal CDD measures, such relationships shall be subject to the following conditions:\n\n(1) The bank shall gather sufficient information about a respondent bank to understand fully the nature of the respondent bank’s business and to determine from publicly available information the reputation of the respondent bank and the quality of supervision, including whether it has been subjected to a ML / TF investigation or regulatory action. The bank shall assess the respondent bank’s AML / CFT controls.\n\n(2) The information gathered in relation to the nature of business of the respondent bank shall include information on management, major business activities, purpose of opening the account, identity of any third-party entities that will use the correspondent banking services, regulatory / supervisory framework in the respondent bank’s home country among other relevant information."
+    },
+    "next": {
+      "chunk_id": 15098,
+      "heading_path": [
+        "Chapter X – Other Instructions"
+      ],
+      "text": "74. Wire Transfer\n\n(1) Information requirements for wire transfers for the purpose of this Direction:\n\n(i) All cross-border wire transfers shall be accompanied by accurate, complete, and meaningful originator and beneficiary information as mentioned below:\n\n(a) name of the originator;\n\n(b) the originator account number where such an account is used to process the transaction;\n\n(c) the originator’s address, or national identity number, or customer identification number, or date and place of birth;\n\n(d) name of the beneficiary; and\n\n(e) the beneficiary account number where such an account is used to process the transaction.\n\nIn the absence of an account, a unique transaction reference number should be included which permits traceability of the transaction.\n\n(ii) In case of batch transfer, where several individual cross-border wire transfers from a single originator are bundled in a batch file for transmission to beneficiaries, they (i.e., individual transfers) are exempted from the requirements of clause (i) above in respect of originator information, provided that they include the originator’s account number or unique transaction reference number, as mentioned above, and the batch file contains required and accurate originator information, and full beneficiary information, that is fully traceable within the beneficiary country."
+    }
+  },
+  "suggested_types": [
+    "procedural",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13141",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p014"
+  }
+}

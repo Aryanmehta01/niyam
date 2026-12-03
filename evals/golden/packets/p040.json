@@ -1,0 +1,60 @@
+{
+  "packet_id": "p040",
+  "stratum": {
+    "source_type": "faq",
+    "department": "Foreign Exchange Department",
+    "year": "2020-2022",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "faq-54",
+    "title": "Money Changing Activities",
+    "source_type": "faq",
+    "department": "Foreign Exchange Department",
+    "issued_on": "2021-10-21",
+    "url": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=54",
+    "reference_no": null
+  },
+  "chunk": {
+    "id": 1027,
+    "ordinal": 3,
+    "heading_path": [
+      "3. Whether a licence is mandatory for carrying out money changing business?"
+    ],
+    "section_no": null,
+    "token_count": 85,
+    "text": "3. Whether a licence is mandatory for carrying out money changing business?\n\nYes. Money changing business can be undertaken by entities authorised by the Reserve Bank under Section 10 of the Foreign Exchange Management Act, 1999. No person shall carry on money changing business without the possession of a valid licence issued by the Reserve Bank. Any person found undertaking money changing business without a valid licence is liable to be penalised under the Act ibid."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 1026,
+      "heading_path": [
+        "2. What is the objective behind allowing FFMCs to do business?"
+      ],
+      "text": "2. What is the objective behind allowing FFMCs to do business?\n\nTo widen the access of foreign exchange facilities to residents and tourists while ensuring efficient customer service through competition."
+    },
+    "next": {
+      "chunk_id": 1028,
+      "heading_path": [
+        "4. Who can apply for an FFMC licence?"
+      ],
+      "text": "4. Who can apply for an FFMC licence?\n\nThe applicant has to be a company registered under the Companies Act, 1956/ Companies Act 2013/ Registration of Companies (Sikkim) Act, 1961, having a minimum Net Owned Funds (NOF) of INR 25 lakh to apply for a single-branch FFMC licence and INR 50 lakh to apply for a multiple-branch FFMC licence."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "faq-54",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p040"
+  }
+}

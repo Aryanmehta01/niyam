@@ -1,0 +1,63 @@
+{
+  "packet_id": "p003",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Payment and Settlement Systems",
+    "year": "2023+",
+    "depth": "2"
+  },
+  "document": {
+    "id": "md-13760",
+    "title": "Reserve Bank of India (Digital Payments – Card-based transaction) Directions, 2026",
+    "source_type": "master_direction",
+    "department": "Department of Payment and Settlement Systems",
+    "issued_on": "2026-11-27",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13760",
+    "reference_no": "RBI/DPSS/2026-27/477; CO.DPSS.POLC.No.S910/02-14-001/2026-2027"
+  },
+  "chunk": {
+    "id": 19055,
+    "ordinal": 6,
+    "heading_path": [
+      "Chapter III – Security of card transactions",
+      "F. Relaxation in requirement of Additional Factor of Authentication"
+    ],
+    "section_no": "(a)",
+    "token_count": 313,
+    "text": "(a) Card transactions (including tokenised card transactions) shall adhere to provisions in Reserve Bank of India (Authentication mechanisms for digital payment transactions) Directions, 2025 dated September 25, 2025, as amended from time to time.\n\n(b) Exemption from AFA for commercial / corporate cards which are used for all travel bookings including Global Distribution System of International Air Transport Association (IATA) is permitted on the condition that card issuers issuing such cards should take an undertaking from such entities that “We accept that the AFA is mandated by RBI vide Reserve Bank of India (Authentication mechanisms for digital payment transactions) Directions, 2025 dated September 25, 2025 and use of such cards for travel CNP transactions without such AFA carries security risk and such cards are vulnerable to frauds”.\n\n(c) In case of Mail Order Telephone Order (MOTO) transactions, AFA mandate has to be complied with. Any MOTO transaction effected without AFA should carry additional information in the transaction alerts sent to cardholders that this transaction is effected by the card issuer without following the AFA mandated by RBI.\n\n(d) In case of small value card present transactions:\n\ni. The AFA requirement is relaxed for small value card present transactions using contactless technology subject to adherence to EMV standards for transactions up to ₹5,000/- per transaction.\n\nii. The limit of ₹5,000/- per transaction will be the limit set across all categories of merchants in the country where such contactless payments will be accepted."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 19054,
+      "heading_path": [
+        "Chapter II – Standards and arrangements",
+        "E. Arrangement with Card Networks for issue of Credit Cards"
+      ],
+      "text": "(a) Credit card issuers shall not enter into any arrangement or agreement with card networks[^1] that restrain them from availing the services of other card networks.\n\n(b) Card issuers shall provide an option to their eligible customers to choose from multiple card networks at the time of issue. For existing cardholders, this option may be provided at the time of the next renewal.\n\n(c) Card issuers and card networks shall ensure adherence to the above requirements in existing agreements at the time of amendment or renewal thereof, and in fresh agreements executed.\n\n(d) The provisions in paragraph-E(b) shall not be applicable to credit card issuers with number of active cards issued by them being 10 lakh or less in number. The provisions in paragraph-E shall not be applicable to the card issuers who issue credit cards on their own authorised card network.\n\n[^1] Authorised card networks: American Express Banking Corp., Diners Club International Ltd., MasterCard Asia/ Pacific Pte. Ltd., National Payments Corporation of India–Rupay, and Visa Worldwide Pte. Limited."
+    },
+    "next": {
+      "chunk_id": 19056,
+      "heading_path": [
+        "Chapter III – Security of card transactions",
+        "F. Relaxation in requirement of Additional Factor of Authentication"
+      ],
+      "text": "The limit of ₹5,000/- per transaction will be the limit set across all categories of merchants in the country where such contactless payments will be accepted.\n\niii. Beyond this transaction limit, the card has to be processed as a contact payment and AFA will be mandatory.\n\niv. Even for transaction values below this limit, the customer may choose to make payment as a contact payment, which has to be facilitated by both issuing and acquiring banks. In other words, customers cannot be compelled to do a contactless payment.\n\nv. Issuer banks are free to facilitate customers to set lower per-transaction limits. The responsibility for authorising the contactless payment based on such card-based limits will lie with issuer banks.\n\nvi. Suitable velocity checks (i.e., how many such small value transactions will be allowed in a day / week / month) may be put in place by banks as considered appropriate.\n\nvii. The contactless cards should necessarily be chip cards adhering to EMV payment standard, so as to be acceptable across the existing card acceptance infrastructure which are EMV compliant based on the earlier mandate in this regard.\n\nviii. The above relaxations do not apply to ATM transactions and CNP transactions irrespective of the transaction value."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13760",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p003"
+  }
+}

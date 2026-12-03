@@ -1,0 +1,64 @@
+{
+  "packet_id": "p005",
+  "stratum": {
+    "source_type": "notification",
+    "department": "Department of Payment and Settlement Systems",
+    "year": "2023+",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "n-12744",
+    "title": "Directions for Central Counterparties (CCPs)",
+    "source_type": "notification",
+    "department": "Department of Payment and Settlement Systems",
+    "issued_on": "2024-10-28",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12744&Mode=0",
+    "reference_no": "RBI/2024-2025/85; DPSS.CO.RLVPD.No.S789/02.07.038/2024-25"
+  },
+  "chunk": {
+    "id": 19842,
+    "ordinal": 15,
+    "heading_path": [
+      "Annex",
+      "9. Committees of the Board",
+      "(4) Technical Committee"
+    ],
+    "section_no": "(1)",
+    "token_count": 310,
+    "text": "(1) Every authorised CCP shall constitute a Technical Committee (TC) of the Board which shall be chaired by an Independent Director, who is sufficiently knowledgeable in the field of Information Technology. The TC shall meet with a quorum of three members, at least once in a quarter.\n\n(2) The Committee may invite senior officials and external independent experts to attend its meeting.\n\n(3) The TC shall formulate a detailed Information Technology policy which shall be approved by the Board. The Committee shall review the policy annually.\n\n(4) The TC shall act in accordance with the terms of reference specified in writing by the Board which shall, inter alia, include but is not limited to -\n\n(a) Guide in preparation of IT Strategy and ensure that the IT Strategy aligns with the overall strategy of the CCP towards accomplishment of its business objectives;\n(b) Satisfy itself that the IT Governance and Information Security Governance structure fosters accountability, is effective and efficient, has adequate skilled resources, well defined objectives and unambiguous responsibilities for each level in the organisation;\n(c) Ensure that the CCP has put in place processes for assessing and managing IT and cybersecurity risks;\n(d) Advise on IT policies / approaches to be adopted;\n(e) Advise on key IT decisions that are critical for the CCPs business;\n(f) Oversee the IT related resources, systems and infrastructure;\n(g) Review the business continuity management processes and disaster recovery drills that are undertaken periodically, including their adequacy and effectiveness."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 19841,
+      "heading_path": [
+        "Annex",
+        "9. Committees of the Board",
+        "(3) Audit Committee"
+      ],
+      "text": "(h) monitoring the end use of funds raised through public offers and related matters; (i) such other matters as may be specified under Companies Act, 2013 or the Act or rules / regulations thereunder.\n\n(4) The Audit Committee may call for the comments of the auditors about internal control systems, the scope of audit, including the observations of the auditors and review of financial statements before their submission to the Board and may also discuss any related issues with the internal and statutory auditors and the management of the CCP.\n\n(5) The Audit Committee shall have authority to investigate into any matter in relation to the items specified in sub-section (2) or referred to it by the Board and for this purpose shall have power to obtain professional advice from external sources and have full access to information contained in the records of the CCP.\n\n(6) The auditors of a CCP and senior management personnel shall have a right to be heard in the meetings of the Audit Committee when it considers the auditors’ report but shall not have the right to vote.\n\n(7) The authorised CCP shall appoint internal auditor and statutory auditor in accordance with the requirements under the Companies Act, 2013 and such other auditors as may be specified by RBI from time to time under the Act and the rules or regulations thereunder."
+    },
+    "next": {
+      "chunk_id": 19843,
+      "heading_path": [
+        "Annex"
+      ],
+      "text": "9. Committees of the Board\n\n(5) Regulatory Compliance Committee\n\n(1) Every authorised CCP shall constitute a Regulatory Compliance Committee of the Board which shall be chaired by an Independent Director.\n\n(2) The Regulatory Compliance Committee shall act in accordance with the terms of reference specified in writing by the Board which shall, inter alia, include but is not limited to –\n\n(a) Review the compliance to directions issued by the Regulator\n(b) Monitor the compliance of inspection recommendations.\n\n(6) Other Committees\n\nThe authorised CCP shall constitute such other Committees as may be prescribed under the Companies Act, 2013 or specified by RBI under the Act or rules or regulations thereunder.\n\n10. Compliance Officer\n\n(1) The authorised CCP shall designate a Compliance Officer.\n\n(2) The Compliance Officer shall be responsible for monitoring the compliance of the Act and rules or regulations thereunder, as also the guidelines issued by other regulatory bodies, and other Acts, as applicable.\n\n(3) The Compliance Officer shall:\n\n(a) administer the compliance policies and procedures established by the Board and report the status to the Regulatory Compliance Committee;\n(b) establish procedures for the effective remediation of instances of non-compliance;\n(c) ensure that the relevant persons involved in the compliance function are not involved in the performance of the services or activities they monitor and that any conflicts of interest of such persons are properly identified and eliminated.\n\n11. Disclosure\n\nThe authorised CCP shall ensure timely and accurate disclosure to RBI on all material matters including the financial position, rights and obligations of users, performance, ownership, and governance as specified by RBI from time to time."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "n-12744",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p005"
+  }
+}

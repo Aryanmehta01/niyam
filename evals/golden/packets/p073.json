@@ -1,0 +1,60 @@
+{
+  "packet_id": "p073",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Currency Management",
+    "year": "2023+",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "md-13360",
+    "title": "Master Direction on Incentives for Currency Distribution and Exchange and Penalties / Penal Provisions for Bank Branches and Currency Chests for Deficiency in Rendering Customer Service and Reporting of Transactions / Balances",
+    "source_type": "master_direction",
+    "department": "Department of Currency Management",
+    "issued_on": "2026-04-01",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13360",
+    "reference_no": "RBI/DCM/2026-27/393; DCM (CC) No. G-3/03.06.001/2026-27"
+  },
+  "chunk": {
+    "id": 16830,
+    "ordinal": 6,
+    "heading_path": [
+      "Chapter III – Penalties for Deficiency in Rendering Customer Service and Non-compliance with Guidelines on CC Operations"
+    ],
+    "section_no": null,
+    "token_count": 197,
+    "text": "The Reserve Bank of India has a mandate to issue banknotes and the banks are fulfilling this mandate by dispensing banknotes to the public through their wide network of branches and ATMs. Banks / White Label ATM Operators (WLAOs) shall strengthen their systems/ mechanisms to monitor availability of cash in ATMs and ensure timely replenishment to avoid cash-outs.\n\nAll bank branches have been advised to provide customer service to the members of public in terms of Master Direction on Facility for Exchange of Notes and Coins keeping in view the objectives of Clean Note Policy. Further, terms and conditions / guidelines governing the entrustment of CC responsibilities to the banks are prescribed in the MoA signed with the CC holding banks as also conveyed at the time of granting approval for opening of CCs. Compliance with these terms and conditions / guidelines / provision of customer services are verified from time to time by RBI Regional Offices / officials through inspection of CCs, incognito visits etc."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 16829,
+      "heading_path": [
+        "Chapter II - Scheme of Incentives"
+      ],
+      "text": "1. Incentives\n\n| Sr. No. | Nature of Service | Particulars of Incentives/ Service Charges |\n| --- | --- | --- |\n| 1.4 | Cash deposit by non-chest branches under Linkage scheme with CCs | Service charge to be levied by the CC on the non-chest branches a. Large modern CCs[^2] – ₹11/- per 100 pieces. b. Other CCs – ₹8/- per 100 pieces. |\n\n2. Operational instructions on payment of performance-based incentive\n\n2.1 The incentives in respect of bank notes shall be paid on the basis of:\n\n2.1.1 Soiled notes actually received in the Issue Office of the RBI\n\n2.1.2 Adjudicated notes received along with the SNR or sent separately by registered/ insured post in a sealed cover to the RBI.\n\n2.2 The incentive for distribution of coins shall be paid on the basis of net withdrawal from the CC.\n\n2.3 The CC holding banks shall raise invoice to RBI for claiming incentives.\n\n2.4 The CC branch shall pass on the incentive to the linked branches for the soiled notes deposited/ coins distributed/ mutilated notes adjudicated by them on pro-rata basis.\n\n2.5 The distribution of coins shall be verified by RBI Regional Offices through inspection of CCs/ incognito visit to branches, etc.\n\n[^2] Large modern CCs are those CCs which fulfil the Minimum Standards for a CC as detailed in the circular RBI/2018-19/166 DCM(CC) No. 2842/03.39.01/2018-19 dated April 08, 2019."
+    },
+    "next": {
+      "chunk_id": 16831,
+      "heading_path": [
+        "Chapter III – Penalties for Deficiency in Rendering Customer Service and Non-compliance with Guidelines on CC Operations"
+      ],
+      "text": "Any non-compliance with guidelines and MoA, deficiencies in exchange of notes and coins, remittances sent to RBI, replenishment of cash in ATMs, operations of CCs etc., will attract penalty as mentioned below:\n\n1. Penalties for bank branches for deficiency in rendering customer service\n| Sr. No. | Nature of Irregularity | Penalty |\n| --- | --- | --- |\n| 1.1 | Deficiency in service in providing exchange facilities, as detected by RBI officials e.g. a) Non-issue of coins over the counter to any member of public despite having stock. b) Non acceptance of lower denomination notes (i.e. denomination of ₹50 and below) tendered by members of public and linked bank branches for exchange/ deposit. c) Refusal by any bank branch[^3] to exchange soiled/ mutilated/ imperfect notes tendered by any member of public. | ₹10,000/- for any deficiency of service. ₹5 lakh in case there are more than 5 instances of deficiency in service by the branch in a calendar year or earlier. The levy of such penalty shall be placed in public domain. Penalty shall be levied immediately. |\n| 1.2 | Counterfeit notes detected in ATM dispensations / disbursement over the counter or wilful non-impounding of counterfeit notes detected at the banks. | A monetary penalty of ₹10,000 (Rupees Ten Thousand) per instance shall be imposed for counterfeit notes detected in ATM dispensations/ disbursement over the counter or for wilful non-impounding of counterfeit notes detected at the banks. This shall also be applicable to WLAOs. |\n\n[^3] Small Finance Banks (up to two years from the commencement of their banking business) and Payment Banks may exchange mutilated and imperfect notes at their option."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13360",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p073"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "packet_id": "p095",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Payment and Settlement Systems",
+    "year": "2020-2022",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "md-12156",
+    "title": "Master Directions on Prepaid Payment Instruments (PPIs)",
+    "source_type": "master_direction",
+    "department": "Department of Payment and Settlement Systems",
+    "issued_on": "2021-08-27",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12156",
+    "reference_no": "RBI/DPSS/2021-22/82; CO.DPSS.POLC.No.S-479/02.14.006/2021-22"
+  },
+  "chunk": {
+    "id": 4287,
+    "ordinal": 17,
+    "heading_path": [
+      "Master Directions on Prepaid Payment Instruments (MD-PPIs)",
+      "8. Cross-border transactions",
+      "8.2 PPIs for credit towards cross-border inward remittances"
+    ],
+    "section_no": "8.3",
+    "token_count": 250,
+    "text": "(a) Bank and non-bank PPI issuer, appointed as Indian agent of authorised overseas principals, shall be permitted to issue full-KYC PPIs to beneficiaries of inward remittances under the Money Transfer Services Scheme (MTSS) of RBI;\n(b) Such PPIs shall be issued in adherence to extant norms under the MTSS Guidelines issued by Foreign Exchange Department (FED), RBI;\n(c) Amounts only upto Rs.50,000/- from individual inward MTSS remittances shall be permitted to be loaded / reloaded in full-KYC PPIs issued to beneficiaries. Amount in excess of Rs.50,000/- shall be paid by credit to a bank account of the beneficiary. Full details of the transactions shall be maintained on record for scrutiny;\n(d) Roles and responsibilities of PPI issuer shall be distinct from roles and responsibilities as Indian Agents under MTSS; and\n(e) Such PPIs may not be issued as a separate category of PPI.\n\n8.3 Foreign Exchange PPIs: Entities authorised under FEMA to issue foreign exchange denominated PPIs shall be outside the purview of this MD."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 4286,
+      "heading_path": [
+        "Master Directions on Prepaid Payment Instruments (MD-PPIs)",
+        "8. Cross-border transactions"
+      ],
+      "text": "The use of INR denominated PPIs for cross-border transactions shall not be permitted except as under:\n\n8.1 PPIs for cross-border outward transactions\n\n(a) Full-KYC PPIs issued by banks having AD-I licence shall be permitted to be used in cross-border outward transactions (only for permissible current account transactions under FEMA viz. purchase of goods and services), subject to adherence to extant norms governing such transactions;\n(b) PPIs shall not be used for any cross-border outward fund transfer and / or for making payments under Liberalised Remittances Scheme (LRS). Prefunding of online merchant’s account shall not be permitted using such Rupee denominated PPIs;\n(c) PPI issuer shall enable the facility of cross-border outward transactions only on explicit request of the PPI holders and shall apply a per transaction limit not exceeding Rs.10,000/-, while per month limit shall not exceed Rs.50,000/- for such cross-border transactions;\n(d) In case such PPIs are issued in card form, it shall be ensured that they are EMV Chip and PIN compliant; and\n(e) Such PPIs may not be issued as a separate category of PPI."
+    },
+    "next": {
+      "chunk_id": 4288,
+      "heading_path": [
+        "Master Directions on Prepaid Payment Instruments (MD-PPIs)",
+        "9. Types of PPIs",
+        "9.1 Small PPIs (or Minimum-detail PPIs)",
+        "(i) PPIs upto Rs.10,000/- (with cash loading facility)"
+      ],
+      "text": "(a) Bank and non-banks shall be permitted to issue such PPIs after obtaining minimum details of the PPI holder; (b) Minimum details shall necessarily include a mobile number verified with One Time Password (OTP) and a self-declaration of name and unique identity / identification number of any ‘mandatory document’ or ‘Officially Valid Document (OVD)’ or any such document with any name listed for this purpose in the Master Direction on KYC, as amended from time to time; (c) Such PPIs shall be reloadable in nature; (d) Amount loaded in such PPIs during any month shall not exceed Rs.10,000/- and the total amount loaded during the financial year shall not exceed Rs.1,20,000/-; (e) Amount outstanding at any point of time in such PPIs shall not exceed Rs.10,000/-; (f) Total amount debited from such PPIs during any month shall not exceed Rs.10,000/; (g) These PPIs shall be used only for purchase of goods and services. Cash withdrawal or funds transfer from such PPIs shall not be permitted; (h) There shall be no separate limit for purchase of goods and services using PPIs; PPI issuer may decide limit for these purposes within the overall PPI limit; (i) These PPIs shall be converted into full-KYC PPIs (as defined in paragraph 9.2) within a period of 24 months from the date of issue of the PPI, failing which no further credit shall be allowed in such PPIs."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-12156",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p095"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "packet_id": "p124",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Government and Bank Accounts",
+    "year": "2023+",
+    "depth": "2"
+  },
+  "document": {
+    "id": "md-13443",
+    "title": "Reserve Bank of India [Conduct of Government Business by Agency Banks (ABs) – Payment of Agency Commission and Oversight of ABs] Directions, 2026",
+    "source_type": "master_direction",
+    "department": "Department of Government and Bank Accounts",
+    "issued_on": "2026-04-30",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13443",
+    "reference_no": "RBI/DGBA/2026-27/400; CO.DGBA.GBD.No.S44/31.02.007/2026-27"
+  },
+  "chunk": {
+    "id": 17147,
+    "ordinal": 7,
+    "heading_path": [
+      "Chapter III: Payment of Agency Commission for Conduct of Government Business by ABs",
+      "B. Government transactions not eligible for Agency Commission"
+    ],
+    "section_no": "15",
+    "token_count": 341,
+    "text": "15. The following activities do not come under the purview of AB business and are, therefore, not eligible for agency commission:\n\ni. ABs paying their own tax liabilities through their own branches or through authorised branches of any other AB, including State Bank of India (SBI) or offices of RBI, wherever they do not have their own authorised direct tax collection branch, should indicate the same separately in the scrolls\n\nii. Furnishing of Bank Guarantees (BGs) / Security Deposits, etc., through ABs by Government contractors/ suppliers, as they constitute banking transactions undertaken by banks for their customers\n\niii. Short-term/ long-term borrowings of SGs, raised directly from financial institutions and banks, as these transactions are not in the nature of general banking business. RBI pays the ABs separate remuneration, as agreed upon, for acting as agents for management of public debt\n\niv. The banking business of Autonomous/ Statutory bodies/ Municipalities/ Companies/ Corporations/ Local Bodies\n\nv. Prefunded schemes, which may be implemented by a CG Ministry/ Department (in consultation with CGA) or a SG department\n\nvi. Transactions related to Gold Monetisation Scheme (GMS), 2015\n\nvii. Transactions arising out of Letter of Credit (LC) / BG opened by banks on behalf of Ministries/ Departments etc., as RBI reimburses the paid amount to the banks based on the mandate received from the Governments\n\nviii. Any other item of work specifically advised by RBI/ CG / SG as ineligible for agency commission\n\n16. ABs shall meticulously follow the instructions issued by RBI from time-to-time regarding transactions which are not eligible for agency commission."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 17146,
+      "heading_path": [
+        "Chapter III: Payment of Agency Commission for Conduct of Government Business by ABs",
+        "A. Government transactions eligible for Agency Commission"
+      ],
+      "text": "12. Transactions related to the following Government business undertaken by ABs are eligible for agency commission paid by RBI:\n\na. Revenue receipts on behalf of the CG / SGs\n\nb. All payment transactions, including pension payments in respect of CG / SGs, handled by ABs, except those which are pre-funded or where compensation is paid by the Governments to the ABs\n\nc. Any other item of work specifically advised by Reserve Bank as eligible for agency commission\n\n13. Whenever ABs collect stamp duty through either physical mode or e-mode (challan based), they are eligible for agency commission, provided the ABs do not collect any charges from the public or receive remuneration from the SG for conduct of this work.\n\n14. If the AB is engaged by the SG as Franking Vendor and it collects stamp duty from the public for franking the documents, it will not be eligible for agency commission, since the SG is paying commission to it. However, the AB, which collects the stamp duty paid by the Franking Vendor for credit to the Government Treasury through challan (in either physical or e-mode) for purchase of franking bar, would be eligible for agency commission since it is a regular payment of stamp duty as stated above."
+    },
+    "next": {
+      "chunk_id": 17148,
+      "heading_path": [
+        "Chapter III: Payment of Agency Commission for Conduct of Government Business by ABs",
+        "C. Transactions related to various Government Schemes"
+      ],
+      "text": "17. The ABs also undertake transactions related to Small Savings Schemes (SSS). The rates of agency commission for SSS transactions are decided and borne by GoI, while they are processed and settled at CAS. As per GoI Notification F. No. 7/10/2014-NS dated October 10, 2017, all PSBs, ICICI Bank Ltd., Axis Bank Ltd., and HDFC Bank Ltd., were authorised to receive subscriptions under National Savings Time Deposit Scheme, 1981, National Savings (Monthly Income Account) Scheme, 1987, National Savings Recurring Deposit Scheme, 1981, and National Savings Certificates (VIII Issue) Scheme, 1989, in addition to the existing SSS. All authorized ABs are paid agency commission for handling transactions relating to the above SSS as per the rates applicable for SSS decided by GoI. All the transactions, i.e., receipt, payment, penalty, interest, etc., shall be directly reported to the CAS on a daily basis similar to the transactions of Public Provident Fund (PPF) Scheme, in order to maintain uniformity in reporting, reconciliation and accounting. The settlement of commission on SSS is processed and settled at CAS. The ABs shall observe the rules and regulations of the respective schemes. Non-observance of rules and regulations will attract penal action. Pecuniary liabilities, if any, arising from such non-observance shall be borne entirely by the AB."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13443",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p124"
+  }
+}

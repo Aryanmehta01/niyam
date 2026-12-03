@@ -1,0 +1,65 @@
+{
+  "packet_id": "p031",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Supervision",
+    "year": "2023+",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "md-13639",
+    "title": "Reserve Bank of India (Commercial Banks – Statutory Audit) Directions, 2026",
+    "source_type": "master_direction",
+    "department": "Department of Supervision",
+    "issued_on": "2026-07-31",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13639",
+    "reference_no": "RBI/DoS/2026-27/414; DoS.CO.ARG.8/08.91.001/2026-27"
+  },
+  "chunk": {
+    "id": 18696,
+    "ordinal": 11,
+    "heading_path": [
+      "Chapter III - Guidelines for Appointment",
+      "B. Eligibility Criteria of Auditors",
+      "Note 4: Professional Staff"
+    ],
+    "section_no": "16",
+    "token_count": 207,
+    "text": "16. Additional Consideration\n\n(1) The audit firm proposed to be appointed as SCAs / SAs for the bank, should be duly qualified for appointment as auditor of a company in terms of Section 141 of the Companies Act, 2013.\n\n(2) The audit firm should not be under debarment by any Government Agency, National Financial Reporting Authority (NFRA), the Institute of Chartered Accountants of India (ICAI), RBI or other financial regulators.\n\n(3) The bank shall ensure that appointment of SCAs / SAs is in line with the ICAI’s Code of Ethics / any other such standards adopted and does not give rise to any conflict of interest.\n\n(4) If any partner of an audit firm is a director in any PSB, the said firm shall not be appointed as SCAs / SAs of any PSB. Further, if any partner of an audit firm is a director in any bank, the said firm shall not be appointed as SCAs / SAs of any of the group entities of that bank."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 18695,
+      "heading_path": [
+        "Chapter III - Guidelines for Appointment",
+        "B. Eligibility Criteria of Auditors"
+      ],
+      "text": "Note 2: Certified Information Systems Auditor (CISA) / Information Systems Audit (ISA) Qualification:\n\nThere shall be at least one-year continuous association of Paid CAs with CISA / ISA qualification with the firm as on the date of empanelment (for PSBs) / shortlisting (for other banks) for considering them as Paid CAs with CISA / ISA qualification for the purpose.\n\nNote 3: Audit Experience\n\nAudit experience shall mean experience of the audit firm as Statutory Central / Branch Auditor of Commercial Banks, Small Finance Banks, Payment Banks, Local Area Banks or AIFIs. In case of merger and demerger of audit firms, merger effect will be given after two years of merger while demerger shall be effected immediately for this purpose.\n\nNote 4: Professional Staff\n\nProfessional staff includes audit and article clerks with knowledge of book-keeping and accountancy and who are engaged in on-site audits but excludes typists / stenographers / computer operators / secretaries / subordinate staff. There should be at least one-year of continuous association of professional staff with the audit firm as on the date of empanelment (for PSBs) / shortlisting (for other banks) for considering them as professional staff for the purpose."
+    },
+    "next": {
+      "chunk_id": 18697,
+      "heading_path": [
+        "Chapter III - Guidelines for Appointment",
+        "B. Eligibility Criteria of Auditors",
+        "Note 4: Professional Staff"
+      ],
+      "text": "Further, if any partner of an audit firm is a director in any bank, the said firm shall not be appointed as SCAs / SAs of any of the group entities of that bank.\n\nExplanation: The Group Entities here refer to the RBI regulated entities in the Group, which fulfil the definition of Group Entity, as provided in the Direction. Therefore, if any partner of an audit firm is a director in an RBI regulated entity in the Group, the said firm shall not be appointed as SCAs / SAs of any of the RBI regulated entities in the Group. However, if an audit firm is being considered by any of the RBI regulated entities in the Group for appointment as SCAs / SAs, whose partner is a director in any of the Group Entities (which are not regulated by RBI), the said audit firm shall make appropriate disclosures to the ACB as well as Board / LM.\n\n(5) The SCAs / SAs for a bank with asset size above ₹1,000 crore should preferably have capability and experience in deploying Computer Assisted Audit Tools and Techniques (CAATTs) and Generalized Audit Software (GAS), commensurate with the degree / complexity of computer environment of the bank where the accounting and business data reside in order to achieve audit objectives."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13639",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p031"
+  }
+}

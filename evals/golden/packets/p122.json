@@ -1,0 +1,61 @@
+{
+  "packet_id": "p122",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Regulation",
+    "year": "2023+",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "md-13114",
+    "title": "Reserve Bank of India (Small Finance Banks – Income Recognition, Asset Classification and Provisioning) Directions, 2025",
+    "source_type": "master_direction",
+    "department": "Department of Regulation",
+    "issued_on": "2025-11-28",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13114",
+    "reference_no": "RBI/DOR/2025-26/195; DOR.STR.REC.114./21.04.048/2025-26"
+  },
+  "chunk": {
+    "id": 13158,
+    "ordinal": 39,
+    "heading_path": [
+      "Chapter IV - Provisioning Norms"
+    ],
+    "section_no": "83",
+    "token_count": 363,
+    "text": "C. Provisions in respect of substandard assets\n\n83. Notwithstanding paragraph 82, infrastructure loan accounts which are classified as sub-standard shall attract a provisioning of 20 per cent, in view of certain safeguards such as escrow accounts available in respect of infrastructure lending. To avail of this benefit of lower provisioning, a bank shall have in place an appropriate mechanism to escrow the cash flows and also have a clear and legal first claim on these cash flows.\n\n84. In the case of leased assets, the provisions shall be 15 percent of the sum of the net investment in the lease and the unrealised portion of finance income net of finance charge component. The terms ‘net investment in the lease’, ‘finance income’ and ‘finance charge’ shall be as defined in ‘AS 19 Leases’.\n\n85. Unsecured lease exposures, which are identified as ‘substandard’ shall attract additional provision of 10 per cent, i.e., a total of 25 per cent.\n\nD. Provisions in respect of Doubtful Assets\n\n86. A bank shall make provisions of 100 per cent of the extent to which the advance is not covered by the realisable value of the security to which the bank has a valid recourse and the realisable value is estimated on a realistic basis.\n\n87. In regard to the secured portion, provision shall be made on the following basis, at the rates ranging from 25 per cent to 100 per cent of the secured portion depending upon the period for which the asset has remained doubtful:\n\n| Period for which the advance has remained in ‘doubtful’ category | Provisioning requirement (percent) |\n| --- | --- |\n| Up to one year | 25 |\n| One to three years | 40 |\n| More than three years | 100 |"
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 13157,
+      "heading_path": [
+        "Chapter IV - Provisioning Norms"
+      ],
+      "text": "B. Provisions in respect of Standard assets\n\nThis additional specific provisioning shall be over and above the applicable prudential provisions subject to a ceiling of hundred per cent.\n\n80C. The additional specific provisions maintained in terms of paragraph 80A and 80B above may be written back upon the borrower paying at least 20% of the outstanding debt with the bank, without slipping into NPA post implementation of the restructuring, and without being subjected to another restructuring.\n\n80D. If the outstanding debt post-restructuring is only in the form of non-fund-based facilities or facilities in the nature of cash credit / overdraft, the additional specific provisions made in terms of paragraph 80A and 80B above can be reversed after one year, post implementation of the restructuring, provided the borrower was not in default at any point of time during the period concerned. In case the borrower defaults during the above period, the conditions for reversal of additional specific provisions, mentioned above, shall be tested from the date of rectification of default.]\n\nC. Provisions in respect of substandard assets\n\n81. A general provision of 15 percent on total outstanding shall be made in respect of substandard assets without making any allowance for Export Credit Guarantee Corporation (ECGC) guarantee cover and securities available.\n\n82. The ‘unsecured exposures’ which are identified as ‘substandard’ shall attract additional provision of 10 per cent, i.e., a total of 25 per cent on the outstanding balance"
+    },
+    "next": {
+      "chunk_id": 13159,
+      "heading_path": [
+        "Chapter IV - Provisioning Norms"
+      ],
+      "text": "D. Provisions in respect of Doubtful Assets\n\n88. In the case of leased assets classified as ‘Doubtful’, 100 per cent of the extent to which the finance is not secured by the realisable value of the leased asset, shall be provided for. Realisable value must be estimated on a realistic basis.\n\n89. In addition to the above provision, provision at the rates specified in paragraph 87 shall be made on the sum of the net investment in the lease and the unrealised portion of finance income net of finance charge component of the secured portion, depending upon the period for which asset has been doubtful.\n\nE. Provisions in respect of Loss Assets\n\n90. Loss assets should be written off.\n\n91. If loss assets are permitted to remain in the books for any reason, 100 per cent of the outstanding should be provided for.\n\n92. Similarly, if for any reason, a leased asset classified as ‘Loss’ is allowed to remain in books, 100 per cent of the sum of the net investment in the lease and the unrealised portion of finance income net of finance charge component shall be provided for.\n\nF. Prudential norms on creation and utilisation of floating provisions\n\n93. A bank shall hold floating provisions for ‘advances’ and ‘investments’ separately and the guidelines prescribed in paragraphs 94and 95 shall be applicable to floating provisions held for both ‘advances’ and ‘investment portfolios."
+    }
+  },
+  "suggested_types": [
+    "numeric",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13114",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p122"
+  }
+}

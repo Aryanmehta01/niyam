@@ -1,0 +1,61 @@
+{
+  "packet_id": "p008",
+  "stratum": {
+    "source_type": "notification",
+    "department": "Customer Service Department",
+    "year": "2023+",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "n-12770",
+    "title": "Prevention of financial frauds perpetrated using voice calls and SMS – Regulatory prescriptions and Institutional Safeguards",
+    "source_type": "notification",
+    "department": "Customer Service Department",
+    "issued_on": "2025-01-17",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12770&Mode=0",
+    "reference_no": "RBI/2024-25/105; CEPD.CO.OBD.No.S1270/50-01-001/2024-25"
+  },
+  "chunk": {
+    "id": 19870,
+    "ordinal": 1,
+    "heading_path": [
+      "Covering Letter"
+    ],
+    "section_no": "2",
+    "token_count": 361,
+    "text": "2. With a view to mitigate the potential misuse of mobile numbers, Regulated Entities (REs) are advised to:\n\n(a) Utilize the Mobile Number Revocation List (MNRL)[^1] available on the Digital Intelligence Platform (DIP) developed by Department of Telecommunications (DoT), Ministry of Communications, Government of India to monitor and clean their customer database. To enhance fraud risk monitoring and prevention, the REs are further advised to develop Standard Operating Procedures (SOP) incorporating the required action to be taken including, inter alia, updating the registered mobile number(RMN) after due verification; enhanced monitoring of accounts linked to these revoked mobile numbers for preventing the linked accounts from being operated as Money Mules and / or being involved in cyber frauds, etc.\n(b) Provide the verified details of their customer care numbers to DIP for enabling DoT to publish them on the “Sanchar Saathi” portal (https://sancharsaathi.gov.in/). The details may be shared on the DoT email adg.diu-dot@gov.in\n(c) Undertake transactional / service calls only using ‘1600xx’ numbering series, when operationalized; undertake promotional voice calls only through phone numbers using ‘140xx’ numbering series; follow the “Important Guidelines for sending commercial communication using telecom resources through Voice Calls or SMS” issued by Telecom Regulatory Authority of India (TRAI) and annexed to this circular. REs are also advised to undertake awareness measures in this regard through emails, SMS and other modes, including in vernacular languages.\n\n3. All REs are advised to ensure compliance with the above instructions expeditiously.\n\nYours faithfully,\n\n(Dr. Neena R. Jain)\nChief General Manager\n\nEncl: as above"
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 19869,
+      "heading_path": [
+        "Covering Letter"
+      ],
+      "text": "Chairman/Managing Director/CEOs\nAll Commercial Banks (including Regional Rural Banks, Small Finance Banks, Payment Banks, and Local Area Banks)\nAll Primary (Urban) Co-operative Banks, State Co-operative Banks, District Central Co-operative Banks\nAll Prepaid Payment Instrument Issuers\nAll Non-Banking Financial Companies (including Housing Finance Companies)\nAll Credit Information Companies\nAll Payment Aggregators\nAll Payment Systems Participants & Payment System Providers\n\nMadam/Dear Sir,\n\nThe proliferation of digital transactions, while offering convenience and efficiency, has also led to a surge in frauds, a pressing concern underscoring the need for concerted action. The mobile number of a customer has emerged as a ubiquitous identifier, instrumental in account authentication and verification process, receiving sensitive payment communication, such as OTPs, transaction alerts, account updates, etc. The mobile number, however, can also be misused by scamsters in multiple ways for committing various types of online and other frauds."
+    },
+    "next": {
+      "chunk_id": 19871,
+      "heading_path": [
+        "Annexure",
+        "Important Guidelines for sending commercial communication using telecom resources through Voice Calls or SMS (as elucidated by TRAI)"
+      ],
+      "text": "To curb Unsolicited Commercial Communications (UCC) through voice calls or messages using telecommunication services, Telecom Regulatory Authority of India (TRAI) has issued Telecom Commercial Communications Customer Preference Regulations, 2018 (TCCCPR-2018) and several Directions under these Regulations. As per the provisions of the above Regulations, the Senders of Commercial Communication (Transactional/ Service/ Promotional communications) – such as Banks, Mutual Funds, Insurance Companies, Mutual funds, Stockbrokers, other Financial Institutions, Corporates, Enterprises, SMEs, big and small businesses, and any entity who wishes to send commercial communication to its existing or prospective customers – are required to fulfil prescribed regulatory requirements. Senders are also referred to as Principal Entities (PEs). Some of the important regulatory requirements are given below."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "n-12770",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p008"
+  }
+}

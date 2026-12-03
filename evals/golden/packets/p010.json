@@ -1,0 +1,61 @@
+{
+  "packet_id": "p010",
+  "stratum": {
+    "source_type": "faq",
+    "department": "Internal Debt Management Department",
+    "year": "2016-2019",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "faq-49",
+    "title": "Non-competitive Bidding Facility for Dated Securities and Treasury Bills of the Government of India",
+    "source_type": "faq",
+    "department": "Internal Debt Management Department",
+    "issued_on": "2017-11-23",
+    "url": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=49",
+    "reference_no": null
+  },
+  "chunk": {
+    "id": 1002,
+    "ordinal": 15,
+    "heading_path": [
+      "15. If non-competitive bidding amount is more than the amount reserved, how will the RBI allot the non-competitive bids?"
+    ],
+    "section_no": null,
+    "token_count": 191,
+    "text": "15. If non-competitive bidding amount is more than the amount reserved, how will the RBI allot the non-competitive bids?\n\nIn case the aggregate amount bid is more than the reserved amount through non-competitive bidding, allotment would be made on a pro rata basis.\n\nExample:\n\nSuppose, the amount reserved for allotment in non-competitive basis is 10 crore. The total amount of bids for non-competitive segment is 12 crore. The partial allotment percentage is =10/12=83.33%. That is, each bank or PD or specified stock exchange who has submitted non-competitive bids received from eligible investors will get 83.33% of the total amount submitted by him. It may be noted that the actual allotment may vary slightly at times from the partial allotment ratio due to rounding off with a view to ensuring that the allotted amounts are in multiples of 10,000/-."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 1001,
+      "heading_path": [
+        "14. How will the securities be issued?"
+      ],
+      "text": "14. How will the securities be issued?\n\nRBI will issue securities only in SGL form. It will credit the securities to the CSGL account of the aggregator or facilitator. They will in turn credit the securities to the gilt account or dematerialized account of the investors."
+    },
+    "next": {
+      "chunk_id": 1003,
+      "heading_path": [
+        "16. And if the amount bid through non-competitive bidding is less than the reserved amount?"
+      ],
+      "text": "16. And if the amount bid through non-competitive bidding is less than the reserved amount?\n\nIn case the aggregate amount bid is less than the reserved amount all the applicants will be allotted in full and the shortfall amount will be added to the amount available for competitive auction."
+    }
+  },
+  "suggested_types": [
+    "numeric",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "faq-49",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p010"
+  }
+}

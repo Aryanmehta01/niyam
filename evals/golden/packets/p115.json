@@ -1,0 +1,60 @@
+{
+  "packet_id": "p115",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Supervision",
+    "year": "2023+",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "md-13609",
+    "title": "Reserve Bank of India (Local Area Banks - Compliance Function) Directions, 2026",
+    "source_type": "master_direction",
+    "department": "Department of Supervision",
+    "issued_on": "2026-07-31",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13609",
+    "reference_no": "RBI/DoS/2026-27/444; DoS.CO.PPG.38/11.01.005/2026-27"
+  },
+  "chunk": {
+    "id": 17892,
+    "ordinal": 2,
+    "heading_path": [
+      "Chapter II - Governance and Oversight"
+    ],
+    "section_no": "6",
+    "token_count": 292,
+    "text": "A. Role of the Board\n\n6. The Board shall have an overall responsible for the effective oversight and management of the bank’s Compliance function and compliance risk.\n\n7. The Board shall ensure that the bank has an appropriate Compliance Policy in place and shall oversee its effective implementation. The Board shall review the policy at least annually.\n\n8. The Board shall ensure that compliance issues are resolved effectively and expeditiously by senior management with the assistance of compliance staff. If necessary, the Board may delegate these tasks to the Audit Committee of the Board (ACB).\n\n9. The Board or ACB shall review the Compliance function on a quarterly basis. A detailed annual review should also be placed before the Board / ACB. The Chief Compliance Officer (CCO) should be an invitee to such meetings.\n\n10. The Board shall ensure that the Compliance function and the Internal Audit function of the bank are kept separate.\n\nB. Role of the Senior Management\n\n11. The Managing Director and Chief Executive Officer (MD & CEO) shall ensure the presence of an independent Compliance function and adherence to the compliance policy of the bank.\n\n12. The senior management shall establish a written Compliance policy which should contain the basic principles to be followed by the management and staff and explain the process by which compliance risk shall be identified and managed through all levels of the bank.\n\n13. The senior management shall ensure that appropriate remedial or disciplinary action is taken if breaches are identified."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 17891,
+      "heading_path": [
+        "Chapter I - Preliminary"
+      ],
+      "text": "A. Short Title and Commencement\n\n1. These Directions shall be called the Reserve Bank of India (Local Area Banks - Compliance Function) Directions, 2026.\n\n2. These Directions shall come into effect immediately upon issuance.\n\nB. Applicability\n\n3. These Directions shall be applicable to Local Area Banks (hereinafter collectively referred to as 'banks' and individually as 'bank').\n\nC. Definitions\n\n4. In these Directions, unless the context states otherwise, the terms herein shall bear the meaning assigned to them below:\n\n(1) ‘Compliance Risk’ shall mean the risk of legal or regulatory sanctions, material financial loss, or loss to reputation a bank may suffer as a result of its failure to comply with laws, regulations, rules, related self-regulatory organisation standards, and codes of conduct applicable to its banking activities (together, ‘compliance laws, rules, and standards’).\n\n5. All other expressions unless defined herein shall have the same meaning as have been assigned to them under the Reserve Bank of India Act, 1934, the Banking Regulation Act, 1949, the Companies Act, 2013, or any statutory modification or re-enactment thereto or other regulations issued by RBI or the Glossary of Terms published by RBI or as used in commercial parlance, as the case may be."
+    },
+    "next": {
+      "chunk_id": 17893,
+      "heading_path": [
+        "Chapter II - Governance and Oversight"
+      ],
+      "text": "B. Role of the Senior Management\n\n14. Senior management shall, with the assistance of the Compliance Function:\n\n(1) identify and assess, at least annually, the main compliance risks facing the bank and formulate the plans to manage them;\n\n(2) submit to the Board / ACB, as the case may be, quarterly and annual reviews as prescribed at paragraph 9, in such a manner as to assist the Board members to make an informed judgment on whether the bank is managing its compliance risk effectively; and\n\n(3) report promptly any material compliance failure (e.g., failure that may attract a significant risk of legal or regulatory sanctions, material financial loss, or loss to reputation) to the Board / ACB and take appropriate remedial measures.\n\nC. Compliance Policy\n\n15. The Board-approved Compliance policy of the bank should clearly spell out its compliance philosophy, expectations on compliance culture covering tone from the top, accountability, incentive structure, effective communication and challenges thereof, structure and role of the Compliance function, authority, and role of the CCO, processes for identifying, assessing, monitoring, managing, and reporting on compliance risk throughout the bank.\n\n16. The Compliance policy shall, inter alia, adequately consider the size, complexity, and compliance risk profile of the bank, expectations on ensuring compliance to all applicable statutory provisions, rules, and regulations, various codes of conduct (including the voluntary ones) and the bank’s own internal rules, policies and procedures, and a disincentive structure for compliance breaches. The policy should emphasise building up compliance culture, vetting of the quality of reports provided to RBI by the bank."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13609",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p115"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "packet_id": "p086",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Financial Inclusion and Development Department",
+    "year": "2023+",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "md-13525",
+    "title": "Reserve Bank of India [Rural Co-operative Banks - Kisan Credit Card (KCC) Scheme] Directions, 2026",
+    "source_type": "master_direction",
+    "department": "Financial Inclusion and Development Department",
+    "issued_on": "2026-06-19",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13525",
+    "reference_no": "RBI/FIDD/2026-27/405; FIDD.CO.FSD.BC.No.07/05.05.010/2026-27"
+  },
+  "chunk": {
+    "id": 17254,
+    "ordinal": 4,
+    "heading_path": [
+      "Chapter II: Credit - Purpose, Tenure and Limit"
+    ],
+    "section_no": "8",
+    "token_count": 346,
+    "text": "E. Purpose and Tenure\n\n(4) Consumption requirements of farmer household;\n\n(5) Expenses for maintenance of assets related to agriculture and allied activities, soil testing, real time weather forecasts / other technological support services and organic / good agricultural practices or similar relevant certification;\n\n(6) Crop insurance, accident insurance, health insurance and asset insurance;\n\n(7) Produce marketing loans; and\n\n(8) Investment requirements for agriculture and allied activities.\n\n8. The aggregate of components at (1) to (7) above shall form the short-term credit limit portion of the composite facility and the component at (8) shall constitute the long-term credit limit portion of the facility.\n\n9. The short-term credit limit fixed for the sixth year together with the estimated long-term credit limit shall be the Composite Maximum Permissible Limit (CMPL) and is to be treated as the KCC limit.\n\nNote: Refer D of illustrations 1 and 2 given in the Annex I.\n\n10. The short-term component of the KCC limit for the purposes of crop cultivation and allied activities shall be in the nature of revolving cash credit facility. There shall be no restriction on the number of debits and credits.\n\nF. Working capital for cultivation of crops\n\n11. Eligibility\n\nThe following shall be eligible to avail credit for working capital requirements for cultivation of crops:\n\n(1) Farmers (individual / joint borrowers), who are owner cultivators;\n\n(2) Tenant farmers, oral lessees, and sharecroppers; and\n\n(3) Self-Help Groups (SHGs) and Joint Liability Groups (JLGs) of farmers / cultivators including tenant farmers, oral lessees, and sharecroppers."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 17253,
+      "heading_path": [
+        "Chapter II: Credit - Purpose, Tenure and Limit",
+        "E. Purpose and Tenure"
+      ],
+      "text": "7. Under the KCC Scheme, banks shall extend credit to eligible borrowers for their farming and other needs as indicated below in the form of a composite facility with a tenure of six years:\n\n(1) Short term credit requirements for cultivation of crops;\n\n(2) Short term credit requirements for allied activities, an indicative list of which is provided in the table below:\n\n| S.No | Allied activity | Purpose |\n| --- | --- | --- |\n| (i) | Animal Husbandry | Rearing of dairy animals / poultry birds / small ruminants; illustratively, cattle, buffalo, camel, yak, mithun, goat, sheep, pig, rabbit, etc. |\n| (ii) | Fisheries & Aquaculture | Rearing and capturing of fish / shrimp / other aquatic organisms; illustratively, fish culture, composite / integrated fish culture, polyculture, raceways fish culture, sea cage culture, cage / pen culture in reservoir, wetland fisheries, ornamental fish farming, fish angling, fish seed rearing, saline water aquaculture (shrimp / fish), shrimp culture, prawn culture, pearl culture, crab culture, seaweed cultivation, aquaponics, bio-floc fish farming, bivalve culture and brackish water culture, etc., and other production related activities concerned with inland / marine fisheries and aquaculture. |\n| (iii) | Other allied activities | Production related activities concerned with sericulture, lac culture, beekeeping, and similar other allied activities. |\n\n(3) Post-harvest / post- production expenses;"
+    },
+    "next": {
+      "chunk_id": 17255,
+      "heading_path": [
+        "Chapter II: Credit - Purpose, Tenure and Limit",
+        "F. Working capital for cultivation of crops",
+        "12. Fixation of Drawing Limit"
+      ],
+      "text": "(1) The drawing limit for each crop season shall be the sum total of the following:\n\n(i) Scale of Finance (SoF) [as notified by State Level Technical Committee (SLTC) / District Level Technical Committee (DLTC)] for the respective crop/s for the current crop season multiplied by extent of area of cultivation\n(ii) 10 per cent of (i) above towards post-harvest expenses and consumption requirements of household\n(iii) 20 per cent of (i) above towards repairs and maintenance of farm assets, soil testing, weather advisory and agri-extension service subscriptions, software and digital advisory platforms fees, drone-based crop health surveys and spraying services, remote sensing and satellite-based crop monitoring services, other technological support services, organic / good agricultural practices certification and similar other services, in the nature of working capital expenses.\n(iv) Premium for crop insurance, accident insurance, health insurance and asset insurance, if any.\n\n(2) In case the cropping pattern adopted by the farmer changes for any subsequent season, the drawing limit shall be reworked by taking into consideration the crops proposed to be grown.\n\n(3) In situations where the SoF has not been notified by SLTC for a particular crop season, at the time of the farmer availing the loan, the bank shall consider applying a 10 per cent notional hike over the SoF applicable for the previous season and determine the drawable limit for the ensuing season. However, in cases where the SoF has been notified but not revised, banks shall adopt the existing SoF."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13525",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p086"
+  }
+}

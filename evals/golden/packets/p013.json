@@ -1,0 +1,66 @@
+{
+  "packet_id": "p013",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Supervision",
+    "year": "2023+",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "md-13630",
+    "title": "Reserve Bank of India (Small Finance Banks – Statutory Audit) Directions, 2026",
+    "source_type": "master_direction",
+    "department": "Department of Supervision",
+    "issued_on": "2026-07-31",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13630",
+    "reference_no": "RBI/DoS/2026-27/423; DoS.CO.ARG.17/08.91.001/2026-27"
+  },
+  "chunk": {
+    "id": 18444,
+    "ordinal": 25,
+    "heading_path": [
+      "Chapter IV - Long Form Audit Report",
+      "B. Long Form Audit Report by the Statutory Central Auditors",
+      "B.2.1 Credit Risk Areas"
+    ],
+    "section_no": "47",
+    "token_count": 324,
+    "text": "47. Recovery Policy: The existence and effectiveness of recovery policy, along with regular updates, manner of appropriation of recovery, instances wherein the appropriation was not as per the recovery policy be examined and commented upon. Instances observed / reported, wherein the instructions of controlling authority related to legal action for recovery or recalling of advances is not acted upon, system of compromise settlements, system of monitoring accounts under Insolvency and Bankruptcy Code 2016 (IBC), write-off, should be specifically commented. In respect of compromise settlement, special emphasis should be given to the systems and processes relating to cases of recovery of ₹1 crore and above and also the cases wherein limit of sacrifice laid down in the recovery policy is breached. The auditors should verify the list of accounts where insolvency proceedings had been initiated under IBC but subsequently was taken out of insolvency under Section 12A of the IBC. The auditors should satisfy themselves regarding the reasons of the creditors, especially the bank concerned, to agree to exiting the insolvency resolution process, and may comment upon deficiencies observed, if any.\n\n48. Large Advances: Comments on significant adverse features in top 50 standard large advances and the accounts which need management’s attention should be provided. In respect of other advances, the process needs to be checked and commented upon, based on a sample testing.\n\n49. Audit Reports: Major adverse features observed in the reports of all audits / inspections, internal or external, carried out at credit department during the financial year should be suitably incorporated in the LFAR, if found persisting."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 18443,
+      "heading_path": [
+        "Chapter IV - Long Form Audit Report",
+        "B. Long Form Audit Report by the Statutory Central Auditors",
+        "B.2.1 Credit Risk Areas"
+      ],
+      "text": "45. Restructuring / Resolution of Stressed Accounts: Comments on deviations observed in restructured accounts / stressed accounts under resolution with reference to Internal / RBI guidelines should be provided. Special emphasis should be given on the stance of the bank with respect to resolution of stressed accounts, specially covering compliance to regulatory guidelines, formulation of Board approved policies including timelines for resolution, the manner in which decisions are taken during review period, Board approved policies regarding recovery, compromise settlements, exit from exposure through sale of stressed assets, mechanism of deciding whether a concession granted to a borrower should be treated as restructuring or not, implementation of resolution in accordance with the laid down conditions, among others.\n\n46. Asset Quality: Special emphasis should be given on continuous monitoring of classification of accounts into Standard, Special Mention Account, Sub-standard, Doubtful or loss as per Income Recognition, Asset Classification and Provisioning norms by the system, without manual intervention, correct recognition of income, and adequacy of provision thereof. Effectiveness of the system for compiling data relating to Non-Performing Assets (NPAs) and their provisions, data integrity, system of suspension of charging of interest and adherence thereto, should be examined and commented upon. Deviations observed, if any, should be provided along with examples. Further, comments be provided on the procedure followed by the bank in upgradation of NPAs, updation of the value of securities with reference to RBI regulations and compliance by the bank with divergences observed during earlier RBI Inspection(s) with examples of deviations, if any."
+    },
+    "next": {
+      "chunk_id": 18445,
+      "heading_path": [
+        "Chapter IV - Long Form Audit Report",
+        "B. Long Form Audit Report by the Statutory Central Auditors"
+      ],
+      "text": "B.2.1 Credit Risk Areas\n\n50. Recovery Records: Recovery from all the written-off accounts during the financial year should be examined and commented upon.\n\n51. Wilful Defaulter: System of identifying and reporting of wilful defaulter should be examined and commented upon.\n\nB.2.2 Market Risk Areas\n\n52. Investments including Derivatives: The focus should be on the merit of investment policy and adherence to RBI guidelines. Any deviations to RBI directions, and guidelines issued by Fixed Income Money Market and Derivatives Association of India / Financial Benchmarks India Private Limited / Foreign Exchange Dealers' Association of India should be suitably highlighted. Special focus should be given on system of purchase and sale of investments, delegation of powers, reporting systems, segregation of back, middle and front office functions, efficacy of control over investments, including periodic verification / reconciliation of investments with book records, valuation mode, changes in mode of valuation, system relating to inter-bank call money operations, system relating to unquoted investments in the portfolio, system of audit including periodic verification / verification of investment activities / portfolios, policies and systems for monitoring activities such as underwriting, derivatives, etc., among others. With respect to RBI directions, special focus should be given on compliance to exposure norms, classification of investments into Held to Maturity (HTM) / Available for Sale (AFS) / Fair Value through Profit and Loss (FVTPL) category and inter-category shifting of securities, compliance to valuation, asset classification and provisioning norms, along with deviation from accounting and disclosure norms, among others. Comments should also be made on the composition of investment portfolio as per RBI guidelines and the depreciations on investments, if not provided for. System of recording of income from investments, income accrued and due but not received, monitoring of mature investments and their timely encashment etc. should be examined and commented. The auditor shall also comment upon the veracity of liquidity characteristics of different investments in the books, as claimed by the bank in different regulatory / statutory statements. The internal control system, including all audits and inspections, IT and software being used by the bank for investment operations should be examined in detail."
+    }
+  },
+  "suggested_types": [
+    "numeric",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13630",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p013"
+  }
+}

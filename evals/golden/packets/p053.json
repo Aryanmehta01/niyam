@@ -1,0 +1,63 @@
+{
+  "packet_id": "p053",
+  "stratum": {
+    "source_type": "faq",
+    "department": "unknown",
+    "year": "2023+",
+    "depth": "2"
+  },
+  "document": {
+    "id": "faq-92",
+    "title": "All you wanted to know about NBFCs",
+    "source_type": "faq",
+    "department": null,
+    "issued_on": "2026-11-11",
+    "url": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=92",
+    "reference_no": null
+  },
+  "chunk": {
+    "id": 1753,
+    "ordinal": 57,
+    "heading_path": [
+      "G. Other/ miscellaneous aspects",
+      "46. What is Factoring?"
+    ],
+    "section_no": null,
+    "token_count": 152,
+    "text": "46. What is Factoring?\n\nThe Factoring Regulation Act, 2011 defines the ‘Factoring Business’ as “the business of acquisition by way of assignment of receivables of assignor for a consideration for the purpose of collection of such receivables or for financing, whether by way of making loans or advances or otherwise, against such assignment”. However, credit facilities provided by banks or non -banking financial company in the ordinary course of business against security of receivables and any activity undertaken as a commission agent or otherwise for sale of agricultural produce or goods of any kind whatsoever and related activities are expressly excluded from the definition of Factoring Business. The Factoring Regulation Act has laid the basic legal framework for factoring in India."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 1752,
+      "heading_path": [
+        "F. Money Circulation/Multi-Level Marketing (MLM)/ Ponzi Schemes/ Unincorporated Bodies (UIBs)",
+        "45. Who can the Depositor/Investor turn to in case of grievances?"
+      ],
+      "text": "45. Who can the Depositor/Investor turn to in case of grievances?\n\nThe two Charts given at Annex I and Annex II depict the activities and the regulators overseeing the same. Further, The First Schedule of the ‘The Banning of Unregulated Deposit Schemes Act, 2019’ may be referred for the list of regulated deposit schemes.\n\nComplaints may hence be addressed to the concerned regulator. If the activity is a banned activity, the aggrieved person can approach the State Police/Economic Offences Wing of the State Police and lodge a suitable complaint."
+    },
+    "next": {
+      "chunk_id": 1754,
+      "heading_path": [
+        "G. Other/ miscellaneous aspects",
+        "47. Is it compulsory for all entities to get registered with RBI to conduct factoring business?"
+      ],
+      "text": "47. Is it compulsory for all entities to get registered with RBI to conduct factoring business?\n\nYes. As per the legal framework under Factoring Regulation Act, 2011, all companies (including NBFCs registered under Section 45IA of RBI Act) shall be required to be registered under Factoring Regulation Act, 2011 in order to undertake factoring business. However, as per Section 5 of the Act, a bank or any corporation established under an Act of Parliament or State Legislature, or a Government Company as defined under section 617 of the Companies Act, 1956 are exempted from such registration requirement.\n\nThus, the following entities may undertake the factoring business as per Factoring Regulation Act:\n\n(i) NBFC-Factor granted Certificate of Registration (CoR) under the Factoring Regulation Act, 2011;\n(ii) Non-deposit taking NBFC-investment and credit companies (NBFC-ICCs) with asset size of ₹1,000 crore and above and fulfilling certain eligibility criteria as stipulated in Reserve Bank of India (Non-Banking Financial Companies – Miscellaneous) Directions, 2025 (as amended from time to time) and which have been granted CoR under the Factoring Regulation Act, 2011; and\n(iii) Entities mentioned under Section 5 of the Factoring Regulation Act, 2011."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "faq-92",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p053"
+  }
+}

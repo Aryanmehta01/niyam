@@ -1,0 +1,64 @@
+{
+  "packet_id": "p137",
+  "stratum": {
+    "source_type": "notification",
+    "department": "Financial Inclusion and Development Department",
+    "year": "2023+",
+    "depth": "2"
+  },
+  "document": {
+    "id": "n-12493",
+    "title": "Master Circular – Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (DAY-NRLM)",
+    "source_type": "notification",
+    "department": "Financial Inclusion and Development Department",
+    "issued_on": "2023-04-26",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12493&Mode=0",
+    "reference_no": "RBI/2023-24/20; FIDD.GSSD.CO.BC.No.07/09.01.003/2023-24"
+  },
+  "chunk": {
+    "id": 19477,
+    "ordinal": 22,
+    "heading_path": [
+      "Annex I",
+      "Key Features of DAY-NRLM"
+    ],
+    "section_no": "11",
+    "token_count": 177,
+    "text": "11. Rural Self Employment Training Institutes (RSETIs). RSETI concept is built on the model pioneered by Rural Development Self Employment Institute (RUDSETI) – a collaborative partnership between SDME Trust and Canara Bank. The model envisages transforming unemployed youth into confident self-employed entrepreneurs through a short duration experiential learning programme followed by systematic long duration hand holding support. The need-based training builds entrepreneurship qualities, improves self-confidence, reduces risk of failure and develops the trainees into change agents. Banks are fully involved in selection, training and post training follow up stages. The needs of the poor articulated through the institutions of the poor would guide RSETIs in preparing the participants/trainees in their pursuits of self-employment and enterprises. DAY-NRLM would encourage public sector banks to set up RSETIs in all districts of the country."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 19476,
+      "heading_path": [
+        "Annex I",
+        "Key Features of DAY-NRLM"
+      ],
+      "text": "7. Universal Financial Inclusion: DAY-NRLM would work towards achieving universal financial inclusion, beyond basic banking services to all the poor households, SHGs and their federations. DAY-NRLM would work on both demand and supply side of Financial Inclusion. On the demand side, it would promote financial literacy among the poor and provide catalytic capital to the SHGs and their federations. On the supply side, it would coordinate with the financial sector and encourage use of ICT based financial technologies, business correspondents and community facilitators like ‘Bank Mitras’. It would also work towards universal coverage of rural poor against loss of life, health and assets. Further, it would work on remittances, especially in areas where migration is endemic.\n\n8. Provision of Interest Subvention: The rural poor need credit at low rate of interest and in multiple doses to make their ventures economically viable. In order to ensure affordable credit, DAY-NRLM has a provision for subvention on interest rates.\n\n9. Funding Pattern: DAY-NRLM is a Centrally Sponsored Scheme and the financing of the programme would be shared between the Centre and the States in the ratio of 60:40 (90:10 in case of North Eastern States including Sikkim; completely from the Centre in case of UTs). The Central allocation earmarked for the states would broadly be distributed in relation to the incidence of poverty in the states.\n\n10. Implementation in Blocks: The blocks that are taken up for implementation of DAY-NRLM would have a full complement of trained professional staff and cover a whole range of activities of universal and intense social and financial inclusion, livelihoods, partnerships etc."
+    },
+    "next": {
+      "chunk_id": 19478,
+      "heading_path": [
+        "Annex II",
+        "Interest Subvention Scheme for Women SHGs",
+        "I. Interest subvention scheme on Credit to Women SHG during the year 2023-24 for all Public Sector Banks, Private Sector Banks and Small Finance Banks in all districts"
+      ],
+      "text": "i. The scheme is limited to Women Self Help Groups under DAY-NRLM in rural areas only.\n\nii. For loans up to ₹ 3 lakh under the scheme, banks will extend credit at a concessional interest rate of 7% per annum. For outstanding credit balance upto ₹ 3 lakh, banks will be subvented at a uniform rate of 4.5% per annum during FY 2023-24.\n\niii. For loans above ₹ 3 lakh and up to ₹ 5 lakh under the scheme, banks will extend credit at interest rate equivalent to their 1 year-MCLR or any other external benchmark based lending rate or 10% per annum, whichever is lower. For outstanding credit balance above ₹ 3 lakh and upto ₹ 5 lakh, banks will be subvented at a uniform rate of 5% per annum during FY 2023-24.\n\niv. Interest Subvention will be payable only for the period during which an account remains in standard category. Illustrations on calculation of interest subvention are given as Annex V.\n\nv. Women SHGs promoted by other agencies and following the DAY-NRLM protocols will also be eligible for benefit of subvented loans subject to prior submission of the details of such SHGs on the DAY-NRLM SHG database."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "n-12493",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p137"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "packet_id": "p004",
+  "stratum": {
+    "source_type": "notification",
+    "department": "Department of Currency Management",
+    "year": "2023+",
+    "depth": "2"
+  },
+  "document": {
+    "id": "n-13718",
+    "title": "Consolidation/ Review of instructions issued on currency management matters – Withdrawal of Circulars/ Guidelines",
+    "source_type": "notification",
+    "department": "Department of Currency Management",
+    "issued_on": "2026-10-01",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13718&Mode=0",
+    "reference_no": "RBI/2026-27/274; DCM (IFCD).No.S2096/06.08.002/2026-27"
+  },
+  "chunk": {
+    "id": 20295,
+    "ordinal": 42,
+    "heading_path": [
+      "Annex",
+      "List of circulars withdrawn"
+    ],
+    "section_no": null,
+    "token_count": 371,
+    "text": "| S No | Date | Reference | Subject |\n| --- | --- | --- | --- |\n| 262. | 1-Apr-24 | DCM(CC)No.G-1/03.44.01/2024-25 | Master Direction - Scheme of Penalties for Bank Branches and Currency Chests for Deficiency in Rendering Customer Service to the Members of Public |\n| 263. | 24-Mar-25 | DCM(CC)No.S3811/03.51.001/2024-25 | Currency Chest Operations on March 31, 2025 |\n| 264. | 1-Apr-25 | DCM(NE)No.G-5/08.07.18/2025-26 | Master Direction- Facility for Exchange of Notes and Coins |\n| 265. | 1-Apr-25 | DCM(FNVD)/G4/16.01.05/2025-26 | Master Direction on Counterfeit Notes, 2025 - Detection, Reporting and Monitoring |\n| 266. | 1-Apr-25 | DCM(CC)No.G-2/03.35.01/2025-26 | Master Direction on Penal Provisions in Reporting of Transactions / Balances at Currency Chests |\n| 267. | 1-Apr-25 | DCM(CC)No.G-1/03.44.001/2025-26 | Master Direction - Scheme of Penalties for Bank Branches and Currency Chests for Deficiency in Rendering Customer Service to the Members of Public |\n| 268. | 24-Apr-25 | DCM (CC) No. G-3/03.41.01/2025-26 | Master Direction on Framework of incentives for Currency Distribution & Exchange Scheme for bank branches including currency chests |"
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 20294,
+      "heading_path": [
+        "Annex",
+        "List of circulars withdrawn"
+      ],
+      "text": "| S No | Date | Reference | Subject |\n| --- | --- | --- | --- |\n| 254. | 3-Apr-23 | DCM(FNVD)/G-1/16.01.05/2023-24 | Master Direction on Counterfeit Notes, 2023 - Detection, Reporting and Monitoring |\n| 255. | 3-Apr-23 | DCM(CC)No.G-5/03.41.01/2023-24 | Master Direction on Framework of Incentives for Currency Distribution & Exchange Scheme for Bank Branches Including Currency Chests Based on Performance in Rendering Customer Service to the Members of Public |\n| 256. | 3-Apr-23 | DCM(CC)No.G-3/03.44.01/2023-24 | Master Direction - Scheme of Penalties for Bank Branches and Currency Chests for Deficiency in Rendering Customer Service to the Members of Public |\n| 257. | 22-May-23 | DCM(Plg)No.S-239/10.27.00/2023-24 | 2000 Denomination Banknotes - Withdrawal from Circulation; Will Continue as Legal Tender |\n| 258. | 31-Mar-24 | DCM(CC)No.S3425/03.41.01/2023-24 | Currency Chests (CCs) Operations on March 31, 2024 |\n| 259. | 1-Apr-24 | DCM(FNVD)/G4/16.01.05/2024-25 | Master Direction on Counterfeit Notes, 2024 - Detection, Reporting and Monitoring |\n| 260. | 1-Apr-24 | DCM(CC)No.G-3/03.41.01/2024-25 | Master Direction on Framework of Incentives for Currency Distribution & Exchange Scheme for Bank Branches Including Currency Chests |\n| 261. | 1-Apr-24 | DCM(CC)No.G-2/03.35.01/2024-25 | Master Direction on Penal Provisions in Reporting of Transactions / Balances at Currency Chests |"
+    },
+    "next": null
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "n-13718",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p004"
+  }
+}

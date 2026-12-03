@@ -1,0 +1,60 @@
+{
+  "packet_id": "p041",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Payment and Settlement Systems",
+    "year": "2023+",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "md-13502",
+    "title": "Master Directions on Authorisation to operate a Payment System",
+    "source_type": "master_direction",
+    "department": "Department of Payment and Settlement Systems",
+    "issued_on": "2026-06-15",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13502",
+    "reference_no": "RBI/DPSS/2026-27/401; DPSS.CO.AUTH.No.S-239/02-27-004/2026-27"
+  },
+  "chunk": {
+    "id": 17179,
+    "ordinal": 4,
+    "heading_path": [
+      "2. Definitions"
+    ],
+    "section_no": null,
+    "token_count": 208,
+    "text": "E. all persons who are declared as promoters in the Articles of Association of the group companies.\n\nF. all persons whose shareholding is aggregated for the purpose of disclosing in the prospectus (As per SEBI (Issue of Capital & Disclosure Requirements) Regulations, 2018) under the heading \"shareholding of the promoter group\";\n\nG. Entities sharing a common brand name with entities discussed in (C) (i), (C) (ii), (C) (iii), (C) (iv), (C) (v), where the promoter is a body corporate and (D) (i), (D) (ii), (D) (iii) where the promoter is an individual;\n\nProvided that a financial institution, scheduled commercial bank, foreign institutional investor or mutual fund shall not be deemed to be promoter group merely by virtue of the fact that ten per cent or more of the equity share capital of the promoter is held by such institution unless such investment is strategic in nature."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 17178,
+      "heading_path": [
+        "2. Definitions"
+      ],
+      "text": "B. relatives of the promoter [as defined in Section 2 (77) of the Companies Act, 2013 and Rules made there under]; and\n\nC. in case promoter is a body corporate:\n\n(i) a subsidiary or holding company of such body corporate;\n\n(ii) body corporate in which the promoter holds ten per cent or more of the equity share capital or which holds ten per cent or more of the equity share capital of the promoter;\n\n(iii) any body corporate in which a group of individuals or companies or combinations thereof which hold twenty percent or more of the equity share capital in that body corporate also holds twenty per cent or more of the equity share capital of the promoter;\n\n(iv) Joint venture/Associate (as defined in terms of Ind AS 28) with the promoter;\n\n(v) Related party (as defined in terms of Ind AS24) of the promoter; and\n\nD. In case the promoter is an individual:\n\n(i) any body corporate in which ten per cent or more of the equity share capital is held by the promoter or a relative of the promoter or a firm or Hindu Undivided Family in which the promoter or anyone or more of his immediate relative is a member;\n\n(ii) any body corporate in which a body corporate as provided in (D) (i) above holds ten per cent or more, of the equity share capital;\n\n(iii) any Hindu Undivided Family or firm in which the aggregate shareholding of the promoter and his immediate relatives is equal to or more than ten per cent of the total; and"
+    },
+    "next": {
+      "chunk_id": 17180,
+      "heading_path": [
+        "3. Applicability"
+      ],
+      "text": "3.1 As provided in the PSS Act no person can operate a payment system without an Authorisation issued by RBI in accordance with PSS Act. As such, these Directions apply to:\n\n(i) An entity applying for authorisation to operate a payment system under the PSS Act.\n\n(ii) An entity authorised to operate a payment system under the PSS Act.\n\n3.2 Authorisation shall be available on an on-tap basis to an entity who intends to operate a payment system."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13502",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p041"
+  }
+}

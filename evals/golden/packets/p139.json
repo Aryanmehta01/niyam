@@ -1,0 +1,63 @@
+{
+  "packet_id": "p139",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Regulation",
+    "year": "2023+",
+    "depth": "2"
+  },
+  "document": {
+    "id": "md-12976",
+    "title": "Reserve Bank of India (All India Financial Institutions – Securitisation Transactions) Directions, 2025",
+    "source_type": "master_direction",
+    "department": "Department of Regulation",
+    "issued_on": "2025-11-28",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12976",
+    "reference_no": "RBI/DOR/2025-26/328; DOR.STR.REC.247/21.04.177/2025-26"
+  },
+  "chunk": {
+    "id": 7018,
+    "ordinal": 43,
+    "heading_path": [
+      "Chapter IV - Provision of facilities supporting securitisation structures",
+      "C. Reset of credit enhancements"
+    ],
+    "section_no": "(3)",
+    "token_count": 292,
+    "text": "Enabling clauses and commercial terms must be made part of the initial contract to ensure the implementation of this regulatory advisory failing which credit enhancement reset cannot be executed.\n\n(3) The reset of credit enhancement would be subject to the consent of the investors in the securitisation notes. The consent may either be explicitly obtained during every reset or the transactions documents may contain general clauses providing implicit consent of the investors for rest of credit enhancement.\n\n(4) The reset of credit enhancement should be provided for in the contractual terms of the transaction and the initial rating of the transaction should take into account the likelihood of resets. Such contractual clause should include clearly defined portfolio-level delinquency triggers, which, if met, should result in the credit enhancement resets not available or possible.\n\n(5) In case such a contractual clause was not available originally, reset of credit enhancement may be carried out subject to the consent of all investors of outstanding securitisation notes.\n\n(6) In structures where external credit enhancements exist providing first loss credit enhancement (FLCE) and second loss credit enhancement (SLCE), the reset may be carried out simultaneously between FLCE and SLCE in a proportion such that the reset maintains at least the outstanding rating [as envisaged in sub-paragraph (2) above] of SLCE.\n\n(7) Reset of equity tranche is not allowed as it would tantamount to a reset of an internal credit enhancement."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 7017,
+      "heading_path": [
+        "Chapter IV - Provision of facilities supporting securitisation structures",
+        "C. Reset of credit enhancements"
+      ],
+      "text": "83. Resets can be applied to external forms of credit enhancements, which is in first or second loss position. The original amount of external credit enhancements provided at the time of initiation of securitisation transaction can be reset by the credit enhancement provider subject to the conditions enumerated below.\n\n(1) At the time of reset, all the outstanding tranches of securitisation notes should be re-rated (other than equity tranches). The first reset of credit enhancement will not be permitted if the rating of any of the tranches has deteriorated vis-a-vis the original rating of these securitisation positions. Subsequent resets would not be permitted if the rating of any of the tranches has deteriorated vis-à-vis the rating at the time of previous reset.\n\n(2) If reset is permissible in terms of (1) above, the amount of credit enhancement required for retaining the original or current outstanding rating, whichever is higher should be determined by the concerned rating agency for the first reset. Similarly, for subsequent resets, the amount of credit enhancement required for retaining the higher of the rating at the time of previous reset and current outstanding rating should be determined by the concerned rating agency.\n\nProvided that only the rating agency, subject to its continued rating operations, which had rated the securitisation transaction initially shall re-rate it for the purpose of reset of credit enhancement. Enabling clauses and commercial terms must be made part of the initial contract to ensure the implementation of this regulatory advisory failing which credit enhancement reset cannot be executed."
+    },
+    "next": {
+      "chunk_id": 7019,
+      "heading_path": [
+        "Chapter IV - Provision of facilities supporting securitisation structures",
+        "C. Reset of credit enhancements"
+      ],
+      "text": "84. For all securitisations other than residential mortgage backed-securitisations, at the time of first reset, at least 50 per cent of the total principal amount assigned at the time of initiation of the securitisation transaction must have been amortised. The subsequent resets may be carried out after the pool principal has amortised in steps of 10 per cent, i.e., up to at least 60 per cent, 70 per cent and 80 per cent of the original level. However, a minimum gap of six months should be maintained between successive resets.\n\n85. For residential mortgage-backed securitisations, at the time of first reset, at least 25 per cent of the total principal amount assigned at the time of initiation of the securitisation transaction must have been amortised. The subsequent resets may be carried out at every 10 per cent (of the original level) further amortisation of the pool principal. A minimum gap of six months should be maintained between successive resets."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-12976",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p139"
+  }
+}

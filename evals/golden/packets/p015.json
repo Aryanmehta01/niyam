@@ -1,0 +1,60 @@
+{
+  "packet_id": "p015",
+  "stratum": {
+    "source_type": "faq",
+    "department": "Department of Payment and Settlement Systems",
+    "year": "<=2015",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "faq-76",
+    "title": "US-Dollar Cheque Collection",
+    "source_type": "faq",
+    "department": "Department of Payment and Settlement Systems",
+    "issued_on": "2015-06-30",
+    "url": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=76",
+    "reference_no": null
+  },
+  "chunk": {
+    "id": 1310,
+    "ordinal": 7,
+    "heading_path": [
+      "6. Are US regulations applicable to USD cheque collection?"
+    ],
+    "section_no": null,
+    "token_count": 113,
+    "text": "6. Are US regulations applicable to USD cheque collection?\n\nThe basic legal framework for determining rights, responsibilities and liabilities of the parties in connection with collection of USD denominated cheques drawn on US banks are governed by the legal framework as laid down under the US federal and state laws like Uniform Commercial Code (UCC) etc. However, in the event of return of a counterfeit cheque handled through this process, the drawee bank in the US has the right to recover the proceeds from presenting banks within the period stipulated under US Clearing House guidelines."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 1309,
+      "heading_path": [
+        "5. What are the charges levied for the collection of these USD denominated cheques?"
+      ],
+      "text": "5. What are the charges levied for the collection of these USD denominated cheques?\n\nThe charges levied by banks for collection of such USD denominated cheques are dependent on the type of collection arrangement chosen by customers and the number of intermediaries (correspondent banks) involved in the collection process. Each of the CBs will levy their own charges for facilitating the process of collection. All these charges will be in turn levied by the collecting banks in India from the customers. The customer’s account is credited net of collection charges (proceeds minus collection charges)"
+    },
+    "next": {
+      "chunk_id": 1311,
+      "heading_path": [
+        "7. Can the customer choose the mode for collecting USD cheques ?"
+      ],
+      "text": "7. Can the customer choose the mode for collecting USD cheques ?\n\nYes. Banks have been advised to make their USD Cheque Collection process transparent. Various modes of collection along with the timeframe and charges for collection shall be covered therein. Customers could request for any of the collection modes specified in the USD Cheque Collection Policy based on need, convenience and cost involved."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "faq-76",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p015"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "packet_id": "p114",
+  "stratum": {
+    "source_type": "faq",
+    "department": "Department of Payment and Settlement Systems",
+    "year": "2023+",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "faq-129",
+    "title": "Device based Tokenisation – Card Transactions",
+    "source_type": "faq",
+    "department": "Department of Payment and Settlement Systems",
+    "issued_on": "2023-05-11",
+    "url": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=129",
+    "reference_no": null
+  },
+  "chunk": {
+    "id": 2473,
+    "ordinal": 0,
+    "heading_path": [
+      "1. What is tokenisation?"
+    ],
+    "section_no": null,
+    "token_count": 89,
+    "text": "1. What is tokenisation?\n\nAns. Tokenisation refers to replacement of actual card details with an alternate code called the “token”, which shall be unique for a combination of card, token requestor (i.e. the entity which accepts request from the customer for tokenisation of a card and passes it on to the card network to issue a corresponding token) and device (referred hereafter as “identified device”)."
+  },
+  "neighbours": {
+    "prev": null,
+    "next": {
+      "chunk_id": 2474,
+      "heading_path": [
+        "2. What is de-tokenisation?"
+      ],
+      "text": "2. What is de-tokenisation?\n\nAns. Conversion of the token back to actual card details is known as de-tokenisation."
+    }
+  },
+  "suggested_types": [
+    "definition",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "faq-129",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p114"
+  }
+}

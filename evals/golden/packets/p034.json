@@ -1,0 +1,61 @@
+{
+  "packet_id": "p034",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Supervision",
+    "year": "2023+",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "md-13637",
+    "title": "Reserve Bank of India (Commercial Banks – Miscellaneous) Supervisory Directions, 2026",
+    "source_type": "master_direction",
+    "department": "Department of Supervision",
+    "issued_on": "2026-07-31",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13637",
+    "reference_no": "RBI/DoS/2026-27/416; DoS.CO.PPG.10/11.01.005/2026-27"
+  },
+  "chunk": {
+    "id": 18660,
+    "ordinal": 35,
+    "heading_path": [
+      "Chapter X – Vigilance"
+    ],
+    "section_no": "84",
+    "token_count": 288,
+    "text": "H. Investigation Agency for Conducting Investigations\n\n84. As soon as a decision has been taken to investigate the allegations contained in a complaint, the bank shall decide whether the allegations should be inquired into departmentally or whether a police investigation is necessary. Instructions as to with which agency the complaint is to be lodged, are contained in the Reserve Bank of India (Commercial Banks – Fraud Risk Management) Directions, 2026.\n\nI. Review of Cases entrusted to Investigating Agencies\n\n85. No review should ordinarily be made by the administrative authority of a case registered by the Police. If, however, there are special reasons for discussion / review, the Police should invariably be associated with it.\n\nJ. Action against Persons making False Complaints\n\n86. If a complaint against an employee is found to be malicious, vexatious or unfounded, it should be seriously considered whether action should be taken against the complainant for making a false complaint.\n\nK. Liaison with Agencies\n\n87. The CIV should closely liaise and co-operate with the Police / Serious Fraud Investigation Office (SFIO) during the course of an inquiry and investigation and the processing of individual cases, as both the Police / SFIO and the CIV, receive information about the activities of the officer from diverse sources. Such information may be cross checked at appropriate intervals to keep Police / SFIO fully apprised with the latest developments through periodical meetings between the CIV and Police / SFIO."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 18659,
+      "heading_path": [
+        "Chapter X – Vigilance",
+        "G. Complaints"
+      ],
+      "text": "82. Receipt of information about corruption, malpractice or misconduct on the part of employees, from whatever source, would be termed as a complaint. Information about corruption, malpractice or misconduct on the part of employees may flow to the administrative authority / the Police / Serious Fraud Investigation Officer / RBI from any of the following sources:\n\n(1) Complaints received from employees of the bank or from the public;\n\n(2) Departmental inspection reports and stock verification surveys;\n\n(3) Scrutiny of annual property statements;\n\n(4) Scrutiny of transactions reported under the Conduct Rules;\n\n(5) Reports of irregularities in accounts detected in the routine audit of accounts, e.g., tampering with records, over-payments, and misappropriation of money or materials;\n\n(6) Audit reports of the accounts of the bank;\n\n(7) Complaints and allegations appearing in the press;\n\n(8) Source information, if received verbally from an identifiable source, to be reduced in writing; and\n\n(9) Intelligence gathered by agencies like Central Bureau of Investigation and local bodies.\n\n83. In addition, the CIV may also devise and adopt appropriate methods to collect information about any malpractice and misconduct among the employees. Anonymous / pseudonymous complaints received by the CIV may be dealt with on merit."
+    },
+    "next": {
+      "chunk_id": 18661,
+      "heading_path": [
+        "Chapter XI - Vigilance Monitoring Return"
+      ],
+      "text": "88. The bank shall, on quarterly basis, furnish the information on action plan on anti-corruption measures, through Vigilance Monitoring Return - I (VMR-I), as per the format and through the online portal as available on RBI website.\n\nNote: The format consists of five parts. While part-I lays down quarterly targets for the year, part-II to V pertain to statistical information relating to preventive surveillance, detection aspects and deterrent punitive action."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13637",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p034"
+  }
+}

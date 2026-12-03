@@ -1,0 +1,62 @@
+{
+  "packet_id": "p046",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Financial Inclusion and Development Department",
+    "year": "2020-2022",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "md-11959",
+    "title": "Master Directions – Priority Sector Lending (PSL) – Targets and Classification dated September 04, 2020 [superseded by Master Directions - Reserve Bank of India (Priority Sector Lending – Targets and Classification) Directions, 2025 ]",
+    "source_type": "master_direction",
+    "department": "Financial Inclusion and Development Department",
+    "issued_on": "2020-09-04",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11959",
+    "reference_no": "RBI/FIDD/2020-21/72; Master Directions FIDD.CO.Plan.BC.5/04.09.01/2020-21"
+  },
+  "chunk": {
+    "id": 4210,
+    "ordinal": 22,
+    "heading_path": [
+      "CHAPTER – III DESCRIPTION OF ELIGIBLE CATEGORIES UNDER PRIORITY SECTOR"
+    ],
+    "section_no": "13.2",
+    "token_count": 276,
+    "text": "13. Social Infrastructure\n\n13.2. # Bank loans to MFIs extended for on-lending to individuals and also to members of SHGs/JLGs for water and sanitation facilities subject to the criteria laid down in paragraph 21 of these Master Directions.\n\n# not applicable to RRBs, UCBs and SFBs.\n\n14. Renewable Energy\n\nBank loans up to a limit of ₹30 crore to borrowers for purposes like solar based power generators, biomass-based power generators, wind mills, micro-hydel plants and for non-conventional energy based public utilities, viz., street lighting systems and remote village electrification etc., will be eligible for Priority Sector classification. For individual households, the loan limit will be ₹10 lakh per borrower.\n\n15. Others\n\nThe following loans as per the prescribed limits are eligible for priority sector classification:\n\n15.1. Loans provided directly by banks to individuals and individual members of SHG/JLG satisfying the criteria as prescribed in Master Direction on Regulatory Framework for Microfinance Loans Directions, dated March 14, 2022.\n\n15.2. Loans not exceeding ₹2.00 lakh provided by banks to SHG/JLG for activities other than agriculture or MSME, viz., loans for meeting social needs, construction or repair of house, construction of toilets or any viable common activity started by SHGs."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 4209,
+      "heading_path": [
+        "CHAPTER – III DESCRIPTION OF ELIGIBLE CATEGORIES UNDER PRIORITY SECTOR"
+      ],
+      "text": "12. Housing\n\n12.3 Bank loans to any governmental agency for construction of dwelling units or for slum clearance and rehabilitation of slum dwellers subject to dwelling units with carpet area of not more than 60 sq.m.\n\n12.4 Bank loans for affordable housing projects using at least 50% of FAR/FSI for dwelling units with carpet area of not more than 60 sq.m.\n\n12.5 Bank loans to HFCs (approved by NHB for their refinance) for on-lending, up to ₹20 lakh for individual borrowers, for purchase/construction/ reconstruction of individual dwelling units or for slum clearance and rehabilitation of slum dwellers, subject to conditions specified in para 23 and 24.\n\n12.6 Outstanding deposits with NHB on account of priority sector shortfall.\n\n13. Social Infrastructure\n\nBank loans to social infrastructure sector as per limits prescribed below are eligible for priority sector classification\n\n13.1. Bank loans up to a limit of ₹5 crore per borrower for setting up schools, drinking water facilities and sanitation facilities including construction/ refurbishment of household toilets and water improvements at household level, etc. and loans up to a limit of ₹10 crore per borrower for building health care facilities including under ‘Ayushman Bharat’ in Tier II to Tier VI centres. In case of UCBs, the above limits are applicable only in centres having a population of less than one lakh."
+    },
+    "next": {
+      "chunk_id": 4211,
+      "heading_path": [
+        "CHAPTER – III DESCRIPTION OF ELIGIBLE CATEGORIES UNDER PRIORITY SECTOR",
+        "15. Others"
+      ],
+      "text": "15.3. Loans to distressed persons [other than distressed farmers indebted to non-institutional lenders] not exceeding ₹1.00 lakh per borrower to prepay their debt to non-institutional lenders.\n\n15.4. Loans sanctioned to State Sponsored Organisations for Scheduled Castes/ Scheduled Tribes for the specific purpose of purchase and supply of inputs and/or the marketing of the outputs of the beneficiaries of these organisations.\n\n15.5. Loans up to ₹50 crore to Start-ups, as per definition of Ministry of Commerce and Industry, Govt. of India that are engaged in activities other than Agriculture or MSME."
+    }
+  },
+  "suggested_types": [
+    "numeric",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-11959",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p046"
+  }
+}

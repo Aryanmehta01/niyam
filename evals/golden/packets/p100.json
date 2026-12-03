@@ -1,0 +1,62 @@
+{
+  "packet_id": "p100",
+  "stratum": {
+    "source_type": "notification",
+    "department": "Department of Regulation",
+    "year": "2023+",
+    "depth": "2"
+  },
+  "document": {
+    "id": "n-12817",
+    "title": "Reserve Bank of India (Classification, Valuation and Operation of the Investment Portfolio of Commercial Banks) Directions, 2023",
+    "source_type": "notification",
+    "department": "Department of Regulation",
+    "issued_on": "2025-04-01",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12817&Mode=0",
+    "reference_no": "RBI/2025-26/10; DOR.MRG.No.4/21.04.141/2025-26"
+  },
+  "chunk": {
+    "id": 19924,
+    "ordinal": 6,
+    "heading_path": [
+      "Annex",
+      "Q.No.8: At the time of transition, how would the revised carrying value of securities held under HTM, AFS and HFT in the previous framework and re-classified to AFS in the revised framework be calculated?"
+    ],
+    "section_no": null,
+    "token_count": 155,
+    "text": "[Refer Clause 43 of Directions]\n\nAns:\n\na. The clause 43 of the Directions prescribes that, at the time of transition, the revised carrying value of securities to be classified under AFS shall be fair value as at March 31, 2024, and the difference between the revised and the previous carrying value shall be adjusted in AFS-Reserve.\n\nb. In view of the response to Q.No. 7 above, in modification to the above clause, it is now advised that the difference between the revised and the previous carrying value shall be adjusted in Revenue/General Reserve rather than AFS-Reserve. However, in the case of equity instruments designated under AFS difference between the revised and the previous carrying value shall be adjusted in AFS-Reserve."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 19923,
+      "heading_path": [
+        "Annex"
+      ],
+      "text": "Q.No.6: Whether net unrealised gain on Level 3 instruments transferred to General/Revenue Reserves or in AFS-Reserves at the time of transition should be deducted from CET 1 capital?\n\n[Refer Clauses 28, 41 and 43 of Directions]\n\nAns: Net unrealised gain on Level 3 instruments (including investments and derivatives) transferred to Revenue/ General Reserve and AFS-Reserve at the time of transition, i.e., April 1, 2024, should be deducted from CET 1 capital.\n\nQ.No.7: At the time of transition, how would the revised carrying value of securities held under HTM, AFS and HFT in the previous framework and re-classified to HTM in the revised framework be calculated?\n\n[Refer Clause 43 of Directions]\n\nAns:\n\na. The clause 43 of the Directions prescribes that, at the time of transition, the revised carrying value of securities to be classified under HTM shall be the acquisition cost adjusted for any premium/ discount amortized between the date of acquisition and March 31, 2024.\n\nb. Only in exceptional circumstances, where it is not practicable for banks to calculate revised carrying value as above, the fair value of the securities as of March 31, 2024, may be taken as the revised carrying value.\n\nc. Further, as given under clause 43, the difference between the revised carrying value and the previous carrying value, shall be adjusted in any General/Revenue Reserves."
+    },
+    "next": {
+      "chunk_id": 19925,
+      "heading_path": [
+        "Annex",
+        "Q.No.9: At what value will special securities received from Government of India towards a bank’s recapitalisation requirement be recognised and how should they be fair valued for disclosure purpose?"
+      ],
+      "text": "[Refer Clause 7 of Directions]\n\nAns: Special securities received from the Government of India towards recapitalisation of banks shall be initially recognised at their fair value based on the prices/YTM put out by FBIL or as determined under the clause 26.1(c) of these Directions, as the case may be. Any difference between the acquisition cost and fair value so arrived shall be immediately recognized in the Profit and Loss Account. Further, subsequent valuation of such special securities, for disclosure purpose, shall be based on the clause 26.1(c) of these Directions."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "n-12817",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p100"
+  }
+}

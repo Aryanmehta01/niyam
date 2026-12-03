@@ -1,0 +1,64 @@
+{
+  "packet_id": "p043",
+  "stratum": {
+    "source_type": "master_circular",
+    "department": "Financial Inclusion and Development Department",
+    "year": "2023+",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "mc-12806",
+    "title": "Master Circular – Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (DAY-NRLM)",
+    "source_type": "master_circular",
+    "department": "Financial Inclusion and Development Department",
+    "issued_on": "2025-04-01",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasCirculardetails.aspx?id=12806",
+    "reference_no": "RBI/2025-26/02; FIDD.GSSD.CO.BC.No.01/09.01.003/2025-26"
+  },
+  "chunk": {
+    "id": 3233,
+    "ordinal": 11,
+    "heading_path": [
+      "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (DAY-NRLM)",
+      "7. Role of banks",
+      "7.3 Lending to SHGs and their individual members"
+    ],
+    "section_no": "(i)",
+    "token_count": 313,
+    "text": "7.3.7 Dealing with Defaulters[^2]\n\nWillful defaulters should not be financed under DAY-NRLM. In case willful defaulters are members of a group, they may be allowed to benefit from the thrift and credit activities of the group including the corpus built up with the assistance of Revolving Fund. However, as regards credit facilities, the group may be financed excluding such defaulters while documenting the loan. Banks should not deny loans to SHGs on the grounds of family members of individual members of SHG being defaulters with the bank. Further, non-willful defaulters should not be debarred from receiving loans. In case default is due to genuine reasons, banks may follow the norms prescribed for restructuring the credit facilities.\n\n7.3.8 Documentation and follow- up\n\n(i) Loan pass books or statement of accounts in regional languages may be issued to the SHGs which may contain all the details of the loans disbursed to them and the terms and conditions applicable to the loan sanctioned. The passbook should be updated with every transaction made by the SHGs. At the time of documentation and disbursement of loan, banks may clearly explain the terms and conditions as part of financial literacy.\n\n(ii) Bank branches may designate one fixed day in a fortnight to enable the staff to go to the field and attend the meetings of the SHGs and Federations to observe the operations of the SHGs, keep a track of the regularity of the SHGs’ meetings and monitor their performance."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 3232,
+      "heading_path": [
+        "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (DAY-NRLM)",
+        "7. Role of banks",
+        "7.3 Lending to SHGs and their individual members"
+      ],
+      "text": "7.3.5 Purpose of loan and repayment\n\n(d) From the fourth dose onwards loans may be repaid between 60-84 months based on the cash flow in monthly/quarterly installments.\n\n(iv) All credit facilities sanctioned under DAY-NRLM would be governed by the asset classification norms issued by Reserve Bank of India from time to time.\n\n7.3.6 Security and Margin\n\n(i) For loans to SHGs up to ₹10.00 lakh, no collateral and no margin will be obtained. No lien should be marked against savings bank accounts of SHGs and no deposits should be insisted upon while sanctioning loans.\n\n(ii) For loans to SHGs above ₹10 lakh and up to ₹20 lakh, no collateral should be obtained, and no lien should be marked against savings bank account of SHGs. However, the entire loan (irrespective of the loan outstanding, even if it subsequently goes below ₹10 lakh) would be eligible for coverage under Credit Guarantee Fund for Micro Units (CGFMU).\n\n(iii) For loan to SHGs above ₹10 lakh and up to ₹20 lakh, a margin not exceeding 10% of the loan amount exceeding ₹10 lakh may be obtained as per the bank’s approved loan policy."
+    },
+    "next": {
+      "chunk_id": 3234,
+      "heading_path": [
+        "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (DAY-NRLM)"
+      ],
+      "text": "8 Recovery\n\nPrompt repayment of the loans is necessary to ensure the success of the programme. Banks shall take all possible measures, such as personal contact and organization of joint recovery camps with District Mission Management Units (DMMUs)/District Rural Development Agency (DRDAs) to ensure the recovery of loans. Keeping in view the importance of loan recovery, banks should prepare a list of defaulting SHGs under DAY-NRLM every month and furnish the list in the Block Level Bankers Committee (BLBC) and District Consultative Committee (DCC) meetings. This would enable the DAY-NRLM staff at the block/district level to assist the bankers in initiating recovery.\n\n9 Credit Target Planning and Monitoring of the Scheme\n\n(i) Banks may set up cells for Self Help Groups in their respective Regional/Zonal Offices. These cells should periodically monitor and review the flow of credit to the SHGs, ensure the implementation of the Scheme, collect data from the branches and make available consolidated data to the Head Office and the DAY-NRLM units at the districts/blocks. The consolidated data may also be discussed in the State Level Bankers’ Committee (SLBC), BLBC and DCC meetings regularly to maintain effective communication with the state staff and all banks."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "mc-12806",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p043"
+  }
+}

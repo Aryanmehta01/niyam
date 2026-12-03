@@ -1,0 +1,62 @@
+{
+  "packet_id": "p049",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Payment and Settlement Systems",
+    "year": "2023+",
+    "depth": "2"
+  },
+  "document": {
+    "id": "md-13761",
+    "title": "Reserve Bank of India (Cash Withdrawal Transactions through Automated Teller Machines and Point of Sale Terminals) Directions, 2026",
+    "source_type": "master_direction",
+    "department": "Department of Payment and Settlement Systems",
+    "issued_on": "2026-11-27",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13761",
+    "reference_no": "RBI/DPSS/2026-27/478; CO.DPSS.POLC.No.S-909/02-10-004/2026-27"
+  },
+  "chunk": {
+    "id": 19078,
+    "ordinal": 5,
+    "heading_path": [
+      "Chapter II – Transactions at ATMs",
+      "6. Security and customer service aspects"
+    ],
+    "section_no": "a)",
+    "token_count": 267,
+    "text": "a) All the ATMs installed/operated shall be enabled for processing EMV Chip and PIN cards.\n\nb) The message regarding non-availability of cash in ATMs should be displayed before the transaction is initiated by the customer, either on screen or in some other way.\n\nc) Time out sessions should be enabled for all screens / stages of ATM transaction keeping in view the time required for such functions in normal course. It may be ensured that no time extensions are allowed beyond a reasonable limit at any stage of the transaction.\n\nd) The following information shall be prominently displayed within the ATM premises to enable customers to quote the relevant details while lodging complaints, providing feedback, submitting suggestions or seeking assistance:\n\ni. The ATM ID.\n\nii. The telephone number(s) of help desk/contact persons including the toll-free customer care number(s) of the ATM-owning bank. It shall also be clearly indicated that complaints should be lodged at the branches where customers maintain account to which the ATM card is linked.\n\ne) Banks may proactively register the mobile numbers / e-mail IDs of their customers for sending alerts and also educate their customers to intimate changes, if any.\n\nf) Banks, in collaboration with Indian Banks’ Association, may run advertisement campaign in both, print and electronic media at regular intervals."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 19077,
+      "heading_path": [
+        "Chapter II – Transactions at ATMs"
+      ],
+      "text": "4. Additional provisions related to ATM Transactions\n\nBanks are also free to decide on the combination (for metro and non-metro centres) of free transactions while adhering to the minimum requirements.\n\nc) For permitting free transactions in respect of Basic Savings Bank Deposit Accounts (BSBDA), banks shall be guided by the provisions of Reserve Bank of India (Commercial Banks – Responsible Business Conduct) Directions, 2025 or corresponding directions as applicable to the respective category of bank and as amended from time to time.\n\nd) ATM installing banks shall indicate clearly at each ATM location that the ATM is situated in a ‘metro’ or ‘non-metro’ location using appropriate means (message displayed on the ATM / sticker / poster, etc.) to enable the customer to identify the status of the ATM in relation to availability of number of free transactions. Further, banks shall ensure that the “ATM location identifiers” in their ATM database are accurate and kept up to date at all times so as to minimise disputes, if any, in the matter.\n\n5. Levy of customer charges\n\na) Banks shall frame a Board approved policy for levying the charges beyond the mandated number of free transactions, subject to a maximum of ₹23 per transaction plus applicable taxes.\n\nb) Banks shall put in place suitable mechanism for cautioning/advising/alerting the customers about the number of free transactions already utilised during the month by the customer, and the charges that may be levied on subsequent transactions.\n\nc) Adequate notices regarding maximum cash withdrawal limit, number of free transactions and customer charges should be displayed in English/Hindi/Local language at all ATMs."
+    },
+    "next": {
+      "chunk_id": 19079,
+      "heading_path": [
+        "Chapter II – Transactions at ATMs",
+        "7. Other provisions"
+      ],
+      "text": "a) Cash withdrawal using Full-KYC[^4] prepaid payment instruments shall be guided by the provisions of Master Directions on Prepaid Payment Instruments (PPIs) as amended from time to time.\n\nb) The service charges for cash withdrawal transactions with the use of credit cards and ATMs located abroad may be determined by the banks themselves.\n\nc) All banks, ATM networks and WLAOs may provide the option of Interoperable Card-less Cash Withdrawal (ICCW) at their ATMs. While Unified Payment Interface (UPI) would be used for customer authorisation in such transactions, settlement would be through the National Financial Switch (NFS) / ATM networks. The on-us / off-us ICCW transactions shall be processed without levy of any charges other than Interchange Fee and Customer Charges.\n\nd) Withdrawal limits for ICCW transactions shall be in-line with the limits for regular on-us / off-us ATM withdrawals.\n\ne) The ATM interchange fee will be as decided by the ATM network.\n\nf) All disputes regarding ATM failed transactions shall be settled by the issuing bank and the acquiring bank through the ATM Network only.\n\n[^4] As defined in Master Directions on Prepaid Payment Instruments (PPI)"
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13761",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p049"
+  }
+}

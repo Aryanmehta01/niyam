@@ -1,0 +1,72 @@
+{
+  "packet_id": "p081",
+  "stratum": {
+    "source_type": "notification",
+    "department": "Financial Inclusion and Development Department",
+    "year": "2023+",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "n-12643",
+    "title": "Master Circular – Lead Bank Scheme",
+    "source_type": "notification",
+    "department": "Financial Inclusion and Development Department",
+    "issued_on": "2024-04-01",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12643&Mode=0",
+    "reference_no": "RBI/2024-25/02; FIDD.CO.LBS.BC.No.01/02.01.001/2024-25"
+  },
+  "chunk": {
+    "id": 19638,
+    "ordinal": 18,
+    "heading_path": [
+      "Structure",
+      "Introduction",
+      "2. Fora under Lead Bank Scheme",
+      "2.3 State Level Bankers’ Committee",
+      "2.3.4 SLBC - Yearly Calendar of Meetings"
+    ],
+    "section_no": "i)",
+    "token_count": 292,
+    "text": "i) To improve the effectiveness and streamline the functioning of SLBC/UTLBC meetings, SLBC Convenor Banks have been advised to prepare a yearly calendar of programmes (calendar year basis) at the beginning of the year itself, for conducting the meetings. The calendar of programmes should clearly specify the cut off dates for data submission to SLBC and acceptance thereof by the SLBC Convenor. This yearly calendar should be circulated to all the concerned as an advance intimation for blocking of future dates of senior functionaries of various agencies like Central Government, State Governments, banks, RBI, etc. The SLBC/UTLBC meetings should be conducted as per the calendar under all circumstances. The agenda should also be circulated in advance without waiting for the data from defaulting banks. The matter should, however, be taken up with the defaulting banks in the SLBC meeting. In addition, the SLBC Convenor Bank should write a letter in this regard to the controlling office of the defaulting banks under advice to the Regional Office of RBI. The SLBC Convenor Bank will, however, continue to follow-up with banks for timely data submission. Further, in case the Chief Minister, Finance Minister or other senior functionaries are not able to attend the SLBC on some rare occasion, then if so desired by them, a special SLBC meeting can be held. Following broad guidelines should be used for preparation of the calendar of programmes:"
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 19637,
+      "heading_path": [
+        "Structure",
+        "Introduction",
+        "2. Fora under Lead Bank Scheme",
+        "2.3 State Level Bankers’ Committee",
+        "2.3.3 Revised Agenda for SLBC Meetings"
+      ],
+      "text": "11. Sharing of success stories and new initiatives at the district level that can be replicated in other districts or across the State.\n\n12. Discussion on Market Intelligence Issues, e.g.:\n\n(a) Ponzi Schemes/ Illegal Activities of Unincorporated Bodies/ Firms/ Companies Soliciting Deposits from the Public\n(b) Banking Related Cyber Frauds, phishing, etc.\n(c) Instances of usurious activities by lending entities in the area, cases of over indebtedness\n(d) Credit related frauds by borrower groups, etc.\n\n13. Issues remaining unresolved at DCC/DLRC meeting.\n\n14. Timely submission of data by banks, adhering to the schedule of SLBC meeting.\n\n15. Any other item, with the permission of the Chair.\n\nThe above list is illustrative and not exhaustive. SLBC Convenor Banks may include any other agenda item considered necessary."
+    },
+    "next": {
+      "chunk_id": 19639,
+      "heading_path": [
+        "Structure",
+        "Introduction",
+        "2. Fora under Lead Bank Scheme",
+        "2.3 State Level Bankers’ Committee",
+        "2.3.4 SLBC - Yearly Calendar of Meetings"
+      ],
+      "text": "Following broad guidelines should be used for preparation of the calendar of programmes:\n\n| Activity | To be completed by (Date) |\n| --- | --- |\n| Preparation of calendar of SLBC/UTLBC meetings and intimation to all the concerned of the cut-off dates for submission of data and dates of meetings as per the dateline given below. | 15th January every year |\n| Reminder regarding the exact date of meeting and submission of data by banks to SLBC | 15 days before end of the quarter |\n| Dead line for receipt of information/data by SLBC Convenor Bank | 15 days from the end of the quarter |\n| Distribution of agenda cum background papers | 20 days from the end of the quarter |\n| Holding of the meeting | Within 45 days from the end of the quarter |\n| Forwarding the minutes of the meeting to all stakeholders | Within 10 days from holding the meeting |\n| Follow-up of the action points emerged from the meeting | To be completed within 30 days of forwarding the minutes (for review in the next meeting) |\n\nii) The objective of preparing the calendar of meetings in the beginning of the year is to ensure adequate notice of these meetings and timely compilation and dispatch of agenda papers to all stakeholders. It also ensures clear cut guidelines for the submission of data to SLBC Convenors by participating banks and Government Departments. It is expected to save precious time of SLBC Convenors that is otherwise spent in taking dates from various senior functionaries attending these SLBC meetings."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "n-12643",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p081"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "packet_id": "p129",
+  "stratum": {
+    "source_type": "faq",
+    "department": "Department of Payment and Settlement Systems",
+    "year": "2020-2022",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "faq-126",
+    "title": "Prepaid Payment Instruments (PPIs)",
+    "source_type": "faq",
+    "department": "Department of Payment and Settlement Systems",
+    "issued_on": "2022-11-22",
+    "url": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=126",
+    "reference_no": null
+  },
+  "chunk": {
+    "id": 2459,
+    "ordinal": 56,
+    "heading_path": [
+      "57. What is meant by electronic payment transactions under this framework?"
+    ],
+    "section_no": null,
+    "token_count": 118,
+    "text": "57. What is meant by electronic payment transactions under this framework?\n\nAns. For the purpose of this MD, electronic payment transactions can be–\n\n(a) Remote / Online payment transactions: Transactions that do not require physical PPIs to be presented at the point of transactions e.g. wallets, card not present (CNP) transaction, etc.; and\n(b) Face-to-face / Proximity payment transactions: Transactions that require physical PPIs to be present at the point of transactions e.g. transactions at ATMs, PoS devices, etc.)."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 2458,
+      "heading_path": [
+        "56. Does the framework cover all the types of PPIs issued under the MD-PPIs?"
+      ],
+      "text": "56. Does the framework cover all the types of PPIs issued under the MD-PPIs?\n\nAns. Except for the PPIs issued under the arrangement of PPI-MTS as per paragraph 10.2 of MD-PPIs, the framework is applicable to all PPIs issued by authorised non-bank PPI issuers. Even in PPI-MTS, the cases of contributory fraud / negligence / deficiency on the part of the issuer are covered."
+    },
+    "next": {
+      "chunk_id": 2460,
+      "heading_path": [
+        "58. Is it mandatory for the customer (PPI holder) to register for SMS alerts?"
+      ],
+      "text": "58. Is it mandatory for the customer (PPI holder) to register for SMS alerts?\n\nAns. In order to get protection under this framework, it is mandatory for the customer (PPI holder) to register for SMS alerts."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "faq-126",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p129"
+  }
+}

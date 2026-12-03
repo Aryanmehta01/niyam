@@ -1,0 +1,60 @@
+{
+  "packet_id": "p067",
+  "stratum": {
+    "source_type": "faq",
+    "department": "unknown",
+    "year": "2020-2022",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "faq-137",
+    "title": "FAQs on Resolution Framework for Covid-19 related stress ( Revised on December 12, 2020 )",
+    "source_type": "faq",
+    "department": null,
+    "issued_on": "2022-08-19",
+    "url": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=137",
+    "reference_no": null
+  },
+  "chunk": {
+    "id": 2615,
+    "ordinal": 3,
+    "heading_path": [
+      "3. In real estate sector and other sectors where a company typically may have multiple projects financed through multiple instruments, can the ICA, escrow account and the financial parameters including the prescribed thresholds be made applicable at the project level rather than the legal entity to which the lending institutions may have exposure?"
+    ],
+    "section_no": "4",
+    "token_count": 299,
+    "text": "3. In real estate sector and other sectors where a company typically may have multiple projects financed through multiple instruments, can the ICA, escrow account and the financial parameters including the prescribed thresholds be made applicable at the project level rather than the legal entity to which the lending institutions may have exposure?\n\n4. The Resolution Framework states that the accounts that do not fulfill the eligibility conditions may continue to be considered under the prudential framework applicable to the specific category of institutions. Does it mean that alternative resolution frameworks available to a specific category of financial institutions such as Paragraph 2(1)(zc)(ii) of the Master Circular – The Housing Finance companies (NHB) Directions, 2010 for housing finance companies, and Paragraph 2.2.7.21 of the Master Circular- Income Recognition, Asset Classification, Provisioning and Other Related Matters – UCBs dated July 1, 2015 for Urban Co-operative Banks would continue to be applicable for non-Covid impacted borrowers?\n\nFor the borrowers eligible for resolution under the circular dated August 6, 2020 on Resolution Framework for COVID-19-related Stress, the circular dated August 6, 2020 will be applicable if a resolution process under the circular is invoked. For all other borrowers, the extant instructions as otherwise applicable shall still be in force. However, if any entity is otherwise eligible to be resolved under the Resolution Framework, only Resolution Framework can be used for resolving the stress arising out of the pandemic."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 2614,
+      "heading_path": [
+        "3. In real estate sector and other sectors where a company typically may have multiple projects financed through multiple instruments, can the ICA, escrow account and the financial parameters including the prescribed thresholds be made applicable at the project level rather than the legal entity to which the lending institutions may have exposure?"
+      ],
+      "text": "3. In real estate sector and other sectors where a company typically may have multiple projects financed through multiple instruments, can the ICA, escrow account and the financial parameters including the prescribed thresholds be made applicable at the project level rather than the legal entity to which the lending institutions may have exposure?\n\nThe requirement of ICA in respect of the entity to which lending institutions have exposure is a basic feature of Prudential Framework for Resolution of Stressed Assets dated June 7, 2019, and consequently that of the Resolution Framework. There is sufficient flexibility to the lending institutions to formulate ICAs in respect of a legal entity to which they have exposure that address the specific requirements of each borrowers on a case to case basis, including designing different resolution approaches for different projects under the same borrower within an ICA. Similarly, apart from the escrow account required to be set up at the legal entity level as required by the Resolution Framework, there is no prohibition in setting up additional separate escrow accounts at each project level, if the lenders desire so. Only in respect of borrowers belonging to real estate sector, and have both residential and commercial real estate business, the prescribed thresholds for the financial parameters may be applied at the project level."
+    },
+    "next": {
+      "chunk_id": 2616,
+      "heading_path": [
+        "5. Are microfinance loans to individuals, including JLG borrowers, eligible for resolution under the Resolution Framework? Similarly, whether Loans sanctioned to Self Help Groups (SHGs) engaged in non-farm activities are eligible to the benefit under the Resolution Framework?"
+      ],
+      "text": "5. Are microfinance loans to individuals, including JLG borrowers, eligible for resolution under the Resolution Framework? Similarly, whether Loans sanctioned to Self Help Groups (SHGs) engaged in non-farm activities are eligible to the benefit under the Resolution Framework?\n\nAll loans meeting the eligibility criteria, unless covered by the specific exclusions listed in Paragraph 2 of the Annex to the Resolution Framework subject to the clarification at Sl. No. 2 above fall within the scope of resolution under the framework. These loans, if not falling under any of the categories mentioned in Paragraph 2 of the Annex to the Resolution Framework, is eligible for resolution under Part A of the Annex if they fall within the purview of “personal loans” as defined in the Circular DBR.No.BP.BC.99/08.13.100/2017-18 dated January 4, 2018 on “XBRL Returns – Harmonization of Banking Statistics”, even if they are not explicitly classified as so in any regulatory / supervisory reporting, or under Part B of the Annex otherwise."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "faq-137",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p067"
+  }
+}

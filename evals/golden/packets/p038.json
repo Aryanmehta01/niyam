@@ -1,0 +1,64 @@
+{
+  "packet_id": "p038",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Internal Debt Management Department",
+    "year": "2016-2019",
+    "depth": "2"
+  },
+  "document": {
+    "id": "md-11322",
+    "title": "Master Directions on Relief/Savings Bonds",
+    "source_type": "master_direction",
+    "department": "Internal Debt Management Department",
+    "issued_on": "2018-07-02",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11322",
+    "reference_no": "RBI/IDMD/2018-19/61; IDMD.CDD No.21/13.01.299/2018-19"
+  },
+  "chunk": {
+    "id": 4072,
+    "ordinal": 1,
+    "heading_path": [
+      "MASTER DIRECTIONS - RELIEF/SAVINGS BONDS",
+      "A) APPOINTMENT / DELISTING OF BROKERS"
+    ],
+    "section_no": null,
+    "token_count": 259,
+    "text": "1. Procedure for enrollment / registration of brokers\n\nReceiving Offices may follow a simple procedure for enrolment/registration of brokers. The broker seeking enrolment/registration may submit the request for registration on their business letterhead together with business data to the Receiving Offices. The Receiving Office should allot a code number to the broker which should be quoted by the broker on all applications tendered at the Receiving offices for claiming brokerage.\n\n2. Appointment of sub-agents by Receiving Offices\n\nIt has come to our notice that some Receiving Offices have engaged the services of other banks as brokers/agents for receiving applications and the latter are using the name of RBI in their publicity material and billboards stating that RBI has appointed them as brokers for Relief/Savings Bond business. We advise that in cases where Receiving Offices engage the services of other banks/institutions as a broker or agent, the Receiving Office which have appointed them are solely responsible for their activities as an agents/brokers. RBI's name should not be used by such agents/brokers.\n\n3. Delisting of brokers\n\nThe names of the dormant brokers, who have been dormant for say 2 years, may be delisted after giving a due notice if, no fresh business is forthcoming from these brokers."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 4071,
+      "heading_path": [
+        "Covering Letter"
+      ],
+      "text": "The Chairman / Managing Director\nHead Office (Government Accounts Department)\nState Bank of India\nAll Nationalized banks\n(Excluding Punjab and Sind Bank & Andhra Bank)\nAxis Bank Ltd./ICICI Bank Ltd./HDFC Bank Ltd./\nStock Holding Corporation of India Ltd. (SHCIL)\n\nDear Sir/Madam,\n\nThe rules and regulations applicable to Relief/Savings Bonds have been updated with instructions issued up to June 30, 2018 in the Master Directions on Relief/Savings Bonds. The directions facilitate availability of all the current operative instructions on the above subject at one place and will be updated suitably and simultaneously whenever there is a change in the rules/regulations or there is a change in the policy. These directions have been placed on RBI website https://rbi.org.in\n\nYours faithfully,\n\n(A. Mangalagiri)\nChief General Manager\n\nEncl. 1"
+    },
+    "next": {
+      "chunk_id": 4073,
+      "heading_path": [
+        "MASTER DIRECTIONS - RELIEF/SAVINGS BONDS",
+        "B) PAYMENT & RATES OF BROKERAGE FOR SAVINGS BONDS"
+      ],
+      "text": "1. Rates of brokerage\n\n(a) Brokerage at the rate of ₹ 0.50 (Fifty paise only) per ₹ 100/- will be paid to brokers registered/enrolled with the Receiving Offices on applications tendered for investment in the bonds in the form of Bond Ledger Account (BLA) at Receiving Offices on behalf of their clients and bearing their stamp.\n(b) No brokerage is payable in case the broker is one of the investors/applicants.\n\n2. No TDS on payment of brokerage\n\nNo tax is required to be deducted at source by the Receiving Office while making payment of brokerage in respect of the Relief/Savings Bonds business canvassed by brokers in terms of Section 194 (H) of the Income Tax Act, 1961."
+    }
+  },
+  "suggested_types": [
+    "numeric",
+    "procedural",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-11322",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p038"
+  }
+}

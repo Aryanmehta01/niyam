@@ -1,0 +1,59 @@
+{
+  "packet_id": "p001",
+  "stratum": {
+    "source_type": "notification",
+    "department": "unknown",
+    "year": "2023+",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "n-12846",
+    "title": "Policy Statement: Framework for Formulation of Regulations",
+    "source_type": "notification",
+    "department": null,
+    "issued_on": "2025-05-07",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12846&Mode=0",
+    "reference_no": null
+  },
+  "chunk": {
+    "id": 19944,
+    "ordinal": 3,
+    "heading_path": [
+      "8. Savings"
+    ],
+    "section_no": "(1)",
+    "token_count": 80,
+    "text": "(1) Notwithstanding anything contained in this Framework, a Regulation which is in force as on the date of issuance of this Framework shall continue remain valid, though future changes would be subject to the procedure envisaged herein.\n\n(2) No Regulation issued by the Bank, or any action taken under this Framework shall be invalid merely by reason of non-adherence to any provision specified herein."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 19943,
+      "heading_path": [],
+      "text": "4. Impact Analysis of the Regulation\n\nBefore finalizing the Regulation, the Bank shall conduct an impact analysis of the Regulation, to the extent feasible.\n\n5. Amendment to the Regulation\n\nAny significant amendments to the Regulation shall be subject to the process laid down in paragraphs 3 and 4 above.\n\n6. Review of the Regulation\n\nWhile the Bank shall update, amend or repeal the existing Regulations, as deemed necessary, it shall periodically undertake a review of the Regulations in force, keeping in view:\n\n(a) the stated objective(s);\n(b) experience gained through surveillance, supervision and enforcement actions;\n(c) relevant orders passed by courts or tribunals;\n(d) global best practices or standards prescribed by international standard setting bodies;\n(e) its relevance in a changed environment;\n(f) the scope for reducing redundancies; and\n(g) any other factor considered relevant by the Bank.\n\n7. Non-applicability on certain matters\n\n(1) The provisions of this Framework shall not be applicable to any Regulation made or amended which pertain to:\n\n(a) an internal, administrative or organizational matter as determined by the Bank, including those governing the conduct of its meetings, administration and service conditions of its officers and employees;\n(b) a procedural matter which does not result in any substantive change or impact on any existing Regulation; and\n(c) any Regulation issued to a specific entity or entities and is not general in nature.\n\n(2) The Bank may, after recording reasons, dispense with or suitably modify any or all provisions of this Framework in matters where -\n\n(a) in the opinion of the Bank, confidentiality is to be maintained; or,\n(b) following the procedure under this Framework would defeat the objective(s) or purpose of the proposed Regulation;\n(c) for reasons of public interest, the Bank considers it expedient to do so; and\n(d) any urgent intervention required."
+    },
+    "next": {
+      "chunk_id": 19945,
+      "heading_path": [
+        "Annex"
+      ],
+      "text": "| Act | Sections/Rules |\n| --- | --- |\n| The Reserve Bank of India Act, 1934 | 28, 28A, 42(2), 45C, 45J, 45JA, 45K, 45L, 45MA, 45W, 58 |\n| The Banking Regulation Act, 1949 | 21, 24(2A), 26A, 35A, 35AA, 35AB |\n| The National Housing Bank Act, 1987 | 30, 30A, 32, 33 |\n| The Payment and Settlement Systems Act, 2007 | 10, 18, 38 |\n| The Credit Information Companies (Regulation) Act, 2005 | 10,11,13, 37 |\n| The Factoring Regulation Act, 2011 | 6, 31A |\n| The Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002 | 12, 12A |\n| The Foreign Exchange Management Act, 1999 | 10(4), 11, 47 |\n| Government Securities Act, 2006 | 29, 32 |\n| The Prevention of Money-laundering (Maintenance of Records) Rules 2005 | 9(14) |\n| The Special Economic Zones Act, 2005 | 17(3) |"
+    }
+  },
+  "suggested_types": [
+    "procedural",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "n-12846",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p001"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "packet_id": "p130",
+  "stratum": {
+    "source_type": "faq",
+    "department": "Internal Debt Management Department",
+    "year": "2020-2022",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "faq-79",
+    "title": "Government Securities Market in India – A Primer",
+    "source_type": "faq",
+    "department": "Internal Debt Management Department",
+    "issued_on": "2020-04-01",
+    "url": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=79",
+    "reference_no": null
+  },
+  "chunk": {
+    "id": 1507,
+    "ordinal": 147,
+    "heading_path": [
+      "Primary Dealers"
+    ],
+    "section_no": null,
+    "token_count": 122,
+    "text": "Primary Dealers\n\nIn order to accomplish the objective of meeting the Government borrowing needs as cheaply and efficiently as possible, a group of highly qualified financial firms/ banks are appointed to play the role of specialist intermediaries in the G-Sec market between the issuer on the one hand and the market on the other. Such entities are generally called Primary dealers or market makers. In return of a set of obligations, such as making continuous bids and offer price in the marketable G-Secs or submitting reasonable bids in the auctions, these firms receive a set of privileges in the primary/ secondary market."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 1506,
+      "heading_path": [
+        "Price"
+      ],
+      "text": "Price\n\nThe price quoted is for per ₹ 100 of face value. The price of any financial instrument is equal to the present value of all the future cash flows. The price one pays for a debt security is based on a number of factors. Newly-issued debt securities usually sell at, or close to, their face value. In the secondary market, where already-issued debt securities are bought and sold between investors, the price one pays for a bond is based on a host of variables, including market interest rates, accrued interest, supply and demand, credit quality, maturity date, state of issuance, market events and the size of the transaction."
+    },
+    "next": {
+      "chunk_id": 1508,
+      "heading_path": [
+        "Real Time Gross Settlement (RTGS) system"
+      ],
+      "text": "Real Time Gross Settlement (RTGS) system\n\nRTGS system is a funds transfer mechanism for transfer of money from one bank to another on a “real time” and on “gross” basis. This is the fastest possible money transfer system through the banking channel. Settlement in “real time” means payment transaction is not subjected to any waiting period. The transactions are settled as soon as they are processed. “Gross settlement” means the transaction is settled on one to one basis without bunching with any other transaction. Considering that money transfer takes place in the books of the Reserve Bank of India, the payment is taken as final and irrevocable."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "faq-79",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p130"
+  }
+}

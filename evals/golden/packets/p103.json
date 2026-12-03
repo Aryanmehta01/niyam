@@ -1,0 +1,68 @@
+{
+  "packet_id": "p103",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Regulation",
+    "year": "2023+",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "md-12945",
+    "title": "Reserve Bank of India (Non-Banking Financial Companies – Financial Statements: Presentation and Disclosures) Directions, 2025",
+    "source_type": "master_direction",
+    "department": "Department of Regulation",
+    "issued_on": "2025-11-28",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12945",
+    "reference_no": "RBI/DOR/2025-26/359; DOR.ACC.REC.No.278/21.04.018/2025-26"
+  },
+  "chunk": {
+    "id": 5699,
+    "ordinal": 18,
+    "heading_path": [
+      "Chapter-III Disclosure in Financial Statements – Notes to Accounts",
+      "C. Disclosure requirements",
+      "C.1 Disclosure requirements for all NBFCs",
+      "(3) Non-Fund Based (NFB) Credit Facilities"
+    ],
+    "section_no": null,
+    "token_count": 188,
+    "text": "An NBFC shall disclose the details of NFB credit facilities in the format given below.\n\n|  |  | As at 31st March 20XX | As at 31st March 20XX | Previous Year | Previous Year |\n|  |  | Secured* Portion | Unsecured Portion | Secured* Portion | Unsecured Portion |\n| --- | --- | --- | --- | --- | --- |\n| I | Outstanding Guarantees (₹ crore) |  |  |  |  |\n|  | i) In India |  |  |  |  |\n|  | ii) Outside India |  |  |  |  |\n| II | Acceptances, Endorsements and other Obligations (₹ crore) |  |  |  |  |\n| III | Other NFB Credit facilities (₹ crore) |  |  |  |  |\n* Secured portion is as defined under the Reserve Bank of India (Non-Banking Financial Companies – Credit Facilities) Directions, 2025."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 5698,
+      "heading_path": [
+        "Chapter-III Disclosure in Financial Statements – Notes to Accounts",
+        "C. Disclosure requirements",
+        "C.1 Disclosure requirements for all NBFCs",
+        "(2) Disclosure related to project finance"
+      ],
+      "text": "| Sl. No | Item Description | Number of accounts | Total outstanding (in ₹ crore) |\n| --- | --- | --- | --- |\n| 8.1 | Out of ‘8’ – accounts in respect of which Resolution plan has been implemented. |  |  |\n| 8.2 | Out of ‘8’ – accounts in respect of which Resolution plan is under implementation. |  |  |\n| 8.3 | Out of ‘8’ – accounts in respect of which Resolution plan has failed. |  |  |\n\nNote: This is a quarterly disclosure beginning from October 1, 2025. NBFC shall be guided by the Reserve Bank of India (Non-Banking Financial Companies – Resolution of Stressed Assets) Directions, 2025, as amended from time to time."
+    },
+    "next": {
+      "chunk_id": 5700,
+      "heading_path": [
+        "Chapter-III Disclosure in Financial Statements – Notes to Accounts",
+        "C. Disclosure requirements",
+        "C.1 Disclosure requirements for all NBFCs"
+      ],
+      "text": "(3) Non-Fund Based (NFB) Credit Facilities\n\nNote: As regards NFB credit limits, the bank shall be guided by the Reserve Bank of India (Non-Banking Financial Companies – Credit Facilities) Directions, 2025, as amended from time to time. These Directions shall come into force from April 1, 2026, or from any earlier date as decided by an NBFC as per its internal policy (“effective date”). Extension of any new NFB facility and renewal of an existing NFB facility after the effective date, shall be governed in terms of these Directions. All existing NFB facilities extended/ renewed till the effective date shall be governed by the existing instructions as applicable to the respective bank.\n\n(4) Disclosures on Co-Lending Arrangements\n\n(a) In addition to the applicable disclosure requirements under extant regulations, an NBFC shall also prominently disclose on their website, a list of all active CLA partners.\n\n(b) an NBFC shall also make appropriate disclosures in their financial statements, under ‘Notes to Accounts’, relating to necessary details of CLAs on an aggregate basis. The details may inter alia include quantum of CLAs, weighted average rate of interest, fees charged / paid, broad sectors in which CLA was made, performance of loans under CLA, details related to default loss guarantee, if any, etc. The disclosure shall be done on quarterly/annual basis."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-12945",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p103"
+  }
+}

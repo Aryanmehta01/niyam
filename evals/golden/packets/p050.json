@@ -1,0 +1,61 @@
+{
+  "packet_id": "p050",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Payment and Settlement Systems",
+    "year": "2023+",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "md-13751",
+    "title": "Master Directions on Cyber Resilience and Digital Payment Security Controls for non-bank Payment System Operators",
+    "source_type": "master_direction",
+    "department": "Department of Payment and Settlement Systems",
+    "issued_on": "2026-11-05",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13751",
+    "reference_no": "RBI/DPSS/2026-27/475; CO.DPSS.CSD.No.S825/01-01-078/2026-2027"
+  },
+  "chunk": {
+    "id": 19029,
+    "ordinal": 31,
+    "heading_path": [
+      "Section VI Cyber Security controls for Third party ATM Switch Application Service Providers"
+    ],
+    "section_no": "c)",
+    "token_count": 322,
+    "text": "c) Have a clearly defined framework including requirements justifying the exception(s), duration of exception(s), process of granting exceptions, and authority for approving, authority for review of exceptions granted on a periodic basis by officer(s) preferably at senior levels who are well equipped to understand the business and technical context of the exception(s).\n\n44. Environmental Controls\n\nd) Put in place appropriate controls for securing the physical location of critical assets, providing protection from natural and man-made threats.\n\ne) Put in place mechanisms for monitoring of breaches/compromises of environmental controls relating to temperature, water, smoke, access alarms, service availability alerts (power supply, telecommunication, servers), access logs, etc.\n\n45. Network Management and Security\n\na) Prepare and maintain an up-to-date network architecture diagram at the organisation level including wired/wireless networks.\n\nb) Maintain an up-to-date/centralised inventory of authorised devices connected to ASP’s network (within/outside ASP’s premises) and authorised devices enabling the ASP’s network. The ASP may consider implementing solutions to automate network discovery and management.\n\nc) Have mechanisms to identify authorised hardware / mobile devices like laptops, mobile phones, tablets, etc. and ensure that they are provided connectivity only when they meet the security requirements prescribed by the ASP.\n\nd) Ensure that all the network devices are configured appropriately and periodically assessed to ensure that such configurations are securely maintained.\n\ne) The default passwords of all the network devices/systems should be changed after installation."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 19028,
+      "heading_path": [
+        "Section VI Cyber Security controls for Third party ATM Switch Application Service Providers"
+      ],
+      "text": "42. White label ATM Operators (WLAOs) managing their ATM Switch ecosystem through shared services of third party ATM Switch Application Service Providers (ASPs) shall ensure that the contract agreement signed between them and the ASP shall necessarily mandate the ASP to comply with the following cyber security controls on an ongoing basis and to provide access to the RBI for on-site/off-site supervision. It may be mentioned that these controls are applicable to the ASPs limited to the IT ecosystem (such as physical infrastructure, hardware, software, reconciliation system, network interfaces, security solutions, hardware security module, middleware, associated people, processes, systems, data, information, etc.,) providing ATM switch services as well as any other type of payment system related services to the WLAOs.\n\n43. Preventing access of unauthorised software\n\na) Put in place a mechanism to control installation of software/applications on endpoints. Also, put in place a mechanism to block/prevent and identify installation and running of unauthorised software/applications on such devices/systems.\n\nb) Continuously monitor the release of patches by various vendors / Original Equipment Manufacturers (OEMs), advisories issued by CERT-In and other similar agencies and expeditiously apply the security patches as per the patch management policy of the ASP. If a patch/series of patches is/are released by the OEM/manufacturer/vendor for protection against well-known/well publicised/reported attacks exploiting the vulnerability patched, the ASPs must have a mechanism to apply them expeditiously following an emergency patch management process."
+    },
+    "next": {
+      "chunk_id": 19030,
+      "heading_path": [
+        "Section VI Cyber Security controls for Third party ATM Switch Application Service Providers",
+        "45. Network Management and Security"
+      ],
+      "text": "f) The infrastructure of ASP should be designed with adequate network separation controls.\n\ng) Have mechanism to automatically identify unauthorised device connections to the ASP’s network and block such connections.\n\nh) Boundary defences should be multi-layered with properly configured firewalls, proxies, De-Militarized Zone (DMZ) perimeter networks, and network-based IPS and IDS. Mechanism to filter both inbound and outbound traffic must be put in place.\n\ni) Establish Standard Operating Procedures (SOP) for all major IT activities including for connecting devices to the network.\n\nj) Put in place mechanism to detect and remedy any unusual activities in systems, servers, network devices and endpoints.\n\nk) Firewall rules shall be defined to block unidentified outbound connections, reverse TCP shells and other potential backdoor connections."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13751",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p050"
+  }
+}

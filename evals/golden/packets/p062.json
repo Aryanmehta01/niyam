@@ -1,0 +1,65 @@
+{
+  "packet_id": "p062",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Financial Markets Regulation Department",
+    "year": "2023+",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "md-12580",
+    "title": "Reserve Bank of India (Government Securities Lending) Directions, 2023",
+    "source_type": "master_direction",
+    "department": "Financial Markets Regulation Department",
+    "issued_on": "2023-12-27",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12580",
+    "reference_no": "RBI/2023-24/97; FMRD.DIRD.No.05/14.03.061/2023-2024"
+  },
+  "chunk": {
+    "id": 4371,
+    "ordinal": 11,
+    "heading_path": [
+      "Annex",
+      "Accounting guidelines for Government Securities Lending (GSL) transactions for entities regulated by the Reserve Bank",
+      "4) Pricing of security and recording of income and expenditure"
+    ],
+    "section_no": null,
+    "token_count": 272,
+    "text": "(a) In a GSL transaction, the securities should be lent (placed as collateral) in the first leg at market related prices and received in the second leg at the same prices. The second leg would involve a consideration amount viz. the GSL fee to be paid by the borrower to the lender of the security.\n(b) The GSL income/expenditure shall be reckoned on accrual basis. The balance outstanding in the GSL fee Income Account and GSL fee Expenditure Account should be transferred to the Profit and Loss account. As regards GSL transactions outstanding on the balance sheet date, only the accrued income / expenditure till the balance sheet date should be taken to the Profit and Loss account. Any GSL income / expenditure for the remaining period should be reckoned in the next accounting period. To reflect the accrual of income in respect of the outstanding GSL transactions at the end of the accounting period, appropriate entries should be passed in the Profit and Loss account, with corresponding entries in GSL fee receivable account and GSL fee payable account, to reflect GSL fee Income / Expenditure in the books of the lender / borrower respectively. Such entries passed should be reversed on the first working day of the next accounting period.\n\n(An illustrative example is set out in Appendix – 1)"
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 4370,
+      "heading_path": [
+        "Annex",
+        "Accounting guidelines for Government Securities Lending (GSL) transactions for entities regulated by the Reserve Bank"
+      ],
+      "text": "(b) GSL fee Expenditure Account; (c) GSL fee Receivable Account; and (d) GSL fee Payable Account.\n\nIn addition to the above, the following memorandum accounts may also be maintained:\n\n(a) GSL-Lent Securities Account;\n(b) GSL-Borrowed Securities Account;\n(c) GSL-Receivable Securities Account;\n(d) GSL-Repayable Securities Account;\n(e) GSL-Collateral Placed Account;\n(f) GSL-Collateral Received Account;\n(g) GSL-Collateral Receivable Account; and\n(h) GSL-Collateral Repayable Account.\n\nThese memorandum accounts shall be used to track securities lent/borrowed or placed as collateral and shall have no bearing on the presentation of the balance sheet."
+    },
+    "next": {
+      "chunk_id": 4372,
+      "heading_path": [
+        "Annex",
+        "Accounting guidelines for Government Securities Lending (GSL) transactions for entities regulated by the Reserve Bank",
+        "5) Treatment of coupon/discount"
+      ],
+      "text": "(a) The lender shall continue to accrue the coupon/discount on the securities lent during the loan period. Similarly, the borrower shall continue to accrue the coupon/discount on the securities placed as collateral during the loan period.\n(b) In case the interest payment date of the securities lent (paced as collateral) under a GSL transaction falls within the loan period, the coupon received by the borrower (lender) of the security should be passed on to the lender (borrower) on the date of receipt, on value date basis, as the cash consideration payable by the borrower in the second leg does not include any intervening cash flows.\n\n6) Marking to market: The transacting parties shall continue to mark to market / value the securities lent or placed as collateral under GSL transactions as per applicable regulations / accounting standards.\n\n7) Classification of Accounts: Commercial banks shall classify balances in GSL fee Income A/c and GSL fee Expenditure A/c under Schedule 14 (item I) and under Schedule 16 (item XII) to their Profit and Loss Account statement respectively. The balance sheet classification for other participants shall be governed by applicable statutory provisions / guidelines.\n\n8) Disclosure: Entities regulated by the Reserve Bank shall make the disclosures set out in Appendix – 2 in the “Notes on Accounts” to the Balance Sheet:"
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-12580",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p062"
+  }
+}

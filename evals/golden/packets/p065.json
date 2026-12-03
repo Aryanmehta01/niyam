@@ -1,0 +1,65 @@
+{
+  "packet_id": "p065",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Financial Inclusion and Development Department",
+    "year": "2023+",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "md-13523",
+    "title": "Reserve Bank of India [Small Finance Banks - Kisan Credit Card (KCC) Scheme] Directions, 2026",
+    "source_type": "master_direction",
+    "department": "Financial Inclusion and Development Department",
+    "issued_on": "2026-06-19",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13523",
+    "reference_no": "RBI/FIDD/2026-27/403; FIDD.CO.FSD.BC.No.05/05.05.010/2026-27"
+  },
+  "chunk": {
+    "id": 17220,
+    "ordinal": 6,
+    "heading_path": [
+      "Chapter II: Credit - Purpose, Tenure and Limit",
+      "F. Working capital for cultivation of crops",
+      "12. Fixation of Drawing Limit"
+    ],
+    "section_no": "(4)",
+    "token_count": 219,
+    "text": "However, in cases where the SoF has been notified but not revised, banks shall adopt the existing SoF.\n\n(4) In respect of crops not covered in the SoF finalised by the SLTC / DLTC of the respective State, loans extended shall be outside the KCC framework. However, efforts must be made to get the SoF of such crops notified by the SLTC / DLTC.\n\n(5) The KCC credit limit shall be rounded off to the nearest ₹1,000.\n\n(6) At the time of sanction, the maximum permissible limit (MPL) for the short-term crop loan shall be arrived at on a notional basis by adding 10 per cent to the limit of the previous crop season, from the second crop season onwards. In case the drawing limit exceeds the MPL in any crop season / year, the MPL shall be reassessed at the time of review.\n\nNote: Refer A (I), (II), (III) and (IV) of Illustrations 1 and 2 given in the Annex I."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 17219,
+      "heading_path": [
+        "Chapter II: Credit - Purpose, Tenure and Limit",
+        "F. Working capital for cultivation of crops",
+        "12. Fixation of Drawing Limit"
+      ],
+      "text": "(1) The drawing limit for each crop season shall be the sum total of the following:\n\n(i) Scale of Finance (SoF) [as notified by State Level Technical Committee (SLTC) / District Level Technical Committee (DLTC)] for the respective crop/s for the current crop season multiplied by extent of area of cultivation\n\n(ii) 10 per cent of (i) above towards post-harvest expenses and consumption requirements of household\n\n(iii) 20 per cent of (i) above towards repairs and maintenance of farm assets, soil testing, weather advisory and agri-extension service subscriptions, software and digital advisory platforms fees, drone-based crop health surveys and spraying services, remote sensing and satellite-based crop monitoring services, other technological support services, organic / good agricultural practices certification and similar other services, in the nature of working capital expenses.\n\n(iv) Premium for crop insurance, accident insurance, health insurance and asset insurance, if any.\n\n(2) In case the cropping pattern adopted by the farmer changes for any subsequent season, the drawing limit shall be reworked by taking into consideration the crops proposed to be grown.\n\n(3) In situations where the SoF has not been notified by SLTC for a particular crop season, at the time of the farmer availing the loan, the bank shall consider applying a 10 per cent notional hike over the SoF applicable for the previous season and determine the drawable limit for the ensuing season. However, in cases where the SoF has been notified but not revised, banks shall adopt the existing SoF."
+    },
+    "next": {
+      "chunk_id": 17221,
+      "heading_path": [
+        "Chapter II: Credit - Purpose, Tenure and Limit"
+      ],
+      "text": "F. Working capital for cultivation of crops\n\n12. Fixation of Drawing Limit\n\nRefer A (I), (II), (III) and (IV) of Illustrations 1 and 2 given in the Annex I.\n\n(7) Marginal farmers shall also be eligible for a flexible credit limit of ₹10,000 to ₹50,000 (as Flexi KCC) as per assessment of the bank without relating it to the value of the land. The credit limit shall be based on crops grown, post-harvest warehouse storage related credit needs, other farm expenses, consumption needs and investment requirements for agriculture and allied activities. The composite KCC limit is to be fixed for a period of six years on this basis. Wherever higher limit is required due to change in cropping pattern and / or SoF, the limit may be arrived at as per the estimation indicated at paragraphs 12(1) to 12(6).\n\n13. Repayment Period\n\nBanks shall fix the repayment period as per the crop season applicable.\n\nG. Working Capital for Allied Activities\n\n14. Eligibility\n\nThe following borrowers shall be eligible to avail credit for working capital requirements for allied activities.\n\n(1) Animal husbandry farmers, fishers, fish farmers and farmers (including tenant farmers and sharecroppers), undertaking allied activities as per para 7(2) as individual / joint borrowers; and\n\n(2) SHGs / JLGs of individuals as above."
+    }
+  },
+  "suggested_types": [
+    "numeric",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13523",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p065"
+  }
+}

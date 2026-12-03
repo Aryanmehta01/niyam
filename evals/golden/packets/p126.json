@@ -1,0 +1,66 @@
+{
+  "packet_id": "p126",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Supervision",
+    "year": "2023+",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "md-13583",
+    "title": "Reserve Bank of India (Credit Information Companies – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026",
+    "source_type": "master_direction",
+    "department": "Department of Supervision",
+    "issued_on": "2026-07-31",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13583",
+    "reference_no": "RBI/DoS/2026-27/470; DoS.CO.CSITEG.64/31.01.015/2026-27"
+  },
+  "chunk": {
+    "id": 17352,
+    "ordinal": 43,
+    "heading_path": [
+      "Chapter V - Baseline Cybersecurity and Resilience Requirements",
+      "Z. Cyber Incident Response and Recovery Management",
+      "Z.3 Cyber Crisis Management Plan"
+    ],
+    "section_no": "191",
+    "token_count": 292,
+    "text": "AA. Metrics\n\n191. The CIC shall implement suitable scorecard / metrics / methodology to measure IT performance, and IT maturity level.\n\n192. The adequacy of and adherence to cybersecurity framework shall be assessed and measured through development of indicators to assess the level of risk / preparedness. The awareness among the stakeholders including employees may also form a part of this assessment.\n\nBB. User / Employee / Management Awareness\n\n193. The CIC shall proactively promote awareness of its cyber resilience objectives among service providers, partners, and other stakeholders, and shall require appropriate actions to ensure aligned implementation and testing.\n\n194. The CIC shall define and communicate its security policies to users / employees, vendors, and partners, covering secure and acceptable use of CIC’s information assets including customer information / data, and educating them about cybersecurity risks and protection measures at their level.\n\n195. The CIC shall provide targeted awareness and training for key personnel in executive, operational, and security administration or management roles.\n\n196. The CIC shall encourage the reporting of suspicious behaviour incidents to the incident management team.\n\n197. The CIC shall evaluate the awareness level of employees periodically.\n\n198. The CIC shall establish a mechanism for continuous and adaptive capacity building to strengthen cybersecurity management. Cybersecurity awareness programmes shall be mandatory for all new recruits, and annual training shall be conducted for lower and middle management."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 17351,
+      "heading_path": [
+        "Chapter V - Baseline Cybersecurity and Resilience Requirements",
+        "Z. Cyber Incident Response and Recovery Management",
+        "Z.3 Cyber Crisis Management Plan"
+      ],
+      "text": "188. CCMP shall address the following four aspects: (i) Detection, (ii) Containment, (iii) Response, and (iv) Recovery. The CIC shall take effective measures to prevent cyber-attacks and to promptly detect any cyber-intrusions so as to contain / respond / recover from the fallout. The CIC shall be well prepared to face emerging cyber-threats such as ‘zero-day’ attacks, remote access threats, and targeted attacks. Among other things, the CIC shall take necessary preventive and corrective measures in addressing various types of cyber threats including, but not limited to, denial of service, DDoS, ransomware, destructive malware, business email frauds including spam, email phishing, spear phishing, whaling, vishing frauds, drive-by downloads, browser gateway fraud, ghost administrator exploits, identity frauds, memory update frauds, and password related frauds.\n\nAA. Metrics\n\n189. The CIC shall develop a comprehensive set of metrics that provide for prospective and retrospective measures, like key performance indicators and key risk indicators. Some illustrative metrics include coverage of anti-malware software and their updation percentage, patch latency, extent of user awareness training, and vulnerability related metrics.\n\n190. Additionally, the CIC shall define suitable metrics for system performance, recovery and business resumption, including RPO and RTO, for all critical information systems. For non-critical information systems, the CIC shall adopt a risk-based approach to define suitable metrics."
+    },
+    "next": {
+      "chunk_id": 17353,
+      "heading_path": [
+        "Chapter V - Baseline Cybersecurity and Resilience Requirements",
+        "Z. Cyber Incident Response and Recovery Management",
+        "Z.3 Cyber Crisis Management Plan"
+      ],
+      "text": "BB. User / Employee / Management Awareness\n\n199. The CIC shall ensure that the Board and Senior Management maintain adequate awareness of evolving cyber threats by periodically sensitising them to technological advancements and cybersecurity developments. The CIC shall also provide annual training to all Board members and Senior Management on IT and cybersecurity risks and evolving best practices.\n\nCC. Customer Education and Awareness\n\n200. The CIC shall improve and maintain customer awareness and education regarding cybersecurity risks.\n\n201. The CIC shall encourage customers to report phishing mails / phishing sites and on such reporting, the CIC shall take effective remedial action.\n\n202. The CIC shall educate the customers about the risks and consequences of sharing their login credentials, passwords, One-Time Passwords (OTPs), Personal Identification Numbers (PINs), and other authentication information.\n\n203. The CIC shall proactively promote awareness of its cyber resilience objectives among customers.\n\nDD. Risk based Transaction Monitoring\n\n204. The CIC shall implement risk-based transaction monitoring or surveillance process as part of fraud risk management system across all delivery channels.\n\nEE. Forensics\n\n205. The CIC shall have support / arrangement for network forensics / forensic investigation / DDoS mitigation services on standby."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13583",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p126"
+  }
+}

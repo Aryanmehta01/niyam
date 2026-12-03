@@ -1,0 +1,63 @@
+{
+  "packet_id": "p039",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Foreign Exchange Department",
+    "year": "2016-2019",
+    "depth": "2"
+  },
+  "document": {
+    "id": "md-10198",
+    "title": "Master Direction - Deposits and Accounts",
+    "source_type": "master_direction",
+    "department": "Foreign Exchange Department",
+    "issued_on": "2016-01-01",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10198",
+    "reference_no": "RBI/FED/2015-16/9; FED Master Direction No. 14/2015-16"
+  },
+  "chunk": {
+    "id": 3494,
+    "ordinal": 35,
+    "heading_path": [
+      "Part II - Opening, holding and maintaining accounts in India by a person resident outside India",
+      "7. Special Non-Resident Rupee Account - SNRR account"
+    ],
+    "section_no": "7.1",
+    "token_count": 224,
+    "text": "[^34]7.1 [^35]A person resident outside India may open a Special Non-Resident Rupee Account (SNRR account), with an authorised dealer in India or its branch outside India (including in an IFSC in India), for the purpose of putting through permissible current and capital account transactions with a person resident in India in accordance with the rules and regulations framed under the Act, and for putting through any bona fide transaction with a person resident outside India.\n\n[^34] Modified vide Notification No. FEMA 5(R)(5)/2025-RB dated January 15, 2025 Prior to modification it read as “Any person resident outside India, having a business interest in India, may open a Special Non-Resident Rupee Account (SNRR account) with an authorised dealer for the purpose of putting through bona fide transactions in rupees, not involving any violation of the provisions of the Act, rules and regulations made thereunder. The business interest, apart from generic business interest, shall include the following INR transactions, namely:"
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 3493,
+      "heading_path": [
+        "Part II - Opening, holding and maintaining accounts in India by a person resident outside India",
+        "6. Non-Resident (Ordinary) Account Scheme – NRO account"
+      ],
+      "text": "6.13 International Credit Cards - Authorised Dealer banks have been permitted to issue International Credit Cards to NRIs/PIOs, without prior approval of Reserve Bank. Such transactions may be settled by inward remittance or out of balances held in the cardholder’s FCNR (B) / NRE / NRO Accounts.\n\n6.14 Income-Tax - The remittances (net of applicable taxes) will be allowed to be made by the Authorised Dealer banks on production of requisite information in the formats prescribed by the Central Board of Direct Taxes, Ministry of Finance, Government of India from time to time. Reserve Bank of India will not issue any instructions under FEMA, clarifying tax issues. It shall be mandatory on the part of Authorised Dealers to comply with the requirement of tax laws, as applicable."
+    },
+    "next": {
+      "chunk_id": 3495,
+      "heading_path": [
+        "Part II - Opening, holding and maintaining accounts in India by a person resident outside India",
+        "7. Special Non-Resident Rupee Account - SNRR account"
+      ],
+      "text": "7.2 [^36] The SNRR account shall not earn any interest.[^37] [^38]\n\n[^36] Modified vide AP (Dir) Circular no. 9 dated November 22, 2019 and vide Notification No. FEMA 5(R)/3/2019-RB dated November 13, 2019. Prior to modification, it read as, “The SNRR account shall carry the nomenclature of the specific business for which it is opened and shall not earn any interest.”\n[^37] Modified vide Notification No. FEMA 5(R)(5)/2025-RB dated January 15, 2025. Prior to modification it read as “Indian”.\n[^38] Deleted vide Notification No. FEMA 5(R)(6)/2026-RB dated June 18, 2026. Prior to deletion, it read as \"The SNRR account shall carry the nomenclature of the specific business for which it is in operation and shall not earn any interest. A bank may, at its discretion, maintain separate SNRR account for each category of transactions or a single SNRR Account for a person resident outside India engaged in multiple categories of transactions provided it is able to identify/segregate and account them category-wise.\""
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-10198",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p039"
+  }
+}

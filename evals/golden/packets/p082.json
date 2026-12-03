@@ -1,0 +1,60 @@
+{
+  "packet_id": "p082",
+  "stratum": {
+    "source_type": "faq",
+    "department": "Foreign Exchange Department",
+    "year": "2023+",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "faq-80",
+    "title": "FAQs on Compounding of Contraventions under FEMA, 1999",
+    "source_type": "faq",
+    "department": "Foreign Exchange Department",
+    "issued_on": "2024-10-01",
+    "url": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=80",
+    "reference_no": null
+  },
+  "chunk": {
+    "id": 1522,
+    "ordinal": 2,
+    "heading_path": [
+      "Q.2. Who can apply for compounding?"
+    ],
+    "section_no": null,
+    "token_count": 118,
+    "text": "Q.2. Who can apply for compounding?\n\nAns. Any person who contravenes any provision of the FEMA, 1999 [except section 3(a)] or contravenes any rule, regulation, notification, direction or order issued in exercise of the powers under this Act or contravenes any condition subject to which an authorization is issued by the Reserve Bank, can apply for compounding to the Reserve Bank. Applications seeking compounding of contraventions under section 3(a) of FEMA, 1999 may be submitted to the Directorate of Enforcement (DOE)."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 1521,
+      "heading_path": [
+        "Q.1. What is meant by contravention and compounding of contravention?"
+      ],
+      "text": "Q.1. What is meant by contravention and compounding of contravention?\n\nAns. Contravention is a breach of the provisions of the Foreign Exchange Management Act (FEMA), 1999 and rules/ regulations/ notification/ orders/ directions/ circulars issued thereunder. Compounding refers to the process of voluntarily admitting the contravention, pleading guilty and seeking redressal. The Reserve Bank is empowered to compound any contravention as defined under section 13 of FEMA, 1999 except the contravention under section 3(a) ibid, for a specified sum after offering an opportunity of personal hearing to the contravener. It is a voluntary process in which an individual or a corporate seeks compounding of an admitted contravention. It provides comfort to any person who contravenes any provisions of FEMA, 1999 by minimizing transaction costs. Further, cases falling under Rule 9 of Foreign Exchange (Compounding Proceedings) Rules, 2024, shall not be eligible for compounding by the Reserve Bank."
+    },
+    "next": {
+      "chunk_id": 1523,
+      "heading_path": [
+        "Q.3 When should one apply for compounding?"
+      ],
+      "text": "Q.3 When should one apply for compounding?\n\nAns. When a person is made aware of the contravention of the provisions of FEMA, 1999 by the Reserve Bank or any other statutory authority or the auditors or by any other means, such person may apply for compounding either suo moto or based on a Memorandum of Contraventions issued by the Reserve Bank."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "faq-80",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p082"
+  }
+}

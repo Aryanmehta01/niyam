@@ -1,0 +1,72 @@
+{
+  "packet_id": "p027",
+  "stratum": {
+    "source_type": "master_circular",
+    "department": "Financial Inclusion and Development Department",
+    "year": "2023+",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "mc-12808",
+    "title": "Master Circular – Lead Bank Scheme",
+    "source_type": "master_circular",
+    "department": "Financial Inclusion and Development Department",
+    "issued_on": "2025-04-01",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasCirculardetails.aspx?id=12808",
+    "reference_no": "RBI/2025-26/04; FIDD.CO.LBS.BC.No.03/02.01.001/2025-26"
+  },
+  "chunk": {
+    "id": 3277,
+    "ordinal": 10,
+    "heading_path": [
+      "Structure",
+      "Introduction",
+      "2. Fora under Lead Bank Scheme",
+      "2.2 District Consultative Committee",
+      "2.2.7 DCC/ DLRC meetings- Annual Calendar of Meetings"
+    ],
+    "section_no": "i)",
+    "token_count": 274,
+    "text": "i) DCC and DLRC are the important fora facilitating coordination among commercial banks, Government agencies and others at the district level to review and find solutions to the problems hindering developmental activities. Therefore, it is necessary that all the members participate and deliberate in these meetings. On a review of the DCC/ DLRC meetings, it was observed that late receipt/ non-receipt of intimation of the date of meetings, clash of dates with other events, commonality of dates, etc., hinder participation of members in these meetings, thus undermining the prime objective of conducting the meetings.\n\nii) Lead Banks have, therefore, been advised to prepare an Annual Schedule of DCC and DLRC meetings on calendar year basis for all districts, in consultation with the Chairperson of the meetings, LDO of the RBI and Public Representatives in case of DLRC. This yearly calendar should be prepared at the beginning of each year and circulated to all members as advance intimation for blocking future dates to attend the DCC and DLRC meetings and the meetings should be conducted as per the calendar. While preparing the calendar, it should be ensured that DCC and DLRC meetings are not held simultaneously. Lead Banks must fix dates of DLRC meetings, taking into account the convenience of the MPs and circulate the agenda papers to MPs well in advance."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 3276,
+      "heading_path": [
+        "Structure",
+        "Introduction",
+        "2. Fora under Lead Bank Scheme",
+        "2.2 District Consultative Committee",
+        "2.2.6 District Level Review Committee Meetings"
+      ],
+      "text": "DLRC meetings are chaired by the District Collector and attended by members of the DCC. Public Representatives, i.e., Local MPs/MLAs/ Zilla Parishad Chiefs are also invited to these meetings. The DLRC meetings should be convened by the Lead Banks at least once in a quarter. The DLRC is a forum to review the pace and quality of implementation of various programmes under the LBS in the district. Hence, association of non-officials is considered useful. Public representatives (MPs/ MLAs / Zilla Panchayat Chiefs) shall invariably be invited to DLRC meetings. Therefore, Lead Banks should fix the date of DLRC meetings with due regard to the convenience of the representatives of the public, i.e., MPs/MLAs etc., to invite and involve them in all functions conducted by the banks in their districts, such as opening of new banking outlets, distribution of Kisan Credit Cards (KCCs), Self Help Group (SHG) credit linkage programmes, etc. Responses to queries from public representatives need to be accorded highest priority and attended to promptly. The forum may also have representatives of State Minority Commission, SC/ST Corporation and representatives of the group of beneficiaries of rural lending. The forum may also consider inviting people with expertise in fields, such as progressive farmers and local industrialists as special invitees. The follow up of the DLRC’s decisions is required to be discussed in the DCC meetings.\n\nA compendium of instructions outlining the salient features of DLRC forum is given at Annex V."
+    },
+    "next": {
+      "chunk_id": 3278,
+      "heading_path": [
+        "Structure",
+        "Introduction",
+        "2. Fora under Lead Bank Scheme",
+        "2.3 State Level Bankers’ Committee",
+        "2.3.1 Constitution of SLBC"
+      ],
+      "text": "i) The State Level Bankers’ Committee was constituted in April 1977, as an apex inter-institutional forum to create adequate coordination machinery in all States, on a uniform basis for development of the State. SLBC is chaired by the Chairman/ Managing Director/ Executive Director of the Convenor Bank. It comprises representatives of commercial banks including SFBs, WOS of Foreign Banks, RRBs, PBs, State Cooperative Banks, RBI, NABARD, heads of Government departments including representatives from National Commission for Scheduled Castes/Tribes, National Horticulture Board, Khadi & Village Industries Commission, etc., and representatives of financial institutions operating in a State, who come together and sort out coordination problems at the policy implementation level. Representatives of various organizations from different sectors of the economy like industry bodies, retail traders, exporters, farmers’ unions, etc. are special invitees in the SLBC meetings for discussing their specific problems, if any. SLBC meetings are held on quarterly basis. The responsibility for convening the SLBC meetings would be of the SLBC Convenor Bank of the State.\n\nii) Recognising that SLBCs, primarily as a committee of bankers at the State level, play an important role in the development of the State, illustrative guidelines on the conduct of SLBC meetings have been issued."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "mc-12808",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p027"
+  }
+}

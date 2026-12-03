@@ -1,0 +1,64 @@
+{
+  "packet_id": "p091",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Supervision",
+    "year": "2023+",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "md-13634",
+    "title": "Reserve Bank of India (Small Finance Banks - Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026",
+    "source_type": "master_direction",
+    "department": "Department of Supervision",
+    "issued_on": "2026-07-31",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13634",
+    "reference_no": "RBI/DoS/2026-27/419; DoS.CO.CSITEG.13/31.01.015/2026-27"
+  },
+  "chunk": {
+    "id": 18586,
+    "ordinal": 49,
+    "heading_path": [
+      "Chapter V - Baseline Cybersecurity and Resilience Requirements",
+      "Z. Cyber Incident Response and Recovery Management",
+      "Z.3 Cyber Crisis Management Plan"
+    ],
+    "section_no": "204",
+    "token_count": 216,
+    "text": "CC. Customer Education and Awareness\n\n204. The bank shall improve and maintain customer awareness and education regarding cybersecurity risks.\n\n205. The bank shall encourage customers to report phishing mails / phishing sites and on such reporting, the bank shall take effective remedial action.\n\n206. The bank shall educate the customers about the risks and consequences of sharing their login credentials, passwords, One-Time Passwords (OTPs), Personal Identification Numbers (PINs), and other authentication information.\n\n207. The bank shall proactively promote awareness of its cyber resilience objectives among customers.\n\nDD. Risk based Transaction Monitoring\n\n208. The bank shall implement risk-based transaction monitoring or surveillance process as part of fraud risk management system across all delivery channels.\n\n209. The bank shall notify the customer, through alternate communication channels, of all payment or fund transfer transactions above a specified value determined by the customer.\n\nEE. Forensics\n\n210. The bank shall have support / arrangement for network forensics / forensic investigation / DDoS mitigation services on standby."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 18585,
+      "heading_path": [
+        "Chapter V - Baseline Cybersecurity and Resilience Requirements",
+        "Z. Cyber Incident Response and Recovery Management",
+        "Z.3 Cyber Crisis Management Plan"
+      ],
+      "text": "AA. Metrics\n\n196. The adequacy of and adherence to cybersecurity framework shall be assessed and measured through development of indicators to assess the level of risk / preparedness. The awareness among the stakeholders including employees may also form a part of this assessment.\n\nBB. User / Employee / Management Awareness\n\n197. The bank shall proactively promote awareness of its cyber resilience objectives among service providers, partners and other stakeholders, and shall require appropriate actions to ensure aligned implementation and testing.\n\n198. The bank shall define and communicate its security policies to users / employees, vendors and partners, covering secure and acceptable use of bank’s information assets including customer information / data, and educating them about cybersecurity risks and protection measures at their level.\n\n199. The bank shall provide targeted awareness and training for key personnel in executive, operational, and security administration or management roles.\n\n200. The bank shall encourage the reporting of suspicious behaviour incidents to the incident management team.\n\n201. The bank shall evaluate the awareness level of employees periodically.\n\n202. The bank shall establish a mechanism for continuous and adaptive capacity building to strengthen cybersecurity management. Cybersecurity awareness programmes shall be mandatory for all new recruits, and annual training shall be conducted for lower and middle management.\n\n203. The bank shall ensure that the Board and Senior Management maintain adequate awareness of evolving cyber threats by periodically sensitising them to technological advancements and cybersecurity developments. The bank shall also provide annual training to all Board members and Senior Management on IT and cybersecurity risks and evolving best practices."
+    },
+    "next": {
+      "chunk_id": 18587,
+      "heading_path": [
+        "Chapter VI - Cyber Security Operation Centre"
+      ],
+      "text": "A. Governance\n\n211. The bank shall put in place a framework for establishment and operation of a Cyber Security Operations Centre (CSOC), commensurate with its technology risk profile, scale and complexity of operations, business requirements and applicable regulatory and legal obligations.\n\n212. The bank shall ensure appropriate governance arrangements while setting up the CSOC, including briefing of the Board / ITSC and Senior Management on threat intelligence; establishment of dashboards for effective oversight; formulation and enforcement of policy with defined measurement and mechanisms such as key metrics and reporting structures specifying what is to be reported; and timely communication with all the stakeholders.\n\nB. Capabilities\n\n213. The CSOC shall ensure proactive monitoring and management capabilities with sophisticated tools for detection, quick response, and sound analytics.\n\n214. The bank shall ensure that the systems implemented for monitoring security operations shall enable collection of logs from deployed systems / products and of various network activities; storage and processing of such logs; correlation of logs through appropriate SIEM tools; continuous monitoring of SIEM dashboards to identify anomalies, if any; and generation of alerts / events / incidents to escalate any abnormal / undesirable activities."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13634",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p091"
+  }
+}

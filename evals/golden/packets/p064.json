@@ -1,0 +1,64 @@
+{
+  "packet_id": "p064",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Financial Markets Regulation Department",
+    "year": "2023+",
+    "depth": "3+"
+  },
+  "document": {
+    "id": "md-12682",
+    "title": "Master Direction – Reserve Bank of India (Margining for Non-Centrally Cleared OTC Derivatives) Directions, 2024",
+    "source_type": "master_direction",
+    "department": "Financial Markets Regulation Department",
+    "issued_on": "2024-05-08",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12682",
+    "reference_no": "RBI/FMRD/2024-25/117; FMRD.DIRD.01/14.01.023/2024-25"
+  },
+  "chunk": {
+    "id": 4452,
+    "ordinal": 8,
+    "heading_path": [
+      "Notification No. FMRD.DIRD.02/14.01.023/2024-25 dated May 08, 2024",
+      "4. Entity scope",
+      "4.4 Directions for Covered Entities"
+    ],
+    "section_no": "(5)",
+    "token_count": 321,
+    "text": "(b) Initial Margin for fixed physically settled foreign exchange transactions associated with the exchange of principal of cross-currency swaps. All other payments or cash flows that occur during the life of the swap shall be subject to Initial Margin requirements.\n\nCovered Entities shall however, develop appropriate risk management policies and procedures to manage the risks associated with such transactions.[^2]\n\n(5) The provisions of these Directions shall not be applicable to an NCCD transaction in which one of the counterparties is any of the following entities:\n\n(a) Government of India and State Governments;\n(b) A Foreign Sovereign;\n(c) A Central Bank;\n(d) Bank for International Settlements; and\n(e) Multilateral Development Banks (MDBs) listed under paragraph 5.5 of RBI Master Circular on Basel III Capital Regulations dated April 01, 2022[^3], as amended from time to time.\n\n(6) The provisions of these Directions shall not be applicable to an NCCD transaction between entities belonging to the same consolidated group.\n\n[^2] Covered Entities may refer to BCBS Supervisory Guidance for Managing Risks Associated with the Settlement of FX Transactions, February 2013: https://www.bis.org/publ/bcbs241.pdf for management of FX-settlement related risks.\n[^3] https://rbidocs.rbi.org.in/rdocs/notification/PDFs/12MCBASELIIICAPITALREGULATIONSED3EF388F75E48198FF8328B36F43670.PDF"
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 4451,
+      "heading_path": [
+        "Notification No. FMRD.DIRD.02/14.01.023/2024-25 dated May 08, 2024",
+        "4. Entity scope",
+        "4.4 Directions for Covered Entities"
+      ],
+      "text": "(1) A Domestic Covered Entity – VM shall exchange Variation Margin with a counterparty to an NCCD transaction if the counterparty is a Domestic Covered Entity – VM or a Foreign Covered Entity – VM.\n\n(2) A Domestic Covered Entity – IM shall exchange Initial Margin with a counterparty to an NCCD transaction if the counterparty is a Domestic Covered Entity – IM or a Foreign Covered Entity – IM.\n\n(3) Covered Entities shall put in place appropriate processes for ascertaining whether a counterparty to an NCCD transaction is a Covered Entity for exchange of Variation Margin or Initial Margin. For this purpose, Covered Entities may, inter alia, rely on a declaration from the counterparties.\n\n(4) Covered Entities may choose not to exchange:\n\n(a) Variation Margin for any other NCCD transaction undertaken with an entity, other than financial entities (referred to in paragraph 4.1 (1) (b) and 4.1 (2) (b) of these Directions), subject to the condition that the NCCD transaction is being undertaken by the entity for the purpose of hedging; and\n(b) Initial Margin for fixed physically settled foreign exchange transactions associated with the exchange of principal of cross-currency swaps. All other payments or cash flows that occur during the life of the swap shall be subject to Initial Margin requirements."
+    },
+    "next": {
+      "chunk_id": 4453,
+      "heading_path": [
+        "Notification No. FMRD.DIRD.02/14.01.023/2024-25 dated May 08, 2024"
+      ],
+      "text": "4. Entity scope\n\n4.4 Directions for Covered Entities\n\n(7) An entity, on being classified as a Covered Entity, shall be required to exchange initial margin and variation margin with other covered entities, as applicable, in terms of these Directions, only for NCCD transactions undertaken after recognition of the entity as a covered entity.\n\n(8) A Covered Entity, on ceasing to be classified as a Covered Entity, may choose, not to exchange margin for its NCCD transactions, including outstanding NCCD transactions, from the date on which it ceases to be recognised as a Covered Entity, in terms of these Directions.\n\n5. Calculation of margin\n\n5.1 Variation Margin\n\n(1) Variation Margin shall fully collateralise to market or settle to market, the mark-to-market exposure of an NCCD contract. In the event that the exposures cannot be marked-to-market, a pre-agreed alternative process or fallback mechanism, as set out in the credit support annex, shall be used for the purpose of calculation of Variation Margin.\n\n(2) Variation Margin shall be calculated on a daily basis.\n\n(3) Variation Margin shall be calculated on an aggregate net basis, across all NCCD contracts that are executed under a single, legally enforceable netting agreement."
+    }
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-12682",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p064"
+  }
+}

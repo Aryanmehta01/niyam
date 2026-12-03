@@ -1,0 +1,46 @@
+{
+  "packet_id": "p042",
+  "stratum": {
+    "source_type": "notification",
+    "department": "Department of Banking Regulation",
+    "year": "<=2015",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "n-10131",
+    "title": "Implementation of UNSCR 2140(2014) and 2216(2015) pertaining to Yemen",
+    "source_type": "notification",
+    "department": "Department of Banking Regulation",
+    "issued_on": "2015-11-20",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=10131&Mode=0",
+    "reference_no": "RBI/2015-16/243; DBR.AML.No.6912/14.06.001/ 2015-16"
+  },
+  "chunk": {
+    "id": 19174,
+    "ordinal": 0,
+    "heading_path": [],
+    "section_no": "2",
+    "token_count": 224,
+    "text": "The Chairpersons/ CEOs of all Scheduled Commercial Banks/ Regional Rural Banks/ Local Area Banks/All India Financial Institutions/ all NBFCs/ All Primary (Urban) Co-operative Banks /State and Central Co-operative Banks (StCBs / CCBs) /All Payment System Providers/ System Participants and Prepaid Payment Instrument Issuers/ All authorised persons including those who are agents of Money Transfer Service Scheme\n\nDear Sir/ Madam,\n\nPlease find enclosed a copy of the ‘Order’ issued by Ministry of External Affairs dated September 21, 2015 published in the Gazette of India on implementation of United Nations Security Council Resolution 2140 (2015) and 2216 (2015) on Yemen as received from Government of India.\n\n2. Regulated Entities (REs) may take note of the gazette notification and the list of individuals/entities as established and maintained by committee pertaining to UNSC Resolution 2140 and 2216 (2015) given in the schedule of the gazette notification and ensure compliance with the above notification issued by the Government of India\n\nYours faithfully,\n\n(Lily Vadera)\nChief General Manager\n\nEncl.: as above"
+  },
+  "neighbours": {
+    "prev": null,
+    "next": null
+  },
+  "suggested_types": [
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "n-10131",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p042"
+  }
+}

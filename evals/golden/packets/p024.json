@@ -1,0 +1,61 @@
+{
+  "packet_id": "p024",
+  "stratum": {
+    "source_type": "master_direction",
+    "department": "Department of Payment and Settlement Systems",
+    "year": "2023+",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "md-13752",
+    "title": "Reserve Bank of India (Domestic Money Transfer) Directions, 2026",
+    "source_type": "master_direction",
+    "department": "Department of Payment and Settlement Systems",
+    "issued_on": "2026-11-11",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13752",
+    "reference_no": "RBI/DPSS/2026-27/476; CO.DPSS.POLC.No.S843/02-27-019/2026-2027"
+  },
+  "chunk": {
+    "id": 19045,
+    "ordinal": 3,
+    "heading_path": [
+      "Chapter II – Conduct of Business"
+    ],
+    "section_no": "5",
+    "token_count": 311,
+    "text": "C. Payment of amounts transferred from a bank account (Cash Pay-out Service)\n\n5. Banks are permitted to provide services which facilitate transfer of funds from the accounts of their customers for delivery in cash to the recipients not having bank accounts at an ATM or through an agent appointed as Business Correspondent, or through any other authorised payment channels.\n\n6. The remitting bank shall obtain and keep a record of the name and address of the beneficiary.\n\n7. The maximum amount that may be transferred under the Cash Pay-out Service shall be ₹10,000 per transaction, subject to an overall monthly ceiling of ₹25,000 per beneficiary.\n\nD. Payment of amounts to be credited to bank accounts (Cash Pay-in Service)\n\n8. A walk-in customer at a bank branch can remit funds up to ₹50,000 to the bank account of a beneficiary through NEFT.\n\n9. Banks are also permitted to allow such customers to transfer funds to a bank account of a beneficiary through Business Correspondents (BCs), ATMs, etc., up to a maximum amount of ₹5,000 per transaction with a monthly cap of ₹25,000 per remitter.\n\n10. Remitting banks / BCs shall register the remitter based on a verified cell phone number and a self-certified Officially Valid Document (OVD), as prescribed under the applicable Know Your Customer Directions, 2025 issued by the Reserve Bank, as amended from time to time."
+  },
+  "neighbours": {
+    "prev": {
+      "chunk_id": 19044,
+      "heading_path": [
+        "Chapter I – Preliminary"
+      ],
+      "text": "A. Short Title and Commencement\n\n1. These Directions shall be called the Reserve Bank of India (Domestic Money Transfer) Directions, 2026.\n\n2. These Directions shall be effective immediately.\n\nB. Applicability\n\n3. These Directions shall be applicable to all Scheduled Commercial Banks, including Regional Rural Banks (RRBs), Urban Co-operative Banks, State Co-operative Banks, District Central Co-operative Banks, and Authorised Payment System Operators and System Participants, to the extent applicable to the respective Domestic Money Transfer services.\n\n4. Card-to-card transfers shall be excluded from the purview of these Directions and shall be governed by the guidelines/approvals granted for the respective payment instruments."
+    },
+    "next": {
+      "chunk_id": 19046,
+      "heading_path": [
+        "Chapter II – Conduct of Business"
+      ],
+      "text": "D. Payment of amounts to be credited to bank accounts (Cash Pay-in Service)\n\n11. Every transaction undertaken by a remitter shall be validated by an Additional Factor of Authentication (AFA).\n\n12. Remitting banks and their BCs shall comply with the applicable provisions of the Income-Tax Act, 2025, and the rules/regulations framed thereunder, as amended from time to time, pertaining to cash deposits.\n\n13. The remitting bank shall include the details of the remitter as part of the IMPS/NEFT transaction message.\n\n14. The transaction message shall include an identifier to identify the fund transfer as a cash-based remittance.\n\nE. Operational Safeguards and Monitoring\n\n15. Banks and non-banks, as applicable, shall put in place robust systems of safeguards, including velocity checks and alerts to customers regarding credits into accounts using the facilities provided under these Directions.\n\n16. Any unusual spurt in the volume of credits in a particular account or group of accounts shall be investigated immediately.\n\n17. Appropriate authorities shall be alerted regarding suspicious transactions.\n\n18. Fund transfers under these Directions are expected to be effected on a real-time or near-real-time basis.\n\nF. Inter-bank Settlement\n\n19. Inter-bank settlement of funds under the Domestic Money Transfer framework shall be effected using only RBI-approved payment systems.\n\nG. Charges\n\n20. Banks and non-banks, as applicable, may fix reasonable charges for Domestic Money Transfer services with a view to popularising the facility."
+    }
+  },
+  "suggested_types": [
+    "procedural",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "md-13752",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p024"
+  }
+}

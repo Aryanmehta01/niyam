@@ -1,0 +1,55 @@
+{
+  "packet_id": "p023",
+  "stratum": {
+    "source_type": "faq",
+    "department": "Department of Currency Management",
+    "year": "2023+",
+    "depth": "0-1"
+  },
+  "document": {
+    "id": "faq-157",
+    "title": "₹2000 Denomination Banknotes – Withdrawal from Circulation – Will continue as Legal Tender",
+    "source_type": "faq",
+    "department": "Department of Currency Management",
+    "issued_on": "2023-09-30",
+    "url": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=157",
+    "reference_no": null
+  },
+  "chunk": {
+    "id": 2857,
+    "ordinal": 0,
+    "heading_path": [
+      "1. Why are ₹2000 denomination banknotes being withdrawn?"
+    ],
+    "section_no": null,
+    "token_count": 232,
+    "text": "1. Why are ₹2000 denomination banknotes being withdrawn?\n\nThe ₹2000 denomination banknote was introduced in November 2016 under Section 24(1) of Reserve Bank of India Act, 1934 (RBI Act) primarily with the objective of meeting the currency requirement of the economy in an expeditious manner after withdrawal of the legal tender status of all ₹500 and ₹1000 banknotes in circulation at that time. With fulfilment of that objective and availability of banknotes in other denominations in adequate quantities, printing of ₹2000 banknote was stopped in 2018-19. A majority of the ₹2000 banknotes was issued prior to March 2017 and are at the end of their estimated life-span of 4-5 years. It has also been observed that this denomination is not commonly used for transactions. Further, the stock of banknotes in other denominations continues to be adequate to meet the currency requirement of the public.\n\nIn view of the above, and in pursuance of the “Clean Note Policy” of the Reserve Bank of India (RBI), it has been decided to withdraw ₹2000 denomination banknote from circulation."
+  },
+  "neighbours": {
+    "prev": null,
+    "next": {
+      "chunk_id": 2858,
+      "heading_path": [
+        "2. What is Clean Note Policy?"
+      ],
+      "text": "2. What is Clean Note Policy?\n\nIt is a policy adopted by RBI to ensure availability of good quality banknotes to members of the public."
+    }
+  },
+  "suggested_types": [
+    "numeric",
+    "factual"
+  ],
+  "template": {
+    "id": "",
+    "question": "",
+    "type": "",
+    "gold": [
+      {
+        "document_id": "faq-157",
+        "passage": ""
+      }
+    ],
+    "reference_answer": "",
+    "notes": "packet p023"
+  }
+}
