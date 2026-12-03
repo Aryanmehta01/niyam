@@ -1,0 +1,93 @@
+{
+  "_note": "SYNTHETIC TEST DATA. Written for the test-suite in the style of RBI regulations; these are not real RBI documents and the figures in them are invented. Never present them as real.",
+  "documents": [
+    {
+      "id": "seed-md-kyc", "source_type": "master_direction", "rbi_id": "S1001",
+      "title": "Master Direction - Know Your Customer (KYC) Direction (Synthetic Seed)",
+      "department": "Department of Regulation", "reference_no": "SEED.DOR.AML.REC.01/2024", "issued_on": "2024-02-15",
+      "url": "https://example.invalid/seed/md-kyc",
+      "chunks": [
+        {"heading_path": ["Chapter I - Preliminary", "3. Definitions"], "section_no": "3",
+         "text": "3. Definitions. (a) \"Customer\" means a person who is engaged in a financial transaction or activity with a Regulated Entity and includes a person on whose behalf the person who is engaged in the transaction or activity is acting. (b) \"Officially Valid Document\" (OVD) means the passport, the driving licence, proof of possession of Aadhaar number, the Voter's Identity Card issued by the Election Commission of India, the job card issued under NREGA duly signed by an officer of the State Government, and the letter issued by the National Population Register containing details of name and address."},
+        {"heading_path": ["Chapter III - Customer Due Diligence", "12. CDD procedure for individuals"], "section_no": "12",
+         "text": "12. For undertaking Customer Due Diligence, Regulated Entities shall obtain the following from an individual while establishing an account-based relationship: (a) the Aadhaar number where the individual is desirous of receiving any benefit or subsidy, or a certified copy of any Officially Valid Document containing details of identity and address; (b) the Permanent Account Number or the equivalent e-document thereof, or Form No. 60; and (c) one recent photograph."},
+        {"heading_path": ["Chapter III - Customer Due Diligence", "14. Video based Customer Identification Process"], "section_no": "14",
+         "text": "14. Regulated Entities may undertake Video based Customer Identification Process (V-CIP) to carry out customer due diligence for new customer onboarding. The V-CIP shall be operated only by officials of the Regulated Entity specially trained for this purpose. The video recording shall be stored in a safe and secure manner and shall bear the date and time stamp. Accounts opened through V-CIP shall be made operational only after being subject to concurrent audit."},
+        {"heading_path": ["Chapter IV - Periodic Updation", "22. Periodic updation of KYC"], "section_no": "22",
+         "text": "22. Regulated Entities shall adopt a risk-based approach for periodic updation of KYC. Periodic updation shall be carried out at least once in every two years for high risk customers, once in every eight years for medium risk customers and once in every ten years for low risk customers from the date of opening of the account or the last KYC updation."},
+        {"heading_path": ["Chapter IV - Periodic Updation", "23. Small accounts"], "section_no": "23",
+         "text": "23. A small account may be opened where the aggregate of all credits in a financial year does not exceed rupees one lakh, the aggregate of all withdrawals and transfers in a month does not exceed rupees ten thousand, and the balance at any point of time does not exceed rupees fifty thousand. A small account shall remain operational initially for a period of twelve months."},
+        {"heading_path": ["Chapter VI - Record Management", "31. Maintenance of records"], "section_no": "31",
+         "text": "31. Regulated Entities shall maintain all necessary records of transactions between the Regulated Entity and the customer, both domestic and international, for at least five years from the date of transaction, and preserve the records pertaining to the identification of the customers and their addresses for at least five years after the business relationship is ended."}
+      ]
+    },
+    {
+      "id": "seed-md-ppi", "source_type": "master_direction", "rbi_id": "S1002",
+      "title": "Master Direction on Prepaid Payment Instruments (Synthetic Seed)",
+      "department": "Department of Payment and Settlement Systems", "reference_no": "SEED.DPSS.CO.PD.02/2023", "issued_on": "2023-08-27",
+      "url": "https://example.invalid/seed/md-ppi",
+      "chunks": [
+        {"heading_path": ["2. Definitions"], "section_no": "2",
+         "text": "2.1 Prepaid Payment Instruments (PPIs) are instruments that facilitate purchase of goods and services, financial services, remittance facilities, etc., against the value stored therein. 2.2 Issuer means an entity operating a payment system that issues PPIs to individuals or organisations."},
+        {"heading_path": ["9. Types of PPIs", "9.1 Small PPIs"], "section_no": "9.1",
+         "text": "9.1 Small PPIs shall be issued by bank and non-bank PPI issuers after obtaining minimum details of the PPI holder, namely a mobile number verified with a One Time Password and a self-declaration of name. The amount loaded in such PPIs during any month shall not exceed Rs.10,000 and the total amount loaded during the financial year shall not exceed Rs.1,20,000. The amount outstanding at any point of time shall not exceed Rs.10,000."},
+        {"heading_path": ["9. Types of PPIs", "9.2 Full-KYC PPIs"], "section_no": "9.2",
+         "text": "9.2 Full-KYC PPIs shall be issued after completing Know Your Customer (KYC) of the PPI holder. The amount outstanding in a Full-KYC PPI shall not exceed Rs.2,00,000 at any point of time. Funds transfer to source account, other PPIs or bank accounts is permitted, subject to a limit of Rs.2,00,000 per month per pre-registered beneficiary."},
+        {"heading_path": ["13. Validity and Redemption"], "section_no": "13",
+         "text": "13.1 All PPIs shall have a minimum validity period of one year from the date of last loading or reloading. 13.2 PPI issuers shall caution the PPI holder at reasonable intervals during the 45 days' period prior to expiry of the validity period."},
+        {"heading_path": ["16. Customer Protection and Grievance Redressal"], "section_no": "16",
+         "text": "16.1 PPI issuers shall disclose all important terms and conditions in clear and simple language to the holders. 16.2 In case of unauthorised electronic payment transactions reported by the customer within three days, the liability of the customer shall be zero where the transaction resulted from contributory fraud or negligence of the PPI issuer."}
+      ]
+    },
+    {
+      "id": "seed-mc-ombudsman-2023", "source_type": "master_circular", "rbi_id": "S2001",
+      "title": "Master Circular - Customer Service and Internal Ombudsman (Synthetic Seed, 2023)",
+      "department": "Consumer Education and Protection Department", "reference_no": "SEED.CEPD.MC.03/2023", "issued_on": "2023-04-03",
+      "url": "https://example.invalid/seed/mc-ombudsman-2023",
+      "chunks": [
+        {"heading_path": ["5. Internal Ombudsman", "5.1 Appointment"], "section_no": "5.1",
+         "text": "5.1 Every bank having ten or more banking outlets shall appoint an Internal Ombudsman. The Internal Ombudsman shall be a retired or serving officer, not below the rank of Deputy General Manager of another bank, with at least seven years of experience in banking, regulation or consumer protection. The tenure shall be a fixed term of not less than three years and not exceeding five years."},
+        {"heading_path": ["7. Complaints", "7.2 Timelines"], "section_no": "7.2",
+         "text": "7.2 A complaint that the bank proposes to reject, wholly or partly, shall be escalated to the Internal Ombudsman within twenty days of its receipt. The final decision shall be communicated to the complainant within thirty days of receipt of the complaint."}
+      ]
+    },
+    {
+      "id": "seed-mc-ombudsman-2024", "source_type": "master_circular", "rbi_id": "S2002",
+      "title": "Master Circular - Customer Service and Internal Ombudsman (Synthetic Seed, 2024)",
+      "department": "Consumer Education and Protection Department", "reference_no": "SEED.CEPD.MC.04/2024", "issued_on": "2024-04-01",
+      "url": "https://example.invalid/seed/mc-ombudsman-2024",
+      "chunks": [
+        {"heading_path": ["5. Internal Ombudsman", "5.1 Appointment"], "section_no": "5.1",
+         "text": "5.1 Every bank having ten or more banking outlets shall appoint an Internal Ombudsman. The Internal Ombudsman shall be a retired or serving officer, not below the rank of Deputy General Manager of another bank, with at least seven years of experience in banking, regulation or consumer protection. The tenure shall be a fixed term of not less than three years and not exceeding five years."},
+        {"heading_path": ["7. Complaints", "7.2 Timelines"], "section_no": "7.2",
+         "text": "7.2 A complaint that the bank proposes to reject, wholly or partly, shall be escalated to the Internal Ombudsman within twenty days of its receipt. The final decision shall be communicated to the complainant within thirty days of receipt of the complaint. A quarterly analysis of complaints shall be placed before the Customer Service Committee of the Board."}
+      ]
+    },
+    {
+      "id": "seed-notif-lrs", "source_type": "notification", "rbi_id": "S3001",
+      "title": "Liberalised Remittance Scheme - Reporting of Transactions (Synthetic Seed)",
+      "department": "Foreign Exchange Department", "reference_no": "SEED.FED.AP.DIR.05/2022", "issued_on": "2022-06-10",
+      "url": "https://example.invalid/seed/notif-lrs",
+      "chunks": [
+        {"heading_path": ["Liberalised Remittance Scheme"], "section_no": "2",
+         "text": "2. Under the Liberalised Remittance Scheme, Authorised Dealers may freely allow remittances by resident individuals up to USD 2,50,000 per financial year (April-March) for any permitted current or capital account transaction or a combination of both. The Scheme is not available to corporates, partnership firms, Hindu Undivided Families and trusts."},
+        {"heading_path": ["Reporting"], "section_no": "4",
+         "text": "4. Authorised Dealer Category-I banks shall upload transaction-wise information on remittances under the Scheme on a daily basis, by the close of business of the next working day, on the reporting portal. Where no transaction has taken place, a 'NIL' report shall be uploaded."}
+      ]
+    },
+    {
+      "id": "seed-faq-digital-lending", "source_type": "faq", "rbi_id": "S4001",
+      "title": "FAQs on Digital Lending Guidelines (Synthetic Seed)",
+      "department": "Department of Regulation", "reference_no": null, "issued_on": "2023-02-14",
+      "url": "https://example.invalid/seed/faq-digital-lending",
+      "chunks": [
+        {"heading_path": ["Q1. What is the cooling-off period?"], "section_no": "Q1",
+         "text": "Q1. What is the cooling-off period under the digital lending guidelines? Ans. A borrower shall be given an explicit option to exit a digital loan by paying the principal and the proportionate Annual Percentage Rate without any penalty during the cooling-off period. The cooling-off period shall be determined by the Board of the Regulated Entity and shall not be less than three days for loans having a tenor of seven days or more, and one day for loans having a tenor of less than seven days."},
+        {"heading_path": ["Q2. Can a Lending Service Provider collect fees from the borrower?"], "section_no": "Q2",
+         "text": "Q2. Can a Lending Service Provider collect fees from the borrower? Ans. No. Any fees or charges payable to a Lending Service Provider in the credit intermediation process shall be paid directly by the Regulated Entity and not by the borrower. All loan disbursals and repayments shall be executed only between the bank accounts of the borrower and the Regulated Entity, without any pass-through or pool account of the Lending Service Provider."},
+        {"heading_path": ["Q3. What must the Key Fact Statement contain?"], "section_no": "Q3",
+         "text": "Q3. What must the Key Fact Statement contain? Ans. The Key Fact Statement shall be provided to the borrower before the execution of the contract and shall contain the Annual Percentage Rate, the recovery mechanism, details of the grievance redressal officer designated specifically to deal with digital lending matters, and the cooling-off period."}
+      ]
+    }
+  ]
+}
