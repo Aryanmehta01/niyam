@@ -1,0 +1,27 @@
+{
+ "_placeholder": true,
+ "_note": "PLACEHOLDER fixture written by web/scripts/make-samples.mjs. Not RBI text, not a measurement. Replace with a real recording.",
+ "id": 113,
+ "document_id": "nt-specimen-d",
+ "ordinal": 0,
+ "heading_path": [
+  "2. Disbursal and repayment"
+ ],
+ "section_no": null,
+ "text": "[Specimen text, not RBI wording.] Loan disbursals and repayments shall move only between the bank accounts of the borrower and the regulated entity, without passing through a pool account of a lending service provider.",
+ "document": {
+  "id": "nt-specimen-d",
+  "source_type": "notification",
+  "rbi_id": "SPECIMEN-D",
+  "department": "Department of Regulation",
+  "title": "Specimen Notification D: Digital lending",
+  "reference_no": "SPECIMEN/D/2022",
+  "issued_on": "2022-09-02",
+  "url": "https://www.rbi.org.in/",
+  "pdf_url": null,
+  "fetched_at": "2026-01-01T00:00:00Z",
+  "n_chunks": 4
+ },
+ "prev": null,
+ "next": "[Specimen text, not RBI wording.] Fees payable to a lending service provider shall be paid by the regulated entity and shall not be charged to the borrower."
+}

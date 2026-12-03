@@ -1,0 +1,420 @@
+{
+ "_placeholder": true,
+ "_note": "PLACEHOLDER fixture written by web/scripts/make-samples.mjs. Not RBI text, not a measurement. Replace with a real recording.",
+ "question": "What is the limit on cryptocurrency holdings for an individual?",
+ "config": "bm25",
+ "events": [
+  {
+   "t_ms": 74,
+   "event": "stage",
+   "data": {
+    "name": "bm25",
+    "hits": [
+     {
+      "chunk_id": 115,
+      "document_id": "nt-specimen-d",
+      "title": "Specimen Notification D: Digital lending",
+      "heading_path": [
+       "5. Cooling-off period"
+      ],
+      "score": 10.8168,
+      "rank": 1
+     },
+     {
+      "chunk_id": 119,
+      "document_id": "faq-specimen-e",
+      "title": "Specimen FAQ E: Credit and debit cards",
+      "heading_path": [
+       "Q12. What is the liability for a lost card?"
+      ],
+      "score": 10.7862,
+      "rank": 2
+     },
+     {
+      "chunk_id": 109,
+      "document_id": "mc-specimen-c",
+      "title": "Specimen Master Circular C: Lending to priority sectors",
+      "heading_path": [
+       "Part A: Targets",
+       "4. Overall target"
+      ],
+      "score": 10.5714,
+      "rank": 3
+     },
+     {
+      "chunk_id": 120,
+      "document_id": "faq-specimen-e",
+      "title": "Specimen FAQ E: Credit and debit cards",
+      "heading_path": [
+       "Q15. Can the billing cycle be changed?"
+      ],
+      "score": 10.5272,
+      "rank": 4
+     },
+     {
+      "chunk_id": 114,
+      "document_id": "nt-specimen-d",
+      "title": "Specimen Notification D: Digital lending",
+      "heading_path": [
+       "3. Fees"
+      ],
+      "score": 10.1,
+      "rank": 5
+     },
+     {
+      "chunk_id": 117,
+      "document_id": "faq-specimen-e",
+      "title": "Specimen FAQ E: Credit and debit cards",
+      "heading_path": [
+       "Q4. Can a card be issued without being asked for?"
+      ],
+      "score": 9.9742,
+      "rank": 6
+     },
+     {
+      "chunk_id": 113,
+      "document_id": "nt-specimen-d",
+      "title": "Specimen Notification D: Digital lending",
+      "heading_path": [
+       "2. Disbursal and repayment"
+      ],
+      "score": 9.6725,
+      "rank": 7
+     },
+     {
+      "chunk_id": 108,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter III: Savings deposits",
+       "9. Interest calculation"
+      ],
+      "score": 9.5397,
+      "rank": 8
+     },
+     {
+      "chunk_id": 111,
+      "document_id": "mc-specimen-c",
+      "title": "Specimen Master Circular C: Lending to priority sectors",
+      "heading_path": [
+       "Part B: Categories",
+       "11. Housing"
+      ],
+      "score": 9.2,
+      "rank": 9
+     },
+     {
+      "chunk_id": 106,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter II: Term deposits",
+       "5. Tenor"
+      ],
+      "score": 9.1016,
+      "rank": 10
+     },
+     {
+      "chunk_id": 104,
+      "document_id": "md-specimen-a",
+      "title": "Specimen Master Direction A: Customer due diligence",
+      "heading_path": [
+       "Chapter VI: Ongoing due diligence",
+       "39. No change in information"
+      ],
+      "score": 9.0539,
+      "rank": 11
+     },
+     {
+      "chunk_id": 110,
+      "document_id": "mc-specimen-c",
+      "title": "Specimen Master Circular C: Lending to priority sectors",
+      "heading_path": [
+       "Part B: Categories",
+       "8. Small enterprises"
+      ],
+      "score": 8.5844,
+      "rank": 12
+     },
+     {
+      "chunk_id": 121,
+      "document_id": "md-specimen-f",
+      "title": "Specimen Master Direction F: Non-banking financial companies",
+      "heading_path": [
+       "Chapter II: Layers",
+       "6. Classification"
+      ],
+      "score": 8.3,
+      "rank": 13
+     },
+     {
+      "chunk_id": 102,
+      "document_id": "md-specimen-a",
+      "title": "Specimen Master Direction A: Customer due diligence",
+      "heading_path": [
+       "Chapter IV: Risk management",
+       "12. Risk categorisation"
+      ],
+      "score": 8.2542,
+      "rank": 14
+     },
+     {
+      "chunk_id": 112,
+      "document_id": "mc-specimen-c",
+      "title": "Specimen Master Circular C: Lending to priority sectors",
+      "heading_path": [
+       "Part C: Monitoring",
+       "15. Shortfall"
+      ],
+      "score": 8.1013,
+      "rank": 15
+     },
+     {
+      "chunk_id": 103,
+      "document_id": "md-specimen-a",
+      "title": "Specimen Master Direction A: Customer due diligence",
+      "heading_path": [
+       "Chapter VI: Ongoing due diligence",
+       "38. Periodic updation"
+      ],
+      "score": 7.7086,
+      "rank": 16
+     },
+     {
+      "chunk_id": 101,
+      "document_id": "md-specimen-a",
+      "title": "Specimen Master Direction A: Customer due diligence",
+      "heading_path": [
+       "Chapter I: Preliminary",
+       "3. Definitions"
+      ],
+      "score": 7.0942,
+      "rank": 17
+     },
+     {
+      "chunk_id": 107,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter II: Term deposits",
+       "7. Premature withdrawal"
+      ],
+      "score": 6.8511,
+      "rank": 18
+     },
+     {
+      "chunk_id": 123,
+      "document_id": "md-specimen-f",
+      "title": "Specimen Master Direction F: Non-banking financial companies",
+      "heading_path": [
+       "Chapter V: Customer identification",
+       "27. Updating records"
+      ],
+      "score": 3.5083,
+      "rank": 19
+     },
+     {
+      "chunk_id": 116,
+      "document_id": "nt-specimen-d",
+      "title": "Specimen Notification D: Digital lending",
+      "heading_path": [
+       "7. Key fact statement"
+      ],
+      "score": 3.473,
+      "rank": 20
+     }
+    ],
+    "ms": 14
+   }
+  },
+  {
+   "t_ms": 94,
+   "event": "context",
+   "data": {
+    "chunks": [
+     {
+      "chunk_id": 115,
+      "document_id": "nt-specimen-d",
+      "title": "Specimen Notification D: Digital lending",
+      "heading_path": [
+       "5. Cooling-off period"
+      ],
+      "score": 10.8168,
+      "rank": 1,
+      "source_type": "notification",
+      "department": "Department of Regulation",
+      "issued_on": "2022-09-02",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] A borrower shall be given a cooling-off period, set by the board of the regulated entity, during which the loan can be exited by paying the principal and the proportionate cost without any penalty.",
+      "ranks": {
+       "bm25": 1
+      }
+     },
+     {
+      "chunk_id": 119,
+      "document_id": "faq-specimen-e",
+      "title": "Specimen FAQ E: Credit and debit cards",
+      "heading_path": [
+       "Q12. What is the liability for a lost card?"
+      ],
+      "score": 10.7862,
+      "rank": 2,
+      "source_type": "faq",
+      "department": "Department of Payment and Settlement Systems",
+      "issued_on": "2023-04-21",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] Once the loss is reported to the issuer, the cardholder is not liable for any transaction made on the card after that report.",
+      "ranks": {
+       "bm25": 2
+      }
+     },
+     {
+      "chunk_id": 109,
+      "document_id": "mc-specimen-c",
+      "title": "Specimen Master Circular C: Lending to priority sectors",
+      "heading_path": [
+       "Part A: Targets",
+       "4. Overall target"
+      ],
+      "score": 10.5714,
+      "rank": 3,
+      "source_type": "master_circular",
+      "department": "Financial Inclusion and Development Department",
+      "issued_on": "2024-07-01",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] Domestic commercial banks shall lend forty per cent of adjusted net bank credit to the priority sectors listed in this circular.",
+      "ranks": {
+       "bm25": 3
+      }
+     },
+     {
+      "chunk_id": 120,
+      "document_id": "faq-specimen-e",
+      "title": "Specimen FAQ E: Credit and debit cards",
+      "heading_path": [
+       "Q15. Can the billing cycle be changed?"
+      ],
+      "score": 10.5272,
+      "rank": 4,
+      "source_type": "faq",
+      "department": "Department of Payment and Settlement Systems",
+      "issued_on": "2023-04-21",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] A cardholder shall be given a one-time option to change the billing cycle of a credit card.",
+      "ranks": {
+       "bm25": 4
+      }
+     },
+     {
+      "chunk_id": 114,
+      "document_id": "nt-specimen-d",
+      "title": "Specimen Notification D: Digital lending",
+      "heading_path": [
+       "3. Fees"
+      ],
+      "score": 10.1,
+      "rank": 5,
+      "source_type": "notification",
+      "department": "Department of Regulation",
+      "issued_on": "2022-09-02",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] Fees payable to a lending service provider shall be paid by the regulated entity and shall not be charged to the borrower.",
+      "ranks": {
+       "bm25": 5
+      }
+     },
+     {
+      "chunk_id": 117,
+      "document_id": "faq-specimen-e",
+      "title": "Specimen FAQ E: Credit and debit cards",
+      "heading_path": [
+       "Q4. Can a card be issued without being asked for?"
+      ],
+      "score": 9.9742,
+      "rank": 6,
+      "source_type": "faq",
+      "department": "Department of Payment and Settlement Systems",
+      "issued_on": "2023-04-21",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] No. An unsolicited card shall not be issued. If one is issued and activated without consent, the issuer reverses the charges and pays a penalty to the recipient.",
+      "ranks": {
+       "bm25": 6
+      }
+     },
+     {
+      "chunk_id": 113,
+      "document_id": "nt-specimen-d",
+      "title": "Specimen Notification D: Digital lending",
+      "heading_path": [
+       "2. Disbursal and repayment"
+      ],
+      "score": 9.6725,
+      "rank": 7,
+      "source_type": "notification",
+      "department": "Department of Regulation",
+      "issued_on": "2022-09-02",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] Loan disbursals and repayments shall move only between the bank accounts of the borrower and the regulated entity, without passing through a pool account of a lending service provider.",
+      "ranks": {
+       "bm25": 7
+      }
+     },
+     {
+      "chunk_id": 108,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter III: Savings deposits",
+       "9. Interest calculation"
+      ],
+      "score": 9.5397,
+      "rank": 8,
+      "source_type": "master_direction",
+      "department": "Department of Regulation",
+      "issued_on": "2023-08-01",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] Interest on a domestic savings deposit shall be calculated on a daily product basis and credited at quarterly or shorter intervals.",
+      "ranks": {
+       "bm25": 8
+      }
+     }
+    ]
+   }
+  },
+  {
+   "t_ms": 514,
+   "event": "final",
+   "data": {
+    "question": "What is the limit on cryptocurrency holdings for an individual?",
+    "config": "bm25",
+    "abstained": true,
+    "abstain_reason": "not_answerable",
+    "answer_markdown": "",
+    "citations": [],
+    "context_chunk_ids": [
+     115,
+     119,
+     109,
+     120,
+     114,
+     117,
+     113,
+     108
+    ],
+    "timings_ms": {
+     "bm25": 14,
+     "dense": 0,
+     "fuse": 0,
+     "rerank": 0,
+     "generate": 380,
+     "total": 514
+    },
+    "model": "specimen-llm",
+    "usage": {
+     "input_tokens": 0,
+     "output_tokens": 0
+    }
+   }
+  }
+ ]
+}

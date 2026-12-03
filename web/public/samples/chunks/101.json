@@ -1,0 +1,28 @@
+{
+ "_placeholder": true,
+ "_note": "PLACEHOLDER fixture written by web/scripts/make-samples.mjs. Not RBI text, not a measurement. Replace with a real recording.",
+ "id": 101,
+ "document_id": "md-specimen-a",
+ "ordinal": 0,
+ "heading_path": [
+  "Chapter I: Preliminary",
+  "3. Definitions"
+ ],
+ "section_no": null,
+ "text": "[Specimen text, not RBI wording.] A customer is a person who opens an account with a regulated entity or on whose behalf an account is operated. A beneficial owner is the natural person who ultimately owns or controls the customer.",
+ "document": {
+  "id": "md-specimen-a",
+  "source_type": "master_direction",
+  "rbi_id": "SPECIMEN-A",
+  "department": "Department of Regulation",
+  "title": "Specimen Master Direction A: Customer due diligence",
+  "reference_no": "SPECIMEN/A/2024",
+  "issued_on": "2024-02-12",
+  "url": "https://www.rbi.org.in/",
+  "pdf_url": null,
+  "fetched_at": "2026-01-01T00:00:00Z",
+  "n_chunks": 4
+ },
+ "prev": null,
+ "next": "[Specimen text, not RBI wording.] Every regulated entity shall sort its customers into low, medium and high risk categories on the basis of its own assessment, and shall review that categorisation at least once in six months."
+}

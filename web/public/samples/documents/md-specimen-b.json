@@ -1,0 +1,53 @@
+{
+ "_placeholder": true,
+ "_note": "PLACEHOLDER fixture written by web/scripts/make-samples.mjs. Not RBI text, not a measurement. Replace with a real recording.",
+ "id": "md-specimen-b",
+ "source_type": "master_direction",
+ "rbi_id": "SPECIMEN-B",
+ "department": "Department of Regulation",
+ "title": "Specimen Master Direction B: Interest rate on deposits",
+ "reference_no": "SPECIMEN/B/2023",
+ "issued_on": "2023-08-01",
+ "url": "https://www.rbi.org.in/",
+ "pdf_url": null,
+ "fetched_at": "2026-01-01T00:00:00Z",
+ "n_chunks": 4,
+ "chunks": [
+  {
+   "id": 105,
+   "ordinal": 0,
+   "heading_path": [
+    "Chapter I: Preliminary",
+    "2. Definitions"
+   ],
+   "text": "[Specimen text, not RBI wording.] A term deposit is an interest bearing deposit received by a bank for a fixed period. It includes recurring deposits, cumulative deposits and annuity deposits."
+  },
+  {
+   "id": 106,
+   "ordinal": 1,
+   "heading_path": [
+    "Chapter II: Term deposits",
+    "5. Tenor"
+   ],
+   "text": "[Specimen text, not RBI wording.] The minimum tenor of a term deposit shall be seven days. A bank may, at its discretion, decline to accept a term deposit for a period longer than ten years."
+  },
+  {
+   "id": 107,
+   "ordinal": 2,
+   "heading_path": [
+    "Chapter II: Term deposits",
+    "7. Premature withdrawal"
+   ],
+   "text": "[Specimen text, not RBI wording.] A bank shall allow premature withdrawal of a term deposit on request and may charge a penalty that it has disclosed to the depositor at the time the deposit was accepted."
+  },
+  {
+   "id": 108,
+   "ordinal": 3,
+   "heading_path": [
+    "Chapter III: Savings deposits",
+    "9. Interest calculation"
+   ],
+   "text": "[Specimen text, not RBI wording.] Interest on a domestic savings deposit shall be calculated on a daily product basis and credited at quarterly or shorter intervals."
+  }
+ ]
+}

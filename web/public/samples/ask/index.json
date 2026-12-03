@@ -1,0 +1,39 @@
+{
+ "_placeholder": true,
+ "_note": "PLACEHOLDER fixture written by web/scripts/make-samples.mjs. Not RBI text, not a measurement. Replace with a real recording.",
+ "questions": [
+  {
+   "slug": "kyc-periodic-update",
+   "question": "How often must a bank update KYC for a high-risk customer?",
+   "configs": [
+    "hybrid_rerank",
+    "hybrid",
+    "dense",
+    "bm25"
+   ],
+   "abstains": false
+  },
+  {
+   "slug": "term-deposit-minimum-tenor",
+   "question": "What is the minimum tenor of a term deposit?",
+   "configs": [
+    "hybrid_rerank",
+    "hybrid",
+    "dense",
+    "bm25"
+   ],
+   "abstains": false
+  },
+  {
+   "slug": "crypto-holding-limit",
+   "question": "What is the limit on cryptocurrency holdings for an individual?",
+   "configs": [
+    "hybrid_rerank",
+    "hybrid",
+    "dense",
+    "bm25"
+   ],
+   "abstains": true
+  }
+ ]
+}

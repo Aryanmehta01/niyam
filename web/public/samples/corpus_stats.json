@@ -1,0 +1,41 @@
+{
+ "_placeholder": true,
+ "_note": "PLACEHOLDER fixture written by web/scripts/make-samples.mjs. Not RBI text, not a measurement. Replace with a real recording.",
+ "documents": 6,
+ "chunks": 24,
+ "by_type": {
+  "master_direction": 3,
+  "master_circular": 1,
+  "notification": 1,
+  "faq": 1
+ },
+ "by_year": {
+  "2022": 1,
+  "2023": 3,
+  "2024": 2
+ },
+ "by_department": {
+  "Department of Regulation": 3,
+  "Financial Inclusion and Development Department": 1,
+  "Department of Payment and Settlement Systems": 1,
+  "Department of Supervision": 1
+ },
+ "token_histogram": [
+  {
+   "from": 0,
+   "to": 40,
+   "count": 9
+  },
+  {
+   "from": 40,
+   "to": 80,
+   "count": 13
+  },
+  {
+   "from": 80,
+   "to": 120,
+   "count": 2
+  }
+ ],
+ "generated_at": "2026-01-01T00:00:00Z"
+}

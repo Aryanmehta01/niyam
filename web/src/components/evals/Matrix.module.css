@@ -1,0 +1,407 @@
+.matrix {
+  min-width: 0;
+}
+
+/* ---------- tools ---------- */
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 24px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.toolLabel {
+  margin-right: 8px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--night-ink-3);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 7px;
+  min-height: 30px;
+  padding: 5px 10px;
+  border: var(--hair) solid var(--night-ink-3);
+  font-size: 13px;
+  line-height: 1.2;
+  font-variation-settings: "wght" 480;
+  color: var(--night-ink-2);
+  white-space: nowrap;
+  transition: font-variation-settings 0.35s var(--ease-press), color 0.2s, background-color 0.2s, border-color 0.2s;
+}
+
+.chip span {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: var(--night-ink-3);
+  transition: color 0.2s;
+}
+
+.chip[aria-pressed="true"] {
+  background: var(--night-ink);
+  border-color: var(--night-ink);
+  color: var(--night);
+  font-variation-settings: "wght" 760;
+}
+
+.chip[aria-pressed="true"] span {
+  color: var(--night);
+}
+
+@media (hover: hover) {
+  .chip:not([aria-pressed="true"]):hover {
+    color: var(--night-ink);
+    border-color: var(--night-ink);
+  }
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 22px;
+  margin-top: 14px;
+  padding: 10px 0;
+  border-top: var(--hair) solid var(--night-3);
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: var(--night-ink-2);
+}
+
+.legendItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+/* ---------- table ---------- */
+
+.scroller {
+  /* Positioned, so visually hidden text inside the cells is clipped with them instead of widening the page. */
+  position: relative;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  border-top: 1px solid var(--night-ink-3);
+  border-bottom: 1px solid var(--night-ink-3);
+  scrollbar-color: var(--night-ink-3) var(--night);
+  scrollbar-width: thin;
+}
+
+.scroller:focus-visible {
+  outline-offset: -2px;
+}
+
+.table {
+  --id-w: 78px;
+  --type-w: 132px;
+  --cfg-w: 96px;
+  --delta-w: 104px;
+  width: 100%;
+  min-width: 720px;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+}
+
+.table th,
+.table td {
+  text-align: left;
+  font-weight: inherit;
+  vertical-align: middle;
+}
+
+.table thead th {
+  position: sticky;
+  top: 0;
+  padding: 10px 10px 9px 0;
+  vertical-align: top;
+  background: var(--night);
+  border-bottom: 1px solid var(--night-ink-3);
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--night-ink-2);
+}
+
+.idCol {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  width: var(--id-w);
+  background: var(--night);
+}
+
+.table thead .idCol {
+  z-index: 3;
+}
+
+.typeCol {
+  width: var(--type-w);
+}
+
+.cfgCol {
+  width: var(--cfg-w);
+}
+
+.deltaCol {
+  width: var(--delta-w);
+}
+
+.qCol {
+  min-width: 0;
+}
+
+.sort {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  max-width: 100%;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  color: var(--night-ink-2);
+  white-space: nowrap;
+  transition: color 0.2s;
+}
+
+.sortGlyph {
+  flex: none;
+  opacity: 0.35;
+  transition: transform 0.3s var(--ease-out), opacity 0.2s;
+}
+
+.sortGlyphUp {
+  transform: rotate(180deg);
+}
+
+.sort[data-on] {
+  color: var(--night-ink);
+}
+
+.sort[data-on] .sortGlyph {
+  opacity: 1;
+  color: var(--seal-on-night);
+}
+
+@media (hover: hover) {
+  .sort:hover {
+    color: var(--night-ink);
+  }
+}
+
+.missCount {
+  display: block;
+  margin-top: 4px;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  color: var(--seal-on-night);
+  white-space: nowrap;
+}
+
+.missCount[data-zero] {
+  color: var(--night-ink-3);
+}
+
+/* ---------- rows ---------- */
+
+.row {
+  --cell-bg: var(--night);
+  cursor: pointer;
+}
+
+.row th,
+.row td {
+  height: 36px;
+  padding: 0 10px 0 0;
+  border-bottom: var(--hair) solid var(--night-3);
+  background: var(--cell-bg);
+  transition: background-color 0.15s;
+}
+
+.row[data-open] {
+  --cell-bg: var(--night-2);
+}
+
+@media (hover: hover) {
+  .row:hover {
+    --cell-bg: var(--night-2);
+  }
+}
+
+.row:focus-within {
+  --cell-bg: var(--night-2);
+}
+
+.open {
+  display: inline-flex;
+  align-items: center;
+  height: 28px;
+  padding: 0 6px 0 0;
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--night-ink);
+  background-image: linear-gradient(var(--night-ink-3), var(--night-ink-3));
+  background-size: calc(100% - 6px) var(--hair);
+  background-position: 0 22px;
+  background-repeat: no-repeat;
+}
+
+.row[data-open] .open {
+  color: var(--seal-on-night);
+}
+
+.open:focus-visible {
+  outline-offset: 1px;
+}
+
+.type {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--night-ink-2);
+}
+
+.type[data-un] {
+  color: var(--night-ink-3);
+}
+
+.cellRow {
+  display: inline-flex;
+  align-items: center;
+}
+
+.none {
+  font-family: var(--mono);
+  color: var(--night-ink-3);
+}
+
+.delta,
+.same {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  color: var(--night-ink-2);
+}
+
+.same {
+  color: var(--night-ink-3);
+}
+
+.delta[data-dir="up"] {
+  color: var(--seal-on-night);
+}
+
+.question {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--read);
+  font-size: 14.5px;
+  color: var(--night-ink-2);
+  transition: color 0.15s;
+}
+
+.row[data-open] .question,
+.row:focus-within .question {
+  color: var(--night-ink);
+}
+
+@media (hover: hover) {
+  .row:hover .question {
+    color: var(--night-ink);
+  }
+}
+
+.nothing {
+  padding: 22px 0;
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--night-ink-2);
+}
+
+.foot {
+  margin-top: 10px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  line-height: 1.5;
+  color: var(--night-ink-3);
+}
+
+/* ---------- tablet: tighter columns so the whole matrix still fits ---------- */
+
+@media (max-width: 1100px) {
+  .table {
+    --id-w: 60px;
+    --type-w: 100px;
+    --cfg-w: 72px;
+    --delta-w: 80px;
+    min-width: 700px;
+  }
+
+  .row th,
+  .row td {
+    height: 46px;
+  }
+
+  /* The question takes two lines here rather than losing its second half. */
+  .question {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    white-space: normal;
+    font-size: 14px;
+    line-height: 1.25;
+  }
+}
+
+/* ---------- phone: scrolls sideways inside its own frame, ids stay put ---------- */
+
+@media (max-width: 640px) {
+  .table {
+    --id-w: 58px;
+    --type-w: 96px;
+    --cfg-w: 72px;
+    --delta-w: 86px;
+    min-width: 860px;
+  }
+
+  .idCol {
+    border-right: var(--hair) solid var(--night-ink-3);
+  }
+
+  .row .idCol,
+  .table thead .idCol {
+    padding-right: 4px;
+  }
+
+  .typeCol {
+    padding-left: 10px !important;
+  }
+
+  .chip {
+    min-height: 34px;
+  }
+}

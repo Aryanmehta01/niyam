@@ -1,0 +1,258 @@
+.scroller {
+  /* Positioned, so visually hidden text inside the cells is clipped with them instead of widening the page. */
+  position: relative;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  border-top: 1px solid var(--night-ink-3);
+  border-bottom: 1px solid var(--night-ink-3);
+  scrollbar-color: var(--night-ink-3) var(--night);
+  scrollbar-width: thin;
+}
+
+.scroller:focus-visible {
+  outline-offset: -2px;
+}
+
+.table {
+  width: 100%;
+  min-width: 700px;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+}
+
+.table th,
+.table td {
+  text-align: left;
+  vertical-align: top;
+  font-weight: inherit;
+}
+
+.corner,
+.rowHead {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  width: clamp(150px, 27%, 400px);
+  background: var(--night);
+  border-right: var(--hair) solid var(--night-ink-3);
+}
+
+.corner {
+  padding: 12px 14px 12px 0;
+  vertical-align: bottom !important;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--night-ink-3);
+  border-bottom: 1px solid var(--night-ink-3);
+}
+
+.colHead {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--night-ink-3);
+}
+
+.colCode {
+  display: block;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  color: var(--night-ink-3);
+}
+
+.colName {
+  display: block;
+  margin-top: 2px;
+  font-size: 15.5px;
+  line-height: 1.15;
+  font-variation-settings: "wght" 700;
+  letter-spacing: -0.015em;
+  white-space: nowrap;
+}
+
+/* ---------- group rule ---------- */
+
+.groupRow th {
+  position: sticky;
+  left: 0;
+  padding: 22px 0 7px;
+  border-bottom: var(--hair) solid var(--night-ink-3);
+}
+
+.groupTitle {
+  position: sticky;
+  left: 0;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--seal-on-night);
+}
+
+.groupNote {
+  margin-left: 14px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: var(--night-ink-3);
+}
+
+/* ---------- rows ---------- */
+
+.row th,
+.row td {
+  border-bottom: var(--hair) solid var(--night-3);
+  transition: background-color 0.25s;
+}
+
+.rowHead {
+  padding: 11px 14px 12px 12px;
+  border-left: 2px solid transparent;
+}
+
+.rowOn .rowHead {
+  border-left-color: var(--seal-on-night);
+}
+
+.rowOn th,
+.rowOn td {
+  background: var(--night-2);
+}
+
+.metricButton,
+.metricName {
+  display: block;
+  font-size: 14.5px;
+  line-height: 1.2;
+  font-variation-settings: "wght" 560;
+  letter-spacing: -0.005em;
+  color: var(--night-ink);
+  text-align: left;
+  transition: font-variation-settings 0.4s var(--ease-press), letter-spacing 0.4s var(--ease-press);
+}
+
+.metricButton {
+  background-image: linear-gradient(var(--night-ink-3), var(--night-ink-3));
+  background-size: 100% var(--hair);
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  padding-bottom: 2px;
+}
+
+.metricButton[aria-pressed="true"] {
+  font-variation-settings: "wght" 820;
+  letter-spacing: -0.02em;
+  background-image: none;
+}
+
+@media (hover: hover) {
+  .metricButton:hover {
+    font-variation-settings: "wght" 720;
+  }
+}
+
+.metricMeta {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  color: var(--night-ink-3);
+}
+
+.metricNote {
+  display: block;
+  margin-top: 3px;
+  font-size: 12px;
+  line-height: 1.35;
+  color: var(--night-ink-2);
+  max-width: 44ch;
+}
+
+.cell {
+  padding: 11px 16px 12px;
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  color: var(--night-ink-2);
+}
+
+.value {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.best .value {
+  color: var(--night-ink);
+  font-weight: 500;
+}
+
+.bestMark {
+  fill: var(--night-ink);
+  flex: none;
+}
+
+.ci {
+  display: block;
+  margin-top: 3px;
+  font-size: 10.5px;
+  color: var(--night-ink-3);
+  white-space: nowrap;
+}
+
+.best .ci {
+  color: var(--night-ink-2);
+}
+
+.scale {
+  margin-top: 8px;
+  max-width: 190px;
+}
+
+.empty {
+  color: var(--night-ink-3);
+  font-size: 16px;
+}
+
+.why {
+  display: block;
+  margin-top: 3px;
+  font-size: 10.5px;
+  line-height: 1.4;
+  color: var(--night-ink-3);
+}
+
+@media (max-width: 900px) {
+  .metricNote {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .table {
+    min-width: 640px;
+  }
+
+  .corner,
+  .rowHead {
+    width: 128px;
+  }
+
+  .rowHead {
+    padding-left: 8px;
+    padding-right: 10px;
+  }
+
+  .metricButton,
+  .metricName {
+    font-size: 13px;
+  }
+
+  .cell,
+  .colHead {
+    padding-inline: 12px;
+  }
+}

@@ -1,0 +1,96 @@
+/*
+ * A matrix cell. The fill is engraved line density, cut in the gold reserved for gold passages:
+ * rank 1 is ruled close, the last rank is ruled wide, a miss is left unruled.
+ */
+.rank {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 22px;
+  border: var(--hair) solid var(--gold-on-night);
+  background-image: repeating-linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--gold-on-night) 70%, transparent) 0 0.9px,
+    transparent 0.9px var(--pitch, 4px)
+  );
+  vertical-align: middle;
+}
+
+.rank b {
+  min-width: 2.6ch;
+  padding: 0 3px;
+  background: var(--cell-bg, var(--night));
+  font-family: var(--mono);
+  font-size: 11.5px;
+  font-weight: 400;
+  line-height: 14px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  color: var(--night-ink-2);
+}
+
+.rank[data-top] b {
+  color: var(--gold-on-night);
+  font-weight: 500;
+}
+
+.rank:not([data-top]) {
+  border-color: color-mix(in srgb, var(--gold-on-night) 50%, var(--night));
+}
+
+.miss {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 22px;
+  border: 1px solid var(--seal-on-night);
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--seal-on-night);
+  vertical-align: middle;
+}
+
+.refused,
+.answered,
+.none {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 22px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.refused {
+  color: var(--verify-on-night);
+}
+
+.answered {
+  color: var(--seal-on-night);
+}
+
+.none {
+  color: var(--night-ink-3);
+  width: 46px;
+  justify-content: center;
+}
+
+/* A refusal on a question that had an answer: a small struck corner beside the rank. */
+.flag {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-left: 5px;
+  background: var(--seal-on-night);
+  vertical-align: middle;
+  transform: rotate(45deg);
+}

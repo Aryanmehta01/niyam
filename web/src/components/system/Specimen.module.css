@@ -1,0 +1,62 @@
+.host {
+  position: relative;
+}
+
+.over {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-9deg);
+  font-family: var(--ui);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.32em;
+  /* Balance the trailing letter-space so the word sits centred. */
+  padding-left: 0.32em;
+  color: var(--seal);
+  border-block: 1.5px solid var(--seal);
+  line-height: 1.5;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+  opacity: 0.78;
+  mix-blend-mode: multiply;
+  z-index: 3;
+}
+
+:global(.onNight) .over {
+  color: var(--seal-on-night);
+  border-color: var(--seal-on-night);
+  mix-blend-mode: normal;
+}
+
+.sm {
+  font-size: 11px;
+}
+
+.md {
+  font-size: clamp(15px, 1.9vw, 24px);
+}
+
+.lg {
+  font-size: clamp(22px, 4.2vw, 58px);
+}
+
+.tag {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 10px;
+  line-height: 1;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--seal);
+  border: 1px solid var(--seal);
+  padding: 3px 5px 2px;
+  vertical-align: 0.1em;
+  white-space: nowrap;
+}
+
+:global(.onNight) .tag {
+  color: var(--seal-on-night);
+  border-color: var(--seal-on-night);
+}

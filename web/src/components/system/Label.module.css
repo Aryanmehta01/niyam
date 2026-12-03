@@ -1,0 +1,30 @@
+.folio {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding-top: 9px;
+  border-top: 1px solid var(--ink);
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+.n {
+  color: var(--seal);
+}
+
+.text {
+  flex: 1;
+  min-width: 0;
+}
+
+.night {
+  border-color: var(--night-ink-3);
+  color: var(--night-ink-2);
+}
+
+.night .n {
+  color: var(--seal-on-night);
+}

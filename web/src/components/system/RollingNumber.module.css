@@ -1,0 +1,37 @@
+.num {
+  display: inline-flex;
+  font-variant-numeric: tabular-nums lining-nums;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.cell {
+  display: inline-block;
+  height: 1em;
+  overflow: hidden;
+  /* Room for the font's ascent so the tops of digits are never clipped. */
+  padding-block: 0.08em;
+  margin-block: -0.08em;
+  box-sizing: content-box;
+}
+
+.reel {
+  display: flex;
+  flex-direction: column;
+  transition: transform 1.1s cubic-bezier(0.2, 0.9, 0.15, 1);
+  will-change: transform;
+}
+
+.reel > span {
+  display: block;
+  height: 1em;
+  line-height: 1;
+  text-align: center;
+}
+
+.sep {
+  display: inline-block;
+  line-height: 1;
+  /* A full stop set between two digit cells sits too loose at display sizes. */
+  margin-inline: -0.07em;
+}

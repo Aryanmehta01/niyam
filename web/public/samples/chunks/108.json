@@ -1,0 +1,28 @@
+{
+ "_placeholder": true,
+ "_note": "PLACEHOLDER fixture written by web/scripts/make-samples.mjs. Not RBI text, not a measurement. Replace with a real recording.",
+ "id": 108,
+ "document_id": "md-specimen-b",
+ "ordinal": 3,
+ "heading_path": [
+  "Chapter III: Savings deposits",
+  "9. Interest calculation"
+ ],
+ "section_no": null,
+ "text": "[Specimen text, not RBI wording.] Interest on a domestic savings deposit shall be calculated on a daily product basis and credited at quarterly or shorter intervals.",
+ "document": {
+  "id": "md-specimen-b",
+  "source_type": "master_direction",
+  "rbi_id": "SPECIMEN-B",
+  "department": "Department of Regulation",
+  "title": "Specimen Master Direction B: Interest rate on deposits",
+  "reference_no": "SPECIMEN/B/2023",
+  "issued_on": "2023-08-01",
+  "url": "https://www.rbi.org.in/",
+  "pdf_url": null,
+  "fetched_at": "2026-01-01T00:00:00Z",
+  "n_chunks": 4
+ },
+ "prev": "[Specimen text, not RBI wording.] A bank shall allow premature withdrawal of a term deposit on request and may charge a penalty that it has disclosed to the depositor at the time the deposit was accepted.",
+ "next": null
+}

@@ -1,0 +1,215 @@
+.section {
+  padding-top: clamp(40px, 5vw, 80px);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--gap);
+  row-gap: 28px;
+  padding-top: clamp(18px, 2.2vw, 32px);
+}
+
+.lede {
+  grid-column: 1 / span 4;
+}
+
+.title {
+  font-size: clamp(24px, 2.3vw, 36px);
+  line-height: 1.04;
+  font-variation-settings: "wght" 780;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.body {
+  margin-top: 14px;
+  font-family: var(--read);
+  font-size: 16.5px;
+  line-height: 1.5;
+  color: var(--ink-2);
+  max-width: 40ch;
+}
+
+.more {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  padding-bottom: 3px;
+  border-bottom: 1px solid var(--ink);
+  font-size: 14px;
+  font-variation-settings: "wght" 650;
+  transition: color 0.2s, border-color 0.2s, gap 0.3s var(--ease-out);
+}
+
+@media (hover: hover) {
+  .more:hover {
+    color: var(--seal);
+    border-color: var(--seal);
+    gap: 13px;
+  }
+}
+
+.numbers {
+  grid-column: 6 / span 7;
+  min-width: 0;
+}
+
+.state {
+  font-family: var(--read);
+  font-size: 17px;
+  line-height: 1.5;
+  color: var(--ink-2);
+  max-width: 48ch;
+  padding-top: 10px;
+  border-top: 1px solid var(--ink);
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+  border-top: 1px solid var(--ink);
+}
+
+.step {
+  padding: 10px clamp(10px, 1.4vw, 22px) 0 0;
+  min-width: 0;
+}
+
+.step + .step {
+  padding-left: clamp(10px, 1.4vw, 22px);
+  border-left: var(--hair) solid var(--ink);
+}
+
+.config {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+
+.config span {
+  color: var(--seal);
+  margin-right: 4px;
+}
+
+.value {
+  display: flex;
+  align-items: baseline;
+  margin-top: clamp(10px, 1.2vw, 18px);
+  font-size: clamp(40px, 5.3vw, 96px);
+  font-variation-settings: "wght" 500;
+  letter-spacing: -0.05em;
+  line-height: 0.9;
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* The last configuration is the product: its numeral carries the weight. */
+.last .value {
+  font-variation-settings: "wght" 860;
+  color: var(--ink);
+}
+
+.unit {
+  font-size: 0.3em;
+  letter-spacing: 0;
+  margin-left: 0.12em;
+  font-variation-settings: "wght" 600;
+}
+
+.ci {
+  margin-top: 10px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: var(--ink-2);
+}
+
+.verdict {
+  display: grid;
+  gap: 3px;
+  margin-top: 12px;
+  padding-top: 9px;
+  border-top: var(--hair) solid var(--ink-3);
+  font-family: var(--mono);
+  font-size: 10.5px;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+
+.delta {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.verdict[data-ok] .delta {
+  color: var(--verify);
+}
+
+.source {
+  margin-top: 16px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: var(--ink-2);
+}
+
+.source strong {
+  font-weight: 500;
+  color: var(--seal);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+@media (max-width: 1023px) {
+  .lede,
+  .numbers {
+    grid-column: 1 / -1;
+  }
+
+  .body {
+    max-width: 56ch;
+  }
+}
+
+@media (max-width: 600px) {
+  .steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .step,
+  .step + .step {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 14px;
+    align-items: end;
+    padding: 12px 0 14px;
+    border-left: 0;
+    border-bottom: var(--hair) solid var(--ink);
+  }
+
+  .config {
+    grid-column: 1 / -1;
+  }
+
+  .value {
+    grid-column: 1;
+    margin-top: 6px;
+    font-size: 64px;
+  }
+
+  .ci {
+    grid-column: 2;
+    text-align: right;
+    max-width: 12ch;
+  }
+
+  .verdict {
+    grid-column: 1 / -1;
+  }
+}

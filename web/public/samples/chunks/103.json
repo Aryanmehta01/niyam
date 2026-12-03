@@ -1,0 +1,28 @@
+{
+ "_placeholder": true,
+ "_note": "PLACEHOLDER fixture written by web/scripts/make-samples.mjs. Not RBI text, not a measurement. Replace with a real recording.",
+ "id": 103,
+ "document_id": "md-specimen-a",
+ "ordinal": 2,
+ "heading_path": [
+  "Chapter VI: Ongoing due diligence",
+  "38. Periodic updation"
+ ],
+ "section_no": null,
+ "text": "[Specimen text, not RBI wording.] Periodic updation of customer identification records shall be carried out at least once in every two years for high risk customers, once in every eight years for medium risk customers and once in every ten years for low risk customers, counted from the date the account was opened or last updated.",
+ "document": {
+  "id": "md-specimen-a",
+  "source_type": "master_direction",
+  "rbi_id": "SPECIMEN-A",
+  "department": "Department of Regulation",
+  "title": "Specimen Master Direction A: Customer due diligence",
+  "reference_no": "SPECIMEN/A/2024",
+  "issued_on": "2024-02-12",
+  "url": "https://www.rbi.org.in/",
+  "pdf_url": null,
+  "fetched_at": "2026-01-01T00:00:00Z",
+  "n_chunks": 4
+ },
+ "prev": "[Specimen text, not RBI wording.] Every regulated entity shall sort its customers into low, medium and high risk categories on the basis of its own assessment, and shall review that categorisation at least once in six months.",
+ "next": "[Specimen text, not RBI wording.] Where the customer's information has not changed, a self-declaration to that effect obtained through a registered email address, registered mobile number or digital channel is sufficient for periodic updation."
+}

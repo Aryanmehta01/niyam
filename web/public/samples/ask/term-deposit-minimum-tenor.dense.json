@@ -1,0 +1,422 @@
+{
+ "_placeholder": true,
+ "_note": "PLACEHOLDER fixture written by web/scripts/make-samples.mjs. Not RBI text, not a measurement. Replace with a real recording.",
+ "question": "What is the minimum tenor of a term deposit?",
+ "config": "dense",
+ "events": [
+  {
+   "t_ms": 98,
+   "event": "stage",
+   "data": {
+    "name": "dense",
+    "hits": [
+     {
+      "chunk_id": 105,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter I: Preliminary",
+       "2. Definitions"
+      ],
+      "score": 0.815,
+      "rank": 1
+     },
+     {
+      "chunk_id": 107,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter II: Term deposits",
+       "7. Premature withdrawal"
+      ],
+      "score": 0.794,
+      "rank": 2
+     },
+     {
+      "chunk_id": 108,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter III: Savings deposits",
+       "9. Interest calculation"
+      ],
+      "score": 0.78,
+      "rank": 3
+     },
+     {
+      "chunk_id": 118,
+      "document_id": "faq-specimen-e",
+      "title": "Specimen FAQ E: Credit and debit cards",
+      "heading_path": [
+       "Q9. How long does closing a card take?"
+      ],
+      "score": 0.745,
+      "rank": 4
+     },
+     {
+      "chunk_id": 113,
+      "document_id": "nt-specimen-d",
+      "title": "Specimen Notification D: Digital lending",
+      "heading_path": [
+       "2. Disbursal and repayment"
+      ],
+      "score": 0.7042,
+      "rank": 5
+     },
+     {
+      "chunk_id": 119,
+      "document_id": "faq-specimen-e",
+      "title": "Specimen FAQ E: Credit and debit cards",
+      "heading_path": [
+       "Q12. What is the liability for a lost card?"
+      ],
+      "score": 0.697,
+      "rank": 6
+     },
+     {
+      "chunk_id": 122,
+      "document_id": "md-specimen-f",
+      "title": "Specimen Master Direction F: Non-banking financial companies",
+      "heading_path": [
+       "Chapter III: Capital",
+       "14. Net owned fund"
+      ],
+      "score": 0.6825,
+      "rank": 7
+     },
+     {
+      "chunk_id": 117,
+      "document_id": "faq-specimen-e",
+      "title": "Specimen FAQ E: Credit and debit cards",
+      "heading_path": [
+       "Q4. Can a card be issued without being asked for?"
+      ],
+      "score": 0.654,
+      "rank": 8
+     },
+     {
+      "chunk_id": 101,
+      "document_id": "md-specimen-a",
+      "title": "Specimen Master Direction A: Customer due diligence",
+      "heading_path": [
+       "Chapter I: Preliminary",
+       "3. Definitions"
+      ],
+      "score": 0.6525,
+      "rank": 9
+     },
+     {
+      "chunk_id": 120,
+      "document_id": "faq-specimen-e",
+      "title": "Specimen FAQ E: Credit and debit cards",
+      "heading_path": [
+       "Q15. Can the billing cycle be changed?"
+      ],
+      "score": 0.6507,
+      "rank": 10
+     },
+     {
+      "chunk_id": 106,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter II: Term deposits",
+       "5. Tenor"
+      ],
+      "score": 0.647,
+      "rank": 11
+     },
+     {
+      "chunk_id": 104,
+      "document_id": "md-specimen-a",
+      "title": "Specimen Master Direction A: Customer due diligence",
+      "heading_path": [
+       "Chapter VI: Ongoing due diligence",
+       "39. No change in information"
+      ],
+      "score": 0.6354,
+      "rank": 12
+     },
+     {
+      "chunk_id": 111,
+      "document_id": "mc-specimen-c",
+      "title": "Specimen Master Circular C: Lending to priority sectors",
+      "heading_path": [
+       "Part B: Categories",
+       "11. Housing"
+      ],
+      "score": 0.6312,
+      "rank": 13
+     },
+     {
+      "chunk_id": 110,
+      "document_id": "mc-specimen-c",
+      "title": "Specimen Master Circular C: Lending to priority sectors",
+      "heading_path": [
+       "Part B: Categories",
+       "8. Small enterprises"
+      ],
+      "score": 0.6233,
+      "rank": 14
+     },
+     {
+      "chunk_id": 121,
+      "document_id": "md-specimen-f",
+      "title": "Specimen Master Direction F: Non-banking financial companies",
+      "heading_path": [
+       "Chapter II: Layers",
+       "6. Classification"
+      ],
+      "score": 0.6176,
+      "rank": 15
+     },
+     {
+      "chunk_id": 124,
+      "document_id": "md-specimen-f",
+      "title": "Specimen Master Direction F: Non-banking financial companies",
+      "heading_path": [
+       "Chapter VII: Governance",
+       "33. Board committees"
+      ],
+      "score": 0.6138,
+      "rank": 16
+     },
+     {
+      "chunk_id": 102,
+      "document_id": "md-specimen-a",
+      "title": "Specimen Master Direction A: Customer due diligence",
+      "heading_path": [
+       "Chapter IV: Risk management",
+       "12. Risk categorisation"
+      ],
+      "score": 0.5965,
+      "rank": 17
+     },
+     {
+      "chunk_id": 115,
+      "document_id": "nt-specimen-d",
+      "title": "Specimen Notification D: Digital lending",
+      "heading_path": [
+       "5. Cooling-off period"
+      ],
+      "score": 0.5912,
+      "rank": 18
+     },
+     {
+      "chunk_id": 103,
+      "document_id": "md-specimen-a",
+      "title": "Specimen Master Direction A: Customer due diligence",
+      "heading_path": [
+       "Chapter VI: Ongoing due diligence",
+       "38. Periodic updation"
+      ],
+      "score": 0.5798,
+      "rank": 19
+     },
+     {
+      "chunk_id": 114,
+      "document_id": "nt-specimen-d",
+      "title": "Specimen Notification D: Digital lending",
+      "heading_path": [
+       "3. Fees"
+      ],
+      "score": 0.5745,
+      "rank": 20
+     }
+    ],
+    "ms": 38
+   }
+  },
+  {
+   "t_ms": 118,
+   "event": "context",
+   "data": {
+    "chunks": [
+     {
+      "chunk_id": 105,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter I: Preliminary",
+       "2. Definitions"
+      ],
+      "score": 0.815,
+      "rank": 1,
+      "source_type": "master_direction",
+      "department": "Department of Regulation",
+      "issued_on": "2023-08-01",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] A term deposit is an interest bearing deposit received by a bank for a fixed period. It includes recurring deposits, cumulative deposits and annuity deposits.",
+      "ranks": {
+       "dense": 1
+      }
+     },
+     {
+      "chunk_id": 107,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter II: Term deposits",
+       "7. Premature withdrawal"
+      ],
+      "score": 0.794,
+      "rank": 2,
+      "source_type": "master_direction",
+      "department": "Department of Regulation",
+      "issued_on": "2023-08-01",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] A bank shall allow premature withdrawal of a term deposit on request and may charge a penalty that it has disclosed to the depositor at the time the deposit was accepted.",
+      "ranks": {
+       "dense": 2
+      }
+     },
+     {
+      "chunk_id": 108,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter III: Savings deposits",
+       "9. Interest calculation"
+      ],
+      "score": 0.78,
+      "rank": 3,
+      "source_type": "master_direction",
+      "department": "Department of Regulation",
+      "issued_on": "2023-08-01",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] Interest on a domestic savings deposit shall be calculated on a daily product basis and credited at quarterly or shorter intervals.",
+      "ranks": {
+       "dense": 3
+      }
+     },
+     {
+      "chunk_id": 118,
+      "document_id": "faq-specimen-e",
+      "title": "Specimen FAQ E: Credit and debit cards",
+      "heading_path": [
+       "Q9. How long does closing a card take?"
+      ],
+      "score": 0.745,
+      "rank": 4,
+      "source_type": "faq",
+      "department": "Department of Payment and Settlement Systems",
+      "issued_on": "2023-04-21",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] A request to close a credit card shall be honoured within seven working days, provided all dues have been paid by the cardholder.",
+      "ranks": {
+       "dense": 4
+      }
+     },
+     {
+      "chunk_id": 113,
+      "document_id": "nt-specimen-d",
+      "title": "Specimen Notification D: Digital lending",
+      "heading_path": [
+       "2. Disbursal and repayment"
+      ],
+      "score": 0.7042,
+      "rank": 5,
+      "source_type": "notification",
+      "department": "Department of Regulation",
+      "issued_on": "2022-09-02",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] Loan disbursals and repayments shall move only between the bank accounts of the borrower and the regulated entity, without passing through a pool account of a lending service provider.",
+      "ranks": {
+       "dense": 5
+      }
+     },
+     {
+      "chunk_id": 119,
+      "document_id": "faq-specimen-e",
+      "title": "Specimen FAQ E: Credit and debit cards",
+      "heading_path": [
+       "Q12. What is the liability for a lost card?"
+      ],
+      "score": 0.697,
+      "rank": 6,
+      "source_type": "faq",
+      "department": "Department of Payment and Settlement Systems",
+      "issued_on": "2023-04-21",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] Once the loss is reported to the issuer, the cardholder is not liable for any transaction made on the card after that report.",
+      "ranks": {
+       "dense": 6
+      }
+     },
+     {
+      "chunk_id": 122,
+      "document_id": "md-specimen-f",
+      "title": "Specimen Master Direction F: Non-banking financial companies",
+      "heading_path": [
+       "Chapter III: Capital",
+       "14. Net owned fund"
+      ],
+      "score": 0.6825,
+      "rank": 7,
+      "source_type": "master_direction",
+      "department": "Department of Supervision",
+      "issued_on": "2023-10-19",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] A company shall hold the minimum net owned fund laid down for its layer before it commences business.",
+      "ranks": {
+       "dense": 7
+      }
+     },
+     {
+      "chunk_id": 117,
+      "document_id": "faq-specimen-e",
+      "title": "Specimen FAQ E: Credit and debit cards",
+      "heading_path": [
+       "Q4. Can a card be issued without being asked for?"
+      ],
+      "score": 0.654,
+      "rank": 8,
+      "source_type": "faq",
+      "department": "Department of Payment and Settlement Systems",
+      "issued_on": "2023-04-21",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] No. An unsolicited card shall not be issued. If one is issued and activated without consent, the issuer reverses the charges and pays a penalty to the recipient.",
+      "ranks": {
+       "dense": 8
+      }
+     }
+    ]
+   }
+  },
+  {
+   "t_ms": 538,
+   "event": "final",
+   "data": {
+    "question": "What is the minimum tenor of a term deposit?",
+    "config": "dense",
+    "abstained": true,
+    "abstain_reason": "not_answerable",
+    "answer_markdown": "",
+    "citations": [],
+    "context_chunk_ids": [
+     105,
+     107,
+     108,
+     118,
+     113,
+     119,
+     122,
+     117
+    ],
+    "timings_ms": {
+     "bm25": 0,
+     "dense": 38,
+     "fuse": 0,
+     "rerank": 0,
+     "generate": 380,
+     "total": 538
+    },
+    "model": "specimen-llm",
+    "usage": {
+     "input_tokens": 0,
+     "output_tokens": 0
+    }
+   }
+  }
+ ]
+}

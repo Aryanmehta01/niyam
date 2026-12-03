@@ -1,0 +1,179 @@
+.viewer {
+  scroll-margin-top: calc(var(--header-h) + 20px);
+}
+
+.empty {
+  font-family: var(--read);
+  font-size: 15.5px;
+  line-height: 1.5;
+  color: var(--ink-2);
+  max-width: 46ch;
+}
+
+.kind {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+.title {
+  margin-top: 6px;
+  font-size: 18px;
+  line-height: 1.2;
+  font-variation-settings: "wght" 720;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+.path {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 0;
+  margin-top: 8px;
+  font-family: var(--mono);
+  font-size: 11px;
+  line-height: 1.45;
+  color: var(--engrave);
+}
+
+.path li + li::before {
+  content: "\203A";
+  margin-inline: 7px;
+  color: var(--ink-3);
+}
+
+.text {
+  margin-top: 14px;
+  padding: 14px 0 2px;
+  border-top: 1px solid var(--ink);
+  font-family: var(--read);
+  font-size: 16px;
+  line-height: 1.58;
+  font-variation-settings: "opsz" 16;
+  max-height: min(52vh, 460px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--ink-3) transparent;
+}
+
+.text > * + * {
+  margin-top: 0.75em;
+}
+
+.around {
+  color: var(--ink-3);
+  font-size: 0.92em;
+  /* Neighbouring passages are context, not the citation: clamp them. */
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.chunk {
+  color: var(--ink);
+  padding-left: 12px;
+  border-left: 2px solid var(--engrave);
+}
+
+.loading {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+/* The verified span: a ruled double underline in banknote green, drawn left to right. */
+.quote {
+  color: inherit;
+  background-color: transparent;
+  background-image: linear-gradient(var(--verify-12), var(--verify-12)), linear-gradient(var(--verify), var(--verify)),
+    linear-gradient(var(--verify), var(--verify));
+  background-repeat: no-repeat;
+  background-position: 0 0, 0 calc(100% - 3px), 0 100%;
+  background-size: 100% 100%, 100% 1px, 100% 1.5px;
+  padding-bottom: 4px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  animation: rule 0.8s var(--ease-out) 0.1s backwards;
+}
+
+@keyframes rule {
+  from {
+    background-size: 0% 100%, 0% 1px, 0% 1.5px;
+  }
+}
+
+.verdict {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  margin-top: 12px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  line-height: 1.5;
+  letter-spacing: 0.03em;
+  color: var(--verify);
+}
+
+.verdict svg {
+  flex: none;
+  transform: translateY(1px);
+}
+
+.verdict q {
+  font-family: var(--read);
+  font-size: 13px;
+  letter-spacing: 0;
+  color: var(--ink);
+}
+
+.foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-top: 14px;
+  padding-top: 11px;
+  border-top: var(--hair) solid var(--ink);
+}
+
+.open,
+.unpin {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  font-variation-settings: "wght" 650;
+  transition: color 0.2s;
+}
+
+.unpin {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+@media (hover: hover) {
+  .open:hover,
+  .unpin:hover {
+    color: var(--seal);
+  }
+}
+
+.superseded {
+  margin-top: 12px;
+  padding: 8px 10px;
+  border: 1px solid var(--seal);
+  font-family: var(--mono);
+  font-size: 10.5px;
+  line-height: 1.45;
+  letter-spacing: 0.03em;
+  color: var(--seal);
+}

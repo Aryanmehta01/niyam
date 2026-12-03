@@ -1,0 +1,454 @@
+.abstention {
+  min-width: 0;
+}
+
+.empty {
+  padding: 16px 0;
+  border-top: var(--hair) solid var(--night-ink-3);
+  font-family: var(--read);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--night-ink-2);
+  max-width: 56ch;
+}
+
+/* ---------- one card per configuration that answered ---------- */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--gap);
+  row-gap: 28px;
+}
+
+.cards[data-n="1"] {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.card {
+  min-width: 0;
+}
+
+.cardHead {
+  display: grid;
+  gap: 2px;
+  padding: 9px 0 10px;
+  border-top: 1px solid var(--night-ink);
+  border-bottom: var(--hair) solid var(--night-ink-3);
+}
+
+.cardCode {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  color: var(--night-ink-3);
+}
+
+.cardName {
+  font-size: 17px;
+  line-height: 1.15;
+  font-variation-settings: "wght" 780;
+  font-weight: inherit;
+  letter-spacing: -0.02em;
+}
+
+.rates {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 12px;
+  padding: 12px 0 14px;
+}
+
+.rates div {
+  display: grid;
+  gap: 2px;
+  align-content: start;
+  min-width: 0;
+}
+
+.rates dt {
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--night-ink-3);
+  white-space: nowrap;
+}
+
+.rates dd {
+  font-size: clamp(24px, 2.3vw, 34px);
+  line-height: 1.05;
+  font-variation-settings: "wght" 700;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+}
+
+.rates dd small {
+  margin-left: 2px;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0;
+  font-variation-settings: normal;
+  color: var(--night-ink-3);
+}
+
+.rates .rateCi {
+  font-family: var(--mono);
+  font-size: 10px;
+  line-height: 1.4;
+  font-variation-settings: normal;
+  letter-spacing: 0;
+  color: var(--night-ink-3);
+  white-space: normal;
+}
+
+/* ---------- confusion counts ---------- */
+
+.confusion {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+}
+
+.confusion th {
+  font-family: var(--mono);
+  font-size: 9.5px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--night-ink-2);
+  text-align: left;
+}
+
+.confusion thead td {
+  width: 27%;
+}
+
+.confusion thead th {
+  padding: 0 0 6px 8px;
+}
+
+.confusion tbody th {
+  padding-right: 8px;
+  overflow-wrap: anywhere;
+}
+
+.confusion tbody td {
+  position: relative;
+  height: 74px;
+  padding: 8px;
+  vertical-align: bottom;
+  border: var(--hair) solid var(--night-ink-3);
+  /* Engraved density: the more questions in a cell, the closer the lines. */
+  background-image: repeating-linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--engrave-on-night) calc(var(--ink, 1) * 50%), transparent) 0 0.9px,
+    transparent 0.9px var(--pitch, 6px)
+  );
+}
+
+.confusion tbody tr + tr td {
+  border-top: 0;
+}
+
+.confusion tbody td + td {
+  border-left: 0;
+}
+
+.confusion b,
+.confusion small {
+  display: table;
+  background: var(--night);
+}
+
+.confusion b {
+  padding: 1px 5px 0 3px;
+  font-family: var(--mono);
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.confusion small {
+  padding: 2px 5px 1px 3px;
+  font-family: var(--mono);
+  font-size: 9.5px;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+}
+
+.confusion td[data-tone="ok"] small {
+  color: var(--verify-on-night);
+}
+
+.confusion td[data-tone="bad"] small {
+  color: var(--seal-on-night);
+}
+
+.cardNote {
+  margin-top: 8px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  line-height: 1.5;
+  color: var(--night-ink-3);
+}
+
+/* ---------- calibration ---------- */
+
+.calibration {
+  margin-top: 34px;
+  padding-top: 10px;
+  border-top: 1px solid var(--night-ink-3);
+}
+
+.calHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 17px;
+  font-variation-settings: "wght" 760;
+  letter-spacing: -0.02em;
+}
+
+.calHead span {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  font-variation-settings: normal;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--night-ink-3);
+}
+
+.calHead b {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--seal-on-night);
+}
+
+.calRule {
+  margin-top: 6px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  line-height: 1.5;
+  color: var(--night-ink-2);
+}
+
+.chart {
+  margin-top: 14px;
+}
+
+.chartWrap {
+  position: relative;
+}
+
+.svg {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+}
+
+.grid,
+.gridEdge {
+  stroke: var(--night-3);
+  stroke-width: 1;
+  shape-rendering: crispEdges;
+}
+
+.gridEdge {
+  stroke: var(--night-ink-3);
+}
+
+.axis {
+  font-family: var(--mono);
+  font-size: 10px;
+  fill: var(--night-ink-3);
+}
+
+.chosen line {
+  stroke: var(--seal-on-night);
+  stroke-width: 1;
+  shape-rendering: crispEdges;
+}
+
+.chosen text {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  fill: var(--seal-on-night);
+}
+
+.sPrecision {
+  color: var(--night-ink);
+}
+
+.sRecall {
+  color: var(--engrave-on-night);
+}
+
+.sFalse {
+  color: var(--night-ink-3);
+}
+
+.line {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 1.1s var(--ease-in-out) var(--d, 0ms);
+}
+
+.chart[data-in="true"] .line {
+  stroke-dashoffset: 0;
+}
+
+.dot {
+  fill: currentColor;
+  stroke: var(--night);
+  stroke-width: 1;
+  opacity: 0;
+  transition: opacity 0.4s calc(0.6s + var(--d, 0ms));
+}
+
+.leader {
+  stroke: currentColor;
+  stroke-width: 0.75;
+  opacity: 0;
+  transition: opacity 0.4s 1s;
+}
+
+.chart[data-in="true"] .dot {
+  opacity: 1;
+}
+
+.chart[data-in="true"] .leader {
+  opacity: 0.6;
+}
+
+.endLabel {
+  position: absolute;
+  transform: translateY(-50%);
+  font-family: var(--mono);
+  font-size: 10.5px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.endLabel b {
+  font-weight: 400;
+  color: var(--night-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.endLabel.sFalse {
+  color: var(--night-ink-2);
+}
+
+.chartCaption {
+  margin-top: 8px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  line-height: 1.5;
+  color: var(--night-ink-2);
+}
+
+.chartCaption span {
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--seal-on-night);
+  margin-right: 8px;
+}
+
+.calScroll {
+  /* Positioned, so visually hidden text inside the cells is clipped with them instead of widening the page. */
+  position: relative;
+  margin-top: 14px;
+  max-height: 268px;
+  overflow: auto;
+  border-top: var(--hair) solid var(--night-ink-3);
+  border-bottom: var(--hair) solid var(--night-ink-3);
+  scrollbar-color: var(--night-ink-3) var(--night);
+  scrollbar-width: thin;
+}
+
+.calScroll:focus-visible {
+  outline-offset: -2px;
+}
+
+.calTable {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-family: var(--mono);
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.calTable th,
+.calTable td {
+  height: 28px;
+  padding: 0 10px 0 0;
+  text-align: right;
+  font-weight: 400;
+  white-space: nowrap;
+  border-bottom: var(--hair) solid var(--night-3);
+  color: var(--night-ink-2);
+}
+
+.calTable th:first-child {
+  text-align: left;
+  padding-left: 8px;
+  color: var(--night-ink);
+}
+
+.calTable thead th {
+  position: sticky;
+  top: 0;
+  background: var(--night);
+  font-size: 9.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--night-ink-3);
+  border-bottom-color: var(--night-ink-3);
+}
+
+.calTable thead th:first-child {
+  color: var(--night-ink-3);
+}
+
+.calTable tr[data-on] th,
+.calTable tr[data-on] td {
+  background: var(--night-2);
+  color: var(--night-ink);
+}
+
+.calTable tr[data-on] th {
+  /* A rule on the leading edge, not a shadow. */
+  box-shadow: inset 2px 0 0 var(--seal-on-night);
+}
+
+.chosenTag {
+  margin-left: 10px;
+  font-size: 9.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--seal-on-night);
+}
+
+@media (max-width: 1100px) and (min-width: 641px) {
+  .confusion tbody td {
+    height: 84px;
+  }
+}
+
+@media (max-width: 520px) {
+  .cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

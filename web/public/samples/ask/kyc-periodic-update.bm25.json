@@ -1,0 +1,425 @@
+{
+ "_placeholder": true,
+ "_note": "PLACEHOLDER fixture written by web/scripts/make-samples.mjs. Not RBI text, not a measurement. Replace with a real recording.",
+ "question": "How often must a bank update KYC for a high-risk customer?",
+ "config": "bm25",
+ "events": [
+  {
+   "t_ms": 74,
+   "event": "stage",
+   "data": {
+    "name": "bm25",
+    "hits": [
+     {
+      "chunk_id": 123,
+      "document_id": "md-specimen-f",
+      "title": "Specimen Master Direction F: Non-banking financial companies",
+      "heading_path": [
+       "Chapter V: Customer identification",
+       "27. Updating records"
+      ],
+      "score": 19.1,
+      "rank": 1
+     },
+     {
+      "chunk_id": 102,
+      "document_id": "md-specimen-a",
+      "title": "Specimen Master Direction A: Customer due diligence",
+      "heading_path": [
+       "Chapter IV: Risk management",
+       "12. Risk categorisation"
+      ],
+      "score": 18.2,
+      "rank": 2
+     },
+     {
+      "chunk_id": 101,
+      "document_id": "md-specimen-a",
+      "title": "Specimen Master Direction A: Customer due diligence",
+      "heading_path": [
+       "Chapter I: Preliminary",
+       "3. Definitions"
+      ],
+      "score": 14.6,
+      "rank": 3
+     },
+     {
+      "chunk_id": 104,
+      "document_id": "md-specimen-a",
+      "title": "Specimen Master Direction A: Customer due diligence",
+      "heading_path": [
+       "Chapter VI: Ongoing due diligence",
+       "39. No change in information"
+      ],
+      "score": 12.8,
+      "rank": 4
+     },
+     {
+      "chunk_id": 103,
+      "document_id": "md-specimen-a",
+      "title": "Specimen Master Direction A: Customer due diligence",
+      "heading_path": [
+       "Chapter VI: Ongoing due diligence",
+       "38. Periodic updation"
+      ],
+      "score": 11.36,
+      "rank": 5
+     },
+     {
+      "chunk_id": 117,
+      "document_id": "faq-specimen-e",
+      "title": "Specimen FAQ E: Credit and debit cards",
+      "heading_path": [
+       "Q4. Can a card be issued without being asked for?"
+      ],
+      "score": 10.9568,
+      "rank": 6
+     },
+     {
+      "chunk_id": 105,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter I: Preliminary",
+       "2. Definitions"
+      ],
+      "score": 9.3746,
+      "rank": 7
+     },
+     {
+      "chunk_id": 106,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter II: Term deposits",
+       "5. Tenor"
+      ],
+      "score": 8.0746,
+      "rank": 8
+     },
+     {
+      "chunk_id": 114,
+      "document_id": "nt-specimen-d",
+      "title": "Specimen Notification D: Digital lending",
+      "heading_path": [
+       "3. Fees"
+      ],
+      "score": 7.9535,
+      "rank": 9
+     },
+     {
+      "chunk_id": 112,
+      "document_id": "mc-specimen-c",
+      "title": "Specimen Master Circular C: Lending to priority sectors",
+      "heading_path": [
+       "Part C: Monitoring",
+       "15. Shortfall"
+      ],
+      "score": 7.3417,
+      "rank": 10
+     },
+     {
+      "chunk_id": 121,
+      "document_id": "md-specimen-f",
+      "title": "Specimen Master Direction F: Non-banking financial companies",
+      "heading_path": [
+       "Chapter II: Layers",
+       "6. Classification"
+      ],
+      "score": 7.2248,
+      "rank": 11
+     },
+     {
+      "chunk_id": 115,
+      "document_id": "nt-specimen-d",
+      "title": "Specimen Notification D: Digital lending",
+      "heading_path": [
+       "5. Cooling-off period"
+      ],
+      "score": 7.0817,
+      "rank": 12
+     },
+     {
+      "chunk_id": 107,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter II: Term deposits",
+       "7. Premature withdrawal"
+      ],
+      "score": 6.9345,
+      "rank": 13
+     },
+     {
+      "chunk_id": 124,
+      "document_id": "md-specimen-f",
+      "title": "Specimen Master Direction F: Non-banking financial companies",
+      "heading_path": [
+       "Chapter VII: Governance",
+       "33. Board committees"
+      ],
+      "score": 6.8352,
+      "rank": 14
+     },
+     {
+      "chunk_id": 108,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter III: Savings deposits",
+       "9. Interest calculation"
+      ],
+      "score": 6.8171,
+      "rank": 15
+     },
+     {
+      "chunk_id": 116,
+      "document_id": "nt-specimen-d",
+      "title": "Specimen Notification D: Digital lending",
+      "heading_path": [
+       "7. Key fact statement"
+      ],
+      "score": 6.1239,
+      "rank": 16
+     },
+     {
+      "chunk_id": 119,
+      "document_id": "faq-specimen-e",
+      "title": "Specimen FAQ E: Credit and debit cards",
+      "heading_path": [
+       "Q12. What is the liability for a lost card?"
+      ],
+      "score": 6.0801,
+      "rank": 17
+     },
+     {
+      "chunk_id": 120,
+      "document_id": "faq-specimen-e",
+      "title": "Specimen FAQ E: Credit and debit cards",
+      "heading_path": [
+       "Q15. Can the billing cycle be changed?"
+      ],
+      "score": 5.8769,
+      "rank": 18
+     },
+     {
+      "chunk_id": 109,
+      "document_id": "mc-specimen-c",
+      "title": "Specimen Master Circular C: Lending to priority sectors",
+      "heading_path": [
+       "Part A: Targets",
+       "4. Overall target"
+      ],
+      "score": 4.6582,
+      "rank": 19
+     },
+     {
+      "chunk_id": 122,
+      "document_id": "md-specimen-f",
+      "title": "Specimen Master Direction F: Non-banking financial companies",
+      "heading_path": [
+       "Chapter III: Capital",
+       "14. Net owned fund"
+      ],
+      "score": 4.0647,
+      "rank": 20
+     }
+    ],
+    "ms": 14
+   }
+  },
+  {
+   "t_ms": 94,
+   "event": "context",
+   "data": {
+    "chunks": [
+     {
+      "chunk_id": 123,
+      "document_id": "md-specimen-f",
+      "title": "Specimen Master Direction F: Non-banking financial companies",
+      "heading_path": [
+       "Chapter V: Customer identification",
+       "27. Updating records"
+      ],
+      "score": 19.1,
+      "rank": 1,
+      "source_type": "master_direction",
+      "department": "Department of Supervision",
+      "issued_on": "2023-10-19",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] A company shall keep the identification records of its customers up to date and shall apply the same periodicity as is laid down for banks.",
+      "ranks": {
+       "bm25": 1
+      }
+     },
+     {
+      "chunk_id": 102,
+      "document_id": "md-specimen-a",
+      "title": "Specimen Master Direction A: Customer due diligence",
+      "heading_path": [
+       "Chapter IV: Risk management",
+       "12. Risk categorisation"
+      ],
+      "score": 18.2,
+      "rank": 2,
+      "source_type": "master_direction",
+      "department": "Department of Regulation",
+      "issued_on": "2024-02-12",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] Every regulated entity shall sort its customers into low, medium and high risk categories on the basis of its own assessment, and shall review that categorisation at least once in six months.",
+      "ranks": {
+       "bm25": 2
+      }
+     },
+     {
+      "chunk_id": 101,
+      "document_id": "md-specimen-a",
+      "title": "Specimen Master Direction A: Customer due diligence",
+      "heading_path": [
+       "Chapter I: Preliminary",
+       "3. Definitions"
+      ],
+      "score": 14.6,
+      "rank": 3,
+      "source_type": "master_direction",
+      "department": "Department of Regulation",
+      "issued_on": "2024-02-12",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] A customer is a person who opens an account with a regulated entity or on whose behalf an account is operated. A beneficial owner is the natural person who ultimately owns or controls the customer.",
+      "ranks": {
+       "bm25": 3
+      }
+     },
+     {
+      "chunk_id": 104,
+      "document_id": "md-specimen-a",
+      "title": "Specimen Master Direction A: Customer due diligence",
+      "heading_path": [
+       "Chapter VI: Ongoing due diligence",
+       "39. No change in information"
+      ],
+      "score": 12.8,
+      "rank": 4,
+      "source_type": "master_direction",
+      "department": "Department of Regulation",
+      "issued_on": "2024-02-12",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] Where the customer's information has not changed, a self-declaration to that effect obtained through a registered email address, registered mobile number or digital channel is sufficient for periodic updation.",
+      "ranks": {
+       "bm25": 4
+      }
+     },
+     {
+      "chunk_id": 117,
+      "document_id": "faq-specimen-e",
+      "title": "Specimen FAQ E: Credit and debit cards",
+      "heading_path": [
+       "Q4. Can a card be issued without being asked for?"
+      ],
+      "score": 10.9568,
+      "rank": 5,
+      "source_type": "faq",
+      "department": "Department of Payment and Settlement Systems",
+      "issued_on": "2023-04-21",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] No. An unsolicited card shall not be issued. If one is issued and activated without consent, the issuer reverses the charges and pays a penalty to the recipient.",
+      "ranks": {
+       "bm25": 6
+      }
+     },
+     {
+      "chunk_id": 105,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter I: Preliminary",
+       "2. Definitions"
+      ],
+      "score": 9.3746,
+      "rank": 6,
+      "source_type": "master_direction",
+      "department": "Department of Regulation",
+      "issued_on": "2023-08-01",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] A term deposit is an interest bearing deposit received by a bank for a fixed period. It includes recurring deposits, cumulative deposits and annuity deposits.",
+      "ranks": {
+       "bm25": 7
+      }
+     },
+     {
+      "chunk_id": 106,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter II: Term deposits",
+       "5. Tenor"
+      ],
+      "score": 8.0746,
+      "rank": 7,
+      "source_type": "master_direction",
+      "department": "Department of Regulation",
+      "issued_on": "2023-08-01",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] The minimum tenor of a term deposit shall be seven days. A bank may, at its discretion, decline to accept a term deposit for a period longer than ten years.",
+      "ranks": {
+       "bm25": 8
+      }
+     },
+     {
+      "chunk_id": 114,
+      "document_id": "nt-specimen-d",
+      "title": "Specimen Notification D: Digital lending",
+      "heading_path": [
+       "3. Fees"
+      ],
+      "score": 7.9535,
+      "rank": 8,
+      "source_type": "notification",
+      "department": "Department of Regulation",
+      "issued_on": "2022-09-02",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] Fees payable to a lending service provider shall be paid by the regulated entity and shall not be charged to the borrower.",
+      "ranks": {
+       "bm25": 9
+      }
+     }
+    ]
+   }
+  },
+  {
+   "t_ms": 514,
+   "event": "final",
+   "data": {
+    "question": "How often must a bank update KYC for a high-risk customer?",
+    "config": "bm25",
+    "abstained": true,
+    "abstain_reason": "not_answerable",
+    "answer_markdown": "",
+    "citations": [],
+    "context_chunk_ids": [
+     123,
+     102,
+     101,
+     104,
+     117,
+     105,
+     106,
+     114
+    ],
+    "timings_ms": {
+     "bm25": 14,
+     "dense": 0,
+     "fuse": 0,
+     "rerank": 0,
+     "generate": 380,
+     "total": 514
+    },
+    "model": "specimen-llm",
+    "usage": {
+     "input_tokens": 0,
+     "output_tokens": 0
+    }
+   }
+  }
+ ]
+}

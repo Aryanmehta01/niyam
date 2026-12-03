@@ -1,0 +1,357 @@
+.race {
+  --row: 44px;
+  --lane-gap: clamp(22px, 2.6vw, 40px);
+  min-width: 0;
+}
+
+.scroller {
+  min-width: 0;
+}
+
+.body {
+  position: relative;
+  display: grid;
+  /* Arms are narrow ledgers; the last lane, which feeds the model, gets the room. */
+  grid-template-columns: repeat(calc(var(--lanes) - 1), minmax(0, 1fr)) minmax(0, 1.45fr);
+  column-gap: var(--lane-gap);
+}
+
+.race[data-lanes="1"] .body {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.threads {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.thread {
+  fill: none;
+  stroke: var(--engrave);
+  stroke-width: 0.75;
+  opacity: 0.28;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+  animation: draw 0.7s var(--ease-in-out) 0.55s backwards;
+  transition: opacity 0.25s, stroke 0.25s, stroke-width 0.25s;
+}
+
+.thread[data-into="dense"] {
+  animation-delay: 0.45s;
+}
+
+.thread[data-into="fused"] {
+  animation-delay: 0.15s;
+}
+
+.thread[data-into="reranked"] {
+  animation-delay: 0.2s;
+}
+
+.threadSkip {
+  stroke-dasharray: 0.012 0.012;
+  animation: none;
+}
+
+.threadCtx {
+  opacity: 0.75;
+  stroke-width: 1;
+}
+
+.threadOn {
+  stroke: var(--seal);
+  stroke-width: 1.5;
+  opacity: 1;
+}
+
+@keyframes draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+
+/* ---------- lane ---------- */
+
+.lane {
+  min-width: 0;
+}
+
+.head {
+  /* Fixed height: rows must line up across lanes or the threads lie. */
+  height: 54px;
+  overflow: hidden;
+  border-top: 1px solid var(--ink);
+  padding: 8px 0 0;
+  border-bottom: var(--hair) solid var(--ink);
+}
+
+.title {
+  font-size: 14px;
+  line-height: 1.2;
+  font-variation-settings: "wght" 500;
+  letter-spacing: 0.01em;
+  color: var(--ink-2);
+  transition: font-variation-settings 0.5s var(--ease-press), letter-spacing 0.5s var(--ease-press), color 0.3s;
+}
+
+.lane[data-revealed="true"] .title {
+  font-variation-settings: "wght" 800;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.sub {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 3px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+
+.sub > span:first-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ms {
+  color: var(--ink);
+}
+
+.row {
+  height: var(--row);
+  border-bottom: var(--hair) solid var(--paper-3);
+}
+
+.gapRow {
+  margin-top: 14px;
+  border-top: var(--hair) dashed var(--ink-3);
+}
+
+.blank {
+  display: flex;
+  align-items: center;
+  padding-left: 7px;
+}
+
+.blank .rank {
+  color: var(--paper-3);
+}
+
+.foot {
+  padding-top: 7px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ---------- slip ---------- */
+
+.slip {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 8px;
+  width: 100%;
+  height: calc(var(--row) - 5px);
+  margin-top: 2px;
+  padding: 0 7px;
+  text-align: left;
+  background: var(--paper);
+  border: var(--hair) solid var(--ink-2);
+  transition: border-color 0.2s, background-color 0.2s, opacity 0.3s, box-shadow 0.2s;
+}
+
+.slip[data-dim] {
+  opacity: 0.42;
+}
+
+.slip[data-on],
+.slip:focus-visible {
+  border-color: var(--seal);
+  /* A second rule inside the first, not a shadow. */
+  box-shadow: inset 0 0 0 1px var(--seal);
+  opacity: 1;
+  z-index: 2;
+}
+
+.slip[data-pinned] {
+  background: var(--paper-2);
+}
+
+.slip[data-ctx] {
+  border-color: var(--ink);
+  border-width: 1px;
+}
+
+.rank {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: var(--ink-2);
+}
+
+.text {
+  display: grid;
+  min-width: 0;
+  row-gap: 1px;
+}
+
+.sec,
+.doc {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sec {
+  font-size: 12.5px;
+  line-height: 1.25;
+  font-variation-settings: "wght" 620;
+  letter-spacing: -0.005em;
+  color: var(--ink);
+}
+
+.doc {
+  font-family: var(--mono);
+  font-size: 9.5px;
+  line-height: 1.3;
+  color: var(--ink-2);
+}
+
+.from {
+  letter-spacing: 0.02em;
+}
+
+.nums {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: var(--ink);
+}
+
+.delta {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  min-width: 24px;
+  color: var(--ink-2);
+}
+
+.delta[data-dir="up"] {
+  color: var(--seal);
+}
+
+.bar {
+  position: absolute;
+  left: -0.5px;
+  bottom: -0.5px;
+  height: 2px;
+  background: var(--engrave);
+  max-width: calc(100% + 1px);
+}
+
+.final .slip {
+  padding-right: 46px;
+}
+
+/* Lanes are narrow: the numbers sit on the second line so the section title keeps the width. */
+.slip {
+  grid-template-columns: auto minmax(0, 1fr);
+}
+
+.nums {
+  position: absolute;
+  right: 7px;
+  bottom: 5px;
+  font-size: 9.5px;
+  line-height: 1.3;
+}
+
+.doc {
+  padding-right: 42px;
+}
+
+.final .nums {
+  right: 48px;
+}
+
+.final .doc {
+  padding-right: 64px;
+}
+
+.stamp {
+  position: absolute;
+  right: 3px;
+  top: 50%;
+  margin-top: -19px;
+  transform: rotate(-11deg);
+  pointer-events: none;
+  mix-blend-mode: multiply;
+}
+
+/* Tablet and down: the arm lanes lose their second line of text before anything else. */
+@media (max-width: 1100px) {
+  .race {
+    --row: 42px;
+  }
+}
+
+/*
+ * Phone: four lanes of text cannot fit in 360px. The arms become rank rails (a rank number per
+ * cell, still joined by threads) and the last lane keeps its full slips.
+ */
+@media (max-width: 640px) {
+  .race {
+    --lane-gap: 14px;
+  }
+
+  .body {
+    grid-template-columns: repeat(calc(var(--lanes) - 1), 38px) minmax(0, 1fr);
+  }
+
+  .lane:not(.final) .slip {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    padding: 0;
+  }
+
+  .lane:not(.final) .text,
+  .lane:not(.final) .nums,
+  .lane:not(.final) .sub > span:first-child,
+  .lane:not(.final) .foot {
+    display: none;
+  }
+
+  .lane:not(.final) .title {
+    font-size: 10.5px;
+    overflow: hidden;
+    text-overflow: clip;
+    white-space: nowrap;
+  }
+
+  .lane:not(.final) .sub {
+    font-size: 8.5px;
+    letter-spacing: 0;
+  }
+
+  .lane:not(.final) .blank {
+    justify-content: center;
+    padding: 0;
+  }
+}

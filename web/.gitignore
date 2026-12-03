@@ -1,0 +1,11 @@
+node_modules
+node_modules/
+*.nosync
+.next
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env.*
+!.env.example

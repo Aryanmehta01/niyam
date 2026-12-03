@@ -1,0 +1,53 @@
+{
+ "_placeholder": true,
+ "_note": "PLACEHOLDER fixture written by web/scripts/make-samples.mjs. Not RBI text, not a measurement. Replace with a real recording.",
+ "id": "md-specimen-f",
+ "source_type": "master_direction",
+ "rbi_id": "SPECIMEN-F",
+ "department": "Department of Supervision",
+ "title": "Specimen Master Direction F: Non-banking financial companies",
+ "reference_no": "SPECIMEN/F/2023",
+ "issued_on": "2023-10-19",
+ "url": "https://www.rbi.org.in/",
+ "pdf_url": null,
+ "fetched_at": "2026-01-01T00:00:00Z",
+ "n_chunks": 4,
+ "chunks": [
+  {
+   "id": 121,
+   "ordinal": 0,
+   "heading_path": [
+    "Chapter II: Layers",
+    "6. Classification"
+   ],
+   "text": "[Specimen text, not RBI wording.] Non-banking financial companies are placed in a base, middle, upper or top layer according to their size, activity and perceived riskiness."
+  },
+  {
+   "id": 122,
+   "ordinal": 1,
+   "heading_path": [
+    "Chapter III: Capital",
+    "14. Net owned fund"
+   ],
+   "text": "[Specimen text, not RBI wording.] A company shall hold the minimum net owned fund laid down for its layer before it commences business."
+  },
+  {
+   "id": 123,
+   "ordinal": 2,
+   "heading_path": [
+    "Chapter V: Customer identification",
+    "27. Updating records"
+   ],
+   "text": "[Specimen text, not RBI wording.] A company shall keep the identification records of its customers up to date and shall apply the same periodicity as is laid down for banks."
+  },
+  {
+   "id": 124,
+   "ordinal": 3,
+   "heading_path": [
+    "Chapter VII: Governance",
+    "33. Board committees"
+   ],
+   "text": "[Specimen text, not RBI wording.] A company in the middle layer or above shall constitute an audit committee and a risk management committee of the board."
+  }
+ ]
+}

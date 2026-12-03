@@ -1,0 +1,669 @@
+.page {
+  padding-top: clamp(20px, 3vw, 44px);
+  padding-bottom: clamp(56px, 8vw, 120px);
+}
+
+/* ---------- hero ---------- */
+
+.heroGrid {
+  padding-top: clamp(18px, 2.4vw, 36px);
+  row-gap: 28px;
+  align-items: end;
+}
+
+.h1 {
+  grid-column: 1 / span 8;
+  font-size: clamp(44px, 8.2vw, 144px);
+  --press-to: 840;
+  --press-track: -0.045em;
+}
+
+.heroSide {
+  grid-column: 9 / -1;
+  --rise-delay: 0.25s;
+  display: grid;
+  gap: 22px;
+  padding-bottom: 0.5em;
+}
+
+.lede {
+  font-family: var(--read);
+  font-size: clamp(16px, 1.22vw, 18.5px);
+  line-height: 1.5;
+  color: var(--ink-2);
+  max-width: 46ch;
+}
+
+/* ---------- current models ---------- */
+
+.modelsHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-top: 1px solid var(--ink);
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.modelList div {
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr);
+  column-gap: 12px;
+  padding: 8px 0;
+  border-top: var(--hair) solid var(--ink-3);
+}
+
+.modelList dt {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  line-height: 1.6;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+.modelList dd {
+  display: grid;
+  gap: 1px;
+  min-width: 0;
+}
+
+.modelList b {
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.modelList span {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  line-height: 1.4;
+  color: var(--ink-2);
+}
+
+.modelsFoot {
+  padding-top: 8px;
+  border-top: var(--hair) solid var(--ink-3);
+  font-family: var(--mono);
+  font-size: 10px;
+  line-height: 1.5;
+  letter-spacing: 0.03em;
+  color: var(--ink-2);
+}
+
+.modelsFoot code {
+  font: inherit;
+  color: var(--ink);
+}
+
+/* ---------- figure ---------- */
+
+.figureSection {
+  padding-top: clamp(44px, 6vw, 96px);
+}
+
+.figure {
+  padding-top: clamp(16px, 2vw, 28px);
+}
+
+/* ---------- mechanism sections ---------- */
+
+.section {
+  padding-top: clamp(56px, 7.5vw, 124px);
+  scroll-margin-top: var(--header-h);
+}
+
+.sectionGrid {
+  padding-top: clamp(16px, 2vw, 28px);
+  row-gap: 22px;
+  align-items: start;
+}
+
+.h2 {
+  grid-column: 1 / span 5;
+  font-size: clamp(30px, 3.9vw, 64px);
+  line-height: 0.98;
+  font-variation-settings: "wght" 800;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+.sectionBody {
+  grid-column: 7 / -1;
+  min-width: 0;
+}
+
+.prose {
+  font-family: var(--read);
+  font-size: clamp(17px, 1.3vw, 20px);
+  line-height: 1.52;
+  font-variation-settings: "opsz" 20;
+  max-width: 62ch;
+  text-wrap: pretty;
+}
+
+.prose code,
+.ledger code,
+.steps code {
+  font-family: var(--mono);
+  font-size: 0.8em;
+  background: var(--paper-2);
+  padding: 1px 4px;
+}
+
+.path {
+  font-family: var(--mono);
+  font-size: 0.74em;
+  color: var(--engrave);
+  white-space: nowrap;
+}
+
+.notFound {
+  font-family: var(--ui);
+  font-size: 0.82em;
+  font-variation-settings: "wght" 800;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+.ledger {
+  margin-top: clamp(22px, 2.4vw, 34px);
+  border-top: 1px solid var(--ink);
+}
+
+.ledger div {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  column-gap: var(--gap);
+  padding: 11px 0 12px;
+  border-bottom: var(--hair) solid var(--ink-3);
+}
+
+.ledger dt {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  line-height: 1.75;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+.ledger dd {
+  font-size: 15.5px;
+  line-height: 1.42;
+  max-width: 58ch;
+}
+
+/* ---------- chunk gauge ---------- */
+
+.gauge {
+  margin-top: clamp(26px, 3vw, 40px);
+  /* Room for the last label, which is centred on the right-hand end. */
+  padding-right: 22px;
+}
+
+.gaugeBar {
+  position: relative;
+  height: 26px;
+  border: 1px solid var(--engrave);
+  background: repeating-linear-gradient(135deg, var(--engrave) 0 1px, transparent 1px 4px);
+}
+
+.gaugeMerge {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: var(--paper);
+  border-right: 1px dashed var(--engrave);
+}
+
+.gaugeTarget {
+  position: absolute;
+  top: -7px;
+  bottom: -7px;
+  width: 0;
+  border-left: 2px solid var(--seal);
+}
+
+.gaugeMarks {
+  position: relative;
+  height: 50px;
+  margin-top: 10px;
+}
+
+.gaugeMarks li {
+  position: absolute;
+  top: 0;
+  display: grid;
+  gap: 2px;
+  font-family: var(--mono);
+  font-size: 10px;
+  line-height: 1.3;
+  color: var(--ink-2);
+  max-width: 130px;
+}
+
+.gaugeMarks li[data-key],
+.gaugeMarks li[data-end] {
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.gaugeMarks li[data-end] {
+  transform: translateX(-100%);
+  text-align: right;
+  margin-left: 22px;
+}
+
+.gaugeMarks b {
+  font-family: var(--ui);
+  font-size: 19px;
+  line-height: 1;
+  font-variation-settings: "wght" 760;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.gaugeMarks li[data-key] b {
+  color: var(--seal);
+}
+
+.gaugeCaption {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+/* ---------- configurations ---------- */
+
+.configs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: clamp(24px, 2.6vw, 38px);
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+}
+
+/* Each column shares the row tracks, so the four step lists line up whatever the names wrap to. */
+.config {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 5;
+  row-gap: 0;
+  justify-items: start;
+  min-width: 0;
+  padding: 12px 14px 14px 0;
+}
+
+.configSteps {
+  justify-self: stretch;
+}
+
+.config + .config {
+  padding-left: 14px;
+  border-left: var(--hair) solid var(--ink-3);
+}
+
+.configCode {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  color: var(--ink-2);
+}
+
+.config[data-default] .configCode {
+  color: var(--seal);
+}
+
+.configName {
+  margin-top: 3px;
+  font-size: clamp(17px, 1.5vw, 22px);
+  line-height: 1.08;
+  font-variation-settings: "wght" 560;
+  letter-spacing: -0.012em;
+}
+
+.config[data-default] .configName {
+  font-variation-settings: "wght" 880;
+  letter-spacing: -0.035em;
+}
+
+.configBlurb {
+  margin-top: 7px;
+  font-size: 12.5px;
+  line-height: 1.38;
+  color: var(--ink-2);
+  padding-bottom: 4px;
+}
+
+.configSteps {
+  margin-top: 10px;
+  border-top: var(--hair) solid var(--ink);
+}
+
+.configSteps li {
+  display: grid;
+  grid-template-columns: 11px minmax(0, 1fr);
+  column-gap: 8px;
+  align-items: baseline;
+  min-height: 50px;
+  align-content: start;
+  padding: 7px 0;
+  border-bottom: var(--hair) solid var(--paper-3);
+  font-size: 13px;
+  font-variation-settings: "wght" 640;
+}
+
+.configSteps svg {
+  color: var(--verify);
+  transform: translateY(1px);
+}
+
+.configSteps i {
+  grid-column: 2;
+  font-family: var(--mono);
+  font-style: normal;
+  font-size: 10px;
+  line-height: 1.35;
+  font-variation-settings: normal;
+  color: var(--ink-2);
+}
+
+.configSteps li[data-off] {
+  color: var(--ink-3);
+  font-variation-settings: "wght" 420;
+}
+
+.configSteps li[data-off] svg {
+  color: var(--ink-3);
+}
+
+.configLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  font-size: 13px;
+  font-variation-settings: "wght" 650;
+  transition: color 0.2s;
+}
+
+.configLink svg {
+  transition: transform 0.3s var(--ease-out);
+}
+
+@media (hover: hover) {
+  .configLink:hover {
+    color: var(--seal);
+  }
+
+  .configLink:hover svg {
+    transform: translateX(3px);
+  }
+}
+
+/* ---------- verification steps ---------- */
+
+.steps {
+  margin-top: clamp(22px, 2.4vw, 34px);
+  border-top: 1px solid var(--ink);
+  counter-reset: step;
+}
+
+.steps li {
+  position: relative;
+  counter-increment: step;
+  padding: 13px 0 14px 54px;
+  border-bottom: var(--hair) solid var(--ink-3);
+  font-family: var(--read);
+  font-size: 16.5px;
+  line-height: 1.5;
+  max-width: none;
+}
+
+.steps li::before {
+  content: counter(step, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 9px;
+  font-family: var(--ui);
+  font-size: 26px;
+  line-height: 1.2;
+  font-variation-settings: "wght" 780;
+  letter-spacing: -0.03em;
+  color: var(--engrave);
+  font-variant-numeric: tabular-nums;
+}
+
+.steps b {
+  font-family: var(--ui);
+  font-size: 0.94em;
+  font-variation-settings: "wght" 720;
+  letter-spacing: -0.01em;
+}
+
+.caveat {
+  margin-top: 20px;
+  padding-left: 14px;
+  border-left: 2px solid var(--seal);
+  font-family: var(--read);
+  font-size: 16.5px;
+  line-height: 1.5;
+  max-width: 60ch;
+}
+
+/* ---------- evals link ---------- */
+
+.evalsLink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: clamp(24px, 2.6vw, 38px);
+  padding: 16px 0 17px;
+  border-top: 2px solid var(--ink);
+  border-bottom: 2px solid var(--ink);
+  font-size: clamp(22px, 2.6vw, 40px);
+  line-height: 1;
+  font-variation-settings: "wght" 560;
+  letter-spacing: -0.02em;
+  transition: font-variation-settings 0.5s var(--ease-press), letter-spacing 0.5s var(--ease-press), color 0.2s, border-color 0.2s;
+}
+
+.evalsLink svg {
+  flex: none;
+  transition: transform 0.4s var(--ease-out);
+}
+
+@media (hover: hover) {
+  .evalsLink:hover {
+    font-variation-settings: "wght" 860;
+    letter-spacing: -0.04em;
+    color: var(--seal);
+    border-color: var(--seal);
+  }
+
+  .evalsLink:hover svg {
+    transform: translateX(6px);
+  }
+}
+
+.evalsLink:focus-visible {
+  font-variation-settings: "wght" 860;
+  letter-spacing: -0.04em;
+}
+
+/* ---------- limitations ---------- */
+
+.band {
+  margin-top: clamp(56px, 7.5vw, 124px);
+  opacity: 0.7;
+}
+
+.limits {
+  padding-top: clamp(40px, 5vw, 80px);
+  scroll-margin-top: var(--header-h);
+}
+
+.limitsHead {
+  padding-top: clamp(16px, 2vw, 28px);
+  row-gap: 14px;
+  align-items: end;
+}
+
+.limitsTitle {
+  grid-column: 1 / span 8;
+  font-size: clamp(40px, 7vw, 124px);
+  line-height: 0.92;
+  font-variation-settings: "wght" 840;
+  letter-spacing: -0.045em;
+}
+
+.limitsLede {
+  grid-column: 9 / -1;
+  font-family: var(--read);
+  font-size: 15.5px;
+  line-height: 1.5;
+  color: var(--ink-2);
+  max-width: 40ch;
+  padding-bottom: 0.6em;
+}
+
+.limitsPlate {
+  margin-top: clamp(28px, 3.6vw, 56px);
+}
+
+.limitList {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(28px, 5vw, 88px);
+  padding-top: 4px;
+}
+
+.limitList li {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  column-gap: 10px;
+  align-content: start;
+  padding: 16px 0 18px;
+  border-top: var(--hair) solid var(--ink-3);
+}
+
+.limitList li:nth-child(-n + 2) {
+  border-top: 0;
+}
+
+.limitN {
+  grid-row: 1 / span 2;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  line-height: 2.2;
+  color: var(--seal);
+}
+
+.limitHead {
+  font-size: clamp(17px, 1.5vw, 22px);
+  line-height: 1.12;
+  font-variation-settings: "wght" 760;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.limitBody {
+  margin-top: 7px;
+  font-family: var(--read);
+  font-size: 15.5px;
+  line-height: 1.5;
+  color: var(--ink-2);
+  max-width: 56ch;
+}
+
+/* ---------- tablet ---------- */
+
+@media (max-width: 1100px) {
+  .h1 {
+    grid-column: 1 / -1;
+  }
+
+  .heroSide {
+    grid-column: 1 / -1;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: var(--gap);
+    align-items: start;
+    padding-bottom: 0;
+  }
+
+  .h2 {
+    grid-column: 1 / span 10;
+  }
+
+  .sectionBody {
+    grid-column: 2 / -1;
+  }
+
+  .limitsTitle,
+  .limitsLede {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ---------- phone ---------- */
+
+@media (max-width: 700px) {
+  .heroSide {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .h2,
+  .sectionBody {
+    grid-column: 1 / -1;
+  }
+
+  .ledger div {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 2px;
+  }
+
+  .configs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .config {
+    padding-bottom: 16px;
+  }
+
+  .config:nth-child(odd) {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .config:nth-child(n + 3) {
+    border-top: var(--hair) solid var(--ink);
+  }
+
+  .limitList {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .limitList li:nth-child(2) {
+    border-top: var(--hair) solid var(--ink-3);
+  }
+
+  .steps li {
+    padding-left: 42px;
+  }
+
+  .gaugeMarks li {
+    max-width: 84px;
+  }
+}

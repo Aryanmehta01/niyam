@@ -1,0 +1,221 @@
+.hero {
+  border-bottom: 1px solid var(--ink);
+  overflow: clip;
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--gap);
+  align-items: end;
+  padding-block: clamp(22px, 3.4vw, 52px) clamp(28px, 3.6vw, 56px);
+}
+
+.copy {
+  grid-column: 1 / span 7;
+  min-width: 0;
+}
+
+.kicker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+.kickerN {
+  color: var(--seal);
+}
+
+.kicker :global(.deva) {
+  font-size: 14px;
+  letter-spacing: 0;
+  color: var(--ink);
+}
+
+/* The mark, at banknote-denomination scale. */
+.mark {
+  font-family: var(--deva);
+  font-size: clamp(108px, 19.5vw, 330px);
+  /* Devanagari vowel signs rise well above the headline: leave them room, then pull the block back. */
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: -0.02em 0 -0.2em -0.035em;
+  white-space: nowrap;
+  animation: rise 1s var(--ease-out) both;
+}
+
+.title {
+  max-width: 21ch;
+  margin-top: clamp(4px, 0.8vw, 12px);
+  font-size: clamp(25px, 2.75vw, 46px);
+  line-height: 1.04;
+  text-wrap: balance;
+}
+
+.title span {
+  --press-track: -0.032em;
+}
+
+.title span:last-child {
+  color: var(--ink-2);
+}
+
+.ask {
+  margin-top: clamp(22px, 2.6vw, 40px);
+  max-width: 760px;
+}
+
+.ask textarea {
+  font-size: clamp(20px, 1.9vw, 28px);
+}
+
+.suggest {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  margin-top: 10px;
+}
+
+.suggestLink {
+  font-family: var(--read);
+  font-size: 15px;
+  line-height: 1.35;
+  color: var(--ink-2);
+  background-image: linear-gradient(var(--ink-3), var(--ink-3));
+  background-size: 100% var(--hair);
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: color 0.2s;
+}
+
+@media (hover: hover) {
+  .suggestLink:hover {
+    color: var(--seal);
+  }
+}
+
+.figure {
+  grid-column: 8 / span 5;
+  min-width: 0;
+  align-self: center;
+}
+
+.figure canvas {
+  width: 100%;
+  max-width: 620px;
+  margin-inline: auto;
+}
+
+.plateData {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 var(--gap);
+  margin-top: clamp(12px, 1.4vw, 22px);
+  border-top: 1px solid var(--ink);
+  font-family: var(--mono);
+}
+
+.plateData > div {
+  padding-top: 7px;
+}
+
+.plateData dt {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+.plateData dd {
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.plateData .serial {
+  color: var(--gold);
+}
+
+.figureNote {
+  margin-top: 10px;
+  font-family: var(--read);
+  font-style: italic;
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: var(--ink-2);
+  max-width: 44ch;
+}
+
+/* Tablet: figure moves beside the mark, the sentence and the ask box take the full width below. */
+@media (max-width: 1023px) {
+  .inner {
+    align-items: start;
+  }
+
+  .copy {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--gap);
+  }
+
+  .copy > * {
+    grid-column: 1 / -1;
+  }
+
+  .mark {
+    font-size: clamp(108px, 27vw, 230px);
+  }
+
+  .title {
+    max-width: 24ch;
+  }
+
+  .figure {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    column-gap: var(--gap);
+    align-items: center;
+    margin-top: 36px;
+    padding-top: 28px;
+    border-top: var(--hair) solid var(--ink);
+  }
+
+  .figure canvas {
+    grid-row: 1 / span 2;
+  }
+
+  .plateData {
+    margin-top: 0;
+    align-self: end;
+  }
+
+  .figureNote {
+    align-self: start;
+  }
+}
+
+@media (max-width: 600px) {
+  .figure {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .figure canvas {
+    grid-row: auto;
+    max-width: 300px;
+    margin-bottom: 16px;
+  }
+
+  .plateData dd {
+    font-size: 11px;
+  }
+}

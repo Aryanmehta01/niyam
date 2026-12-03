@@ -1,0 +1,47 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 30;
+  opacity: 0;
+  overflow: visible;
+}
+
+.strand,
+.core {
+  fill: none;
+  stroke: var(--seal);
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+}
+
+.strand {
+  stroke-width: 0.8;
+}
+
+.core {
+  stroke-width: 0.5;
+  opacity: 0.55;
+}
+
+.overlay[data-pinned] .core {
+  stroke-width: 1.1;
+  opacity: 1;
+}
+
+.node {
+  fill: var(--seal);
+}
+
+.live .strand,
+.live .core {
+  animation: pull 0.45s var(--ease-out) backwards;
+}
+
+@keyframes pull {
+  from {
+    stroke-dashoffset: 1;
+  }
+}

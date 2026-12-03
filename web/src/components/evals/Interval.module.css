@@ -1,0 +1,35 @@
+.scale {
+  position: relative;
+  display: block;
+  height: 9px;
+  /* Quarter marks under the scale, like the edge of a ruler. */
+  background-image: linear-gradient(currentColor, currentColor), repeating-linear-gradient(90deg, currentColor 0 1px, transparent 1px 25%);
+  background-size: 100% var(--hair), calc(100% + 1px) 3px;
+  background-position: 0 4px, 0 5px;
+  background-repeat: no-repeat;
+  color: var(--night-ink-3);
+}
+
+.span {
+  position: absolute;
+  left: var(--lo);
+  width: var(--w);
+  top: 3px;
+  height: 3px;
+  background: var(--interval, var(--engrave-on-night));
+}
+
+.tick {
+  position: absolute;
+  left: var(--v);
+  top: 0;
+  width: 1.5px;
+  margin-left: -0.75px;
+  height: 9px;
+  background: var(--night-ink);
+}
+
+/* No interval: a plain bar from zero to the value. */
+.bar .span {
+  left: 0;
+}

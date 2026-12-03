@@ -1,0 +1,28 @@
+{
+ "_placeholder": true,
+ "_note": "PLACEHOLDER fixture written by web/scripts/make-samples.mjs. Not RBI text, not a measurement. Replace with a real recording.",
+ "id": 105,
+ "document_id": "md-specimen-b",
+ "ordinal": 0,
+ "heading_path": [
+  "Chapter I: Preliminary",
+  "2. Definitions"
+ ],
+ "section_no": null,
+ "text": "[Specimen text, not RBI wording.] A term deposit is an interest bearing deposit received by a bank for a fixed period. It includes recurring deposits, cumulative deposits and annuity deposits.",
+ "document": {
+  "id": "md-specimen-b",
+  "source_type": "master_direction",
+  "rbi_id": "SPECIMEN-B",
+  "department": "Department of Regulation",
+  "title": "Specimen Master Direction B: Interest rate on deposits",
+  "reference_no": "SPECIMEN/B/2023",
+  "issued_on": "2023-08-01",
+  "url": "https://www.rbi.org.in/",
+  "pdf_url": null,
+  "fetched_at": "2026-01-01T00:00:00Z",
+  "n_chunks": 4
+ },
+ "prev": null,
+ "next": "[Specimen text, not RBI wording.] The minimum tenor of a term deposit shall be seven days. A bank may, at its discretion, decline to accept a term deposit for a period longer than ten years."
+}

@@ -1,0 +1,95 @@
+.passage {
+  overflow-wrap: anywhere;
+}
+
+.passage > * + * {
+  margin-top: 0.75em;
+}
+
+.para {
+  white-space: pre-line;
+}
+
+.fn {
+  font-family: var(--mono);
+  font-size: 0.62em;
+  line-height: 0;
+  vertical-align: super;
+  color: var(--engrave);
+  margin: 0 0.15em 0 0.1em;
+}
+
+.image {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  line-height: 1.45;
+  letter-spacing: 0.04em;
+  color: var(--ink-2);
+  padding: 8px 10px;
+  border: var(--hair) dashed var(--ink-3);
+}
+
+.imageBox {
+  flex: none;
+  width: 22px;
+  height: 16px;
+  border: 1px solid var(--ink-3);
+  background: linear-gradient(to top right, transparent calc(50% - 0.5px), var(--ink-3) calc(50% - 0.5px), var(--ink-3) calc(50% + 0.5px), transparent calc(50% + 0.5px));
+}
+
+.tableWrap {
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--ink-3) transparent;
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+}
+
+.tableWrap:focus-visible {
+  outline: 2px solid var(--engrave);
+  outline-offset: 2px;
+}
+
+.table {
+  width: 100%;
+  min-width: min-content;
+  border-collapse: collapse;
+  font-family: var(--ui);
+  font-size: 13px;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+  /* Cells keep words and figures whole; the wrapper scrolls instead. */
+  overflow-wrap: normal;
+}
+
+.table th,
+.table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 7px 14px 7px 0;
+  min-width: 5.5em;
+  max-width: 34em;
+  border-bottom: var(--hair) solid var(--ink-3);
+}
+
+.table th:last-child,
+.table td:last-child {
+  padding-right: 0;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.table th {
+  font-family: var(--mono);
+  font-weight: 400;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  border-bottom: 1px solid var(--ink);
+}

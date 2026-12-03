@@ -1,0 +1,90 @@
+.bar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: "label label" "input go";
+  align-items: end;
+  column-gap: 16px;
+  border-bottom: 2px solid var(--ink);
+  transition: border-color 0.2s;
+}
+
+.bar:focus-within {
+  border-color: var(--seal);
+}
+
+.label {
+  grid-area: label;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+.input {
+  grid-area: input;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 6px 0 12px;
+  border: 0;
+  background: none;
+  resize: none;
+  overflow: hidden;
+  font-family: var(--ui);
+  font-size: clamp(22px, 2.9vw, 42px);
+  line-height: 1.08;
+  font-variation-settings: "wght" 720;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  caret-color: var(--seal);
+  outline: none;
+}
+
+.input::placeholder {
+  color: var(--ink-3);
+  font-variation-settings: "wght" 450;
+  letter-spacing: -0.015em;
+  opacity: 1;
+}
+
+.go {
+  grid-area: go;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding: 11px 15px 11px 17px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 14px;
+  font-variation-settings: "wght" 700;
+  letter-spacing: 0.01em;
+  transition: background-color 0.2s, opacity 0.2s;
+}
+
+.go:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.go[data-busy] {
+  background: var(--seal);
+}
+
+@media (hover: hover) {
+  .go:not(:disabled):hover {
+    background: var(--seal);
+  }
+}
+
+@media (max-width: 640px) {
+  .go {
+    padding: 10px 12px;
+  }
+
+  .go span {
+    display: none;
+  }
+}

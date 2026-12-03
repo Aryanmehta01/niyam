@@ -1,0 +1,535 @@
+{
+ "_placeholder": true,
+ "_note": "PLACEHOLDER fixture written by web/scripts/make-samples.mjs. Not RBI text, not a measurement. Replace with a real recording.",
+ "question": "What is the minimum tenor of a term deposit?",
+ "config": "bm25",
+ "events": [
+  {
+   "t_ms": 74,
+   "event": "stage",
+   "data": {
+    "name": "bm25",
+    "hits": [
+     {
+      "chunk_id": 106,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter II: Term deposits",
+       "5. Tenor"
+      ],
+      "score": 19.64,
+      "rank": 1
+     },
+     {
+      "chunk_id": 105,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter I: Preliminary",
+       "2. Definitions"
+      ],
+      "score": 16.4,
+      "rank": 2
+     },
+     {
+      "chunk_id": 107,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter II: Term deposits",
+       "7. Premature withdrawal"
+      ],
+      "score": 14.6,
+      "rank": 3
+     },
+     {
+      "chunk_id": 118,
+      "document_id": "faq-specimen-e",
+      "title": "Specimen FAQ E: Credit and debit cards",
+      "heading_path": [
+       "Q9. How long does closing a card take?"
+      ],
+      "score": 11.9,
+      "rank": 4
+     },
+     {
+      "chunk_id": 120,
+      "document_id": "faq-specimen-e",
+      "title": "Specimen FAQ E: Credit and debit cards",
+      "heading_path": [
+       "Q15. Can the billing cycle be changed?"
+      ],
+      "score": 10.466,
+      "rank": 5
+     },
+     {
+      "chunk_id": 112,
+      "document_id": "mc-specimen-c",
+      "title": "Specimen Master Circular C: Lending to priority sectors",
+      "heading_path": [
+       "Part C: Monitoring",
+       "15. Shortfall"
+      ],
+      "score": 10.4641,
+      "rank": 6
+     },
+     {
+      "chunk_id": 110,
+      "document_id": "mc-specimen-c",
+      "title": "Specimen Master Circular C: Lending to priority sectors",
+      "heading_path": [
+       "Part B: Categories",
+       "8. Small enterprises"
+      ],
+      "score": 10.052,
+      "rank": 7
+     },
+     {
+      "chunk_id": 102,
+      "document_id": "md-specimen-a",
+      "title": "Specimen Master Direction A: Customer due diligence",
+      "heading_path": [
+       "Chapter IV: Risk management",
+       "12. Risk categorisation"
+      ],
+      "score": 9.6769,
+      "rank": 8
+     },
+     {
+      "chunk_id": 115,
+      "document_id": "nt-specimen-d",
+      "title": "Specimen Notification D: Digital lending",
+      "heading_path": [
+       "5. Cooling-off period"
+      ],
+      "score": 9.3031,
+      "rank": 9
+     },
+     {
+      "chunk_id": 101,
+      "document_id": "md-specimen-a",
+      "title": "Specimen Master Direction A: Customer due diligence",
+      "heading_path": [
+       "Chapter I: Preliminary",
+       "3. Definitions"
+      ],
+      "score": 8.9301,
+      "rank": 10
+     },
+     {
+      "chunk_id": 108,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter III: Savings deposits",
+       "9. Interest calculation"
+      ],
+      "score": 7.4,
+      "rank": 11
+     },
+     {
+      "chunk_id": 113,
+      "document_id": "nt-specimen-d",
+      "title": "Specimen Notification D: Digital lending",
+      "heading_path": [
+       "2. Disbursal and repayment"
+      ],
+      "score": 7.2524,
+      "rank": 12
+     },
+     {
+      "chunk_id": 111,
+      "document_id": "mc-specimen-c",
+      "title": "Specimen Master Circular C: Lending to priority sectors",
+      "heading_path": [
+       "Part B: Categories",
+       "11. Housing"
+      ],
+      "score": 7.1865,
+      "rank": 13
+     },
+     {
+      "chunk_id": 123,
+      "document_id": "md-specimen-f",
+      "title": "Specimen Master Direction F: Non-banking financial companies",
+      "heading_path": [
+       "Chapter V: Customer identification",
+       "27. Updating records"
+      ],
+      "score": 6.9317,
+      "rank": 14
+     },
+     {
+      "chunk_id": 119,
+      "document_id": "faq-specimen-e",
+      "title": "Specimen FAQ E: Credit and debit cards",
+      "heading_path": [
+       "Q12. What is the liability for a lost card?"
+      ],
+      "score": 6.5185,
+      "rank": 15
+     },
+     {
+      "chunk_id": 114,
+      "document_id": "nt-specimen-d",
+      "title": "Specimen Notification D: Digital lending",
+      "heading_path": [
+       "3. Fees"
+      ],
+      "score": 5.3523,
+      "rank": 16
+     },
+     {
+      "chunk_id": 104,
+      "document_id": "md-specimen-a",
+      "title": "Specimen Master Direction A: Customer due diligence",
+      "heading_path": [
+       "Chapter VI: Ongoing due diligence",
+       "39. No change in information"
+      ],
+      "score": 5.2879,
+      "rank": 17
+     },
+     {
+      "chunk_id": 121,
+      "document_id": "md-specimen-f",
+      "title": "Specimen Master Direction F: Non-banking financial companies",
+      "heading_path": [
+       "Chapter II: Layers",
+       "6. Classification"
+      ],
+      "score": 5.1471,
+      "rank": 18
+     },
+     {
+      "chunk_id": 117,
+      "document_id": "faq-specimen-e",
+      "title": "Specimen FAQ E: Credit and debit cards",
+      "heading_path": [
+       "Q4. Can a card be issued without being asked for?"
+      ],
+      "score": 5.0019,
+      "rank": 19
+     },
+     {
+      "chunk_id": 109,
+      "document_id": "mc-specimen-c",
+      "title": "Specimen Master Circular C: Lending to priority sectors",
+      "heading_path": [
+       "Part A: Targets",
+       "4. Overall target"
+      ],
+      "score": 4.0383,
+      "rank": 20
+     }
+    ],
+    "ms": 14
+   }
+  },
+  {
+   "t_ms": 94,
+   "event": "context",
+   "data": {
+    "chunks": [
+     {
+      "chunk_id": 106,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter II: Term deposits",
+       "5. Tenor"
+      ],
+      "score": 19.64,
+      "rank": 1,
+      "source_type": "master_direction",
+      "department": "Department of Regulation",
+      "issued_on": "2023-08-01",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] The minimum tenor of a term deposit shall be seven days. A bank may, at its discretion, decline to accept a term deposit for a period longer than ten years.",
+      "ranks": {
+       "bm25": 1
+      }
+     },
+     {
+      "chunk_id": 105,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter I: Preliminary",
+       "2. Definitions"
+      ],
+      "score": 16.4,
+      "rank": 2,
+      "source_type": "master_direction",
+      "department": "Department of Regulation",
+      "issued_on": "2023-08-01",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] A term deposit is an interest bearing deposit received by a bank for a fixed period. It includes recurring deposits, cumulative deposits and annuity deposits.",
+      "ranks": {
+       "bm25": 2
+      }
+     },
+     {
+      "chunk_id": 107,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter II: Term deposits",
+       "7. Premature withdrawal"
+      ],
+      "score": 14.6,
+      "rank": 3,
+      "source_type": "master_direction",
+      "department": "Department of Regulation",
+      "issued_on": "2023-08-01",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] A bank shall allow premature withdrawal of a term deposit on request and may charge a penalty that it has disclosed to the depositor at the time the deposit was accepted.",
+      "ranks": {
+       "bm25": 3
+      }
+     },
+     {
+      "chunk_id": 118,
+      "document_id": "faq-specimen-e",
+      "title": "Specimen FAQ E: Credit and debit cards",
+      "heading_path": [
+       "Q9. How long does closing a card take?"
+      ],
+      "score": 11.9,
+      "rank": 4,
+      "source_type": "faq",
+      "department": "Department of Payment and Settlement Systems",
+      "issued_on": "2023-04-21",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] A request to close a credit card shall be honoured within seven working days, provided all dues have been paid by the cardholder.",
+      "ranks": {
+       "bm25": 4
+      }
+     },
+     {
+      "chunk_id": 120,
+      "document_id": "faq-specimen-e",
+      "title": "Specimen FAQ E: Credit and debit cards",
+      "heading_path": [
+       "Q15. Can the billing cycle be changed?"
+      ],
+      "score": 10.466,
+      "rank": 5,
+      "source_type": "faq",
+      "department": "Department of Payment and Settlement Systems",
+      "issued_on": "2023-04-21",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] A cardholder shall be given a one-time option to change the billing cycle of a credit card.",
+      "ranks": {
+       "bm25": 5
+      }
+     },
+     {
+      "chunk_id": 112,
+      "document_id": "mc-specimen-c",
+      "title": "Specimen Master Circular C: Lending to priority sectors",
+      "heading_path": [
+       "Part C: Monitoring",
+       "15. Shortfall"
+      ],
+      "score": 10.4641,
+      "rank": 6,
+      "source_type": "master_circular",
+      "department": "Financial Inclusion and Development Department",
+      "issued_on": "2024-07-01",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] A bank that falls short of its target shall contribute the shortfall to the funds named by the regulator at the rate announced for that year.",
+      "ranks": {
+       "bm25": 6
+      }
+     },
+     {
+      "chunk_id": 110,
+      "document_id": "mc-specimen-c",
+      "title": "Specimen Master Circular C: Lending to priority sectors",
+      "heading_path": [
+       "Part B: Categories",
+       "8. Small enterprises"
+      ],
+      "score": 10.052,
+      "rank": 7,
+      "source_type": "master_circular",
+      "department": "Financial Inclusion and Development Department",
+      "issued_on": "2024-07-01",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] Loans to micro, small and medium enterprises engaged in manufacturing or services qualify under this category without a ceiling on the loan amount.",
+      "ranks": {
+       "bm25": 7
+      }
+     },
+     {
+      "chunk_id": 102,
+      "document_id": "md-specimen-a",
+      "title": "Specimen Master Direction A: Customer due diligence",
+      "heading_path": [
+       "Chapter IV: Risk management",
+       "12. Risk categorisation"
+      ],
+      "score": 9.6769,
+      "rank": 8,
+      "source_type": "master_direction",
+      "department": "Department of Regulation",
+      "issued_on": "2024-02-12",
+      "url": "https://www.rbi.org.in/",
+      "text": "[Specimen text, not RBI wording.] Every regulated entity shall sort its customers into low, medium and high risk categories on the basis of its own assessment, and shall review that categorisation at least once in six months.",
+      "ranks": {
+       "bm25": 8
+      }
+     }
+    ]
+   }
+  },
+  {
+   "t_ms": 669,
+   "event": "token",
+   "data": {
+    "text": "[Specimen answer.] The "
+   }
+  },
+  {
+   "t_ms": 724,
+   "event": "token",
+   "data": {
+    "text": "minimum tenor of "
+   }
+  },
+  {
+   "t_ms": 779,
+   "event": "token",
+   "data": {
+    "text": "a term deposit "
+   }
+  },
+  {
+   "t_ms": 834,
+   "event": "token",
+   "data": {
+    "text": "is **seven days** "
+   }
+  },
+  {
+   "t_ms": 889,
+   "event": "token",
+   "data": {
+    "text": "[1]. A term "
+   }
+  },
+  {
+   "t_ms": 944,
+   "event": "token",
+   "data": {
+    "text": "deposit is an "
+   }
+  },
+  {
+   "t_ms": 999,
+   "event": "token",
+   "data": {
+    "text": "interest-bearing deposit taken "
+   }
+  },
+  {
+   "t_ms": 1054,
+   "event": "token",
+   "data": {
+    "text": "for a fixed "
+   }
+  },
+  {
+   "t_ms": 1109,
+   "event": "token",
+   "data": {
+    "text": "period, and the "
+   }
+  },
+  {
+   "t_ms": 1164,
+   "event": "token",
+   "data": {
+    "text": "definition covers recurring, "
+   }
+  },
+  {
+   "t_ms": 1219,
+   "event": "token",
+   "data": {
+    "text": "cumulative and annuity "
+   }
+  },
+  {
+   "t_ms": 1274,
+   "event": "token",
+   "data": {
+    "text": "deposits [2]."
+   }
+  },
+  {
+   "t_ms": 1314,
+   "event": "final",
+   "data": {
+    "question": "What is the minimum tenor of a term deposit?",
+    "config": "bm25",
+    "abstained": false,
+    "abstain_reason": null,
+    "answer_markdown": "[Specimen answer.] The minimum tenor of a term deposit is **seven days** [1]. A term deposit is an interest-bearing deposit taken for a fixed period, and the definition covers recurring, cumulative and annuity deposits [2].",
+    "citations": [
+     {
+      "marker": 1,
+      "chunk_id": 106,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter II: Term deposits",
+       "5. Tenor"
+      ],
+      "quote": "The minimum tenor of a term deposit shall be seven days",
+      "url": "https://www.rbi.org.in/",
+      "issued_on": "2023-08-01"
+     },
+     {
+      "marker": 2,
+      "chunk_id": 105,
+      "document_id": "md-specimen-b",
+      "title": "Specimen Master Direction B: Interest rate on deposits",
+      "heading_path": [
+       "Chapter I: Preliminary",
+       "2. Definitions"
+      ],
+      "quote": "It includes recurring deposits, cumulative deposits and annuity deposits",
+      "url": "https://www.rbi.org.in/",
+      "issued_on": "2023-08-01"
+     }
+    ],
+    "context_chunk_ids": [
+     106,
+     105,
+     107,
+     118,
+     120,
+     112,
+     110,
+     102
+    ],
+    "timings_ms": {
+     "bm25": 14,
+     "dense": 0,
+     "fuse": 0,
+     "rerank": 0,
+     "generate": 1180,
+     "total": 1314
+    },
+    "model": "specimen-llm",
+    "usage": {
+     "input_tokens": 2137,
+     "output_tokens": 56
+    }
+   }
+  }
+ ]
+}

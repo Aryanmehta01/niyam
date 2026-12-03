@@ -1,0 +1,28 @@
+{
+ "_placeholder": true,
+ "_note": "PLACEHOLDER fixture written by web/scripts/make-samples.mjs. Not RBI text, not a measurement. Replace with a real recording.",
+ "id": 121,
+ "document_id": "md-specimen-f",
+ "ordinal": 0,
+ "heading_path": [
+  "Chapter II: Layers",
+  "6. Classification"
+ ],
+ "section_no": null,
+ "text": "[Specimen text, not RBI wording.] Non-banking financial companies are placed in a base, middle, upper or top layer according to their size, activity and perceived riskiness.",
+ "document": {
+  "id": "md-specimen-f",
+  "source_type": "master_direction",
+  "rbi_id": "SPECIMEN-F",
+  "department": "Department of Supervision",
+  "title": "Specimen Master Direction F: Non-banking financial companies",
+  "reference_no": "SPECIMEN/F/2023",
+  "issued_on": "2023-10-19",
+  "url": "https://www.rbi.org.in/",
+  "pdf_url": null,
+  "fetched_at": "2026-01-01T00:00:00Z",
+  "n_chunks": 4
+ },
+ "prev": null,
+ "next": "[Specimen text, not RBI wording.] A company shall hold the minimum net owned fund laid down for its layer before it commences business."
+}

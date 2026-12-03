@@ -1,0 +1,25 @@
+.rule {
+  width: 100%;
+  color: var(--ink);
+}
+
+.hair {
+  border-top: var(--hair) solid currentColor;
+}
+
+.double {
+  height: 4px;
+  border-top: 1px solid currentColor;
+  border-bottom: var(--hair) solid currentColor;
+}
+
+/* A ruled edge with a tick every 8px and a longer one every 40px. */
+.ticks {
+  height: 7px;
+  border-top: var(--hair) solid currentColor;
+  background-image: repeating-linear-gradient(90deg, currentColor 0 var(--hair), transparent var(--hair) 8px),
+    repeating-linear-gradient(90deg, currentColor 0 var(--hair), transparent var(--hair) 40px);
+  background-size: 100% 3px, 100% 7px;
+  background-repeat: no-repeat;
+  opacity: 0.8;
+}

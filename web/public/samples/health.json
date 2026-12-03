@@ -1,0 +1,14 @@
+{
+ "_placeholder": true,
+ "_note": "PLACEHOLDER fixture written by web/scripts/make-samples.mjs. Not RBI text, not a measurement. Replace with a real recording.",
+ "status": "sample",
+ "version": "0.0.0-specimen",
+ "documents": 6,
+ "chunks": 24,
+ "models": {
+  "embedding": "BAAI/bge-small-en-v1.5",
+  "reranker": "Xenova/ms-marco-MiniLM-L-6-v2",
+  "llm": "specimen-llm"
+ },
+ "index_built_at": "2026-01-01T00:00:00Z"
+}

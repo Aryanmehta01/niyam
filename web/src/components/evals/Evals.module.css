@@ -1,0 +1,461 @@
+/* The instrument panel: the one dark surface in the product. Tokens are the -on-night set. */
+.page {
+  --line: var(--night-ink-3);
+  --line-soft: var(--night-3);
+  background: var(--night);
+  color: var(--night-ink);
+  min-height: 100dvh;
+  padding-top: clamp(28px, 4vw, 64px);
+  padding-bottom: clamp(56px, 8vw, 120px);
+  overflow-x: clip;
+}
+
+/* The global focus ring is vermilion on paper; on night it needs the lifted tone to be seen. */
+.page :focus-visible {
+  outline-color: var(--seal-on-night);
+}
+
+.page ::selection {
+  background: var(--night-ink);
+  color: var(--night);
+}
+
+/* ---------- top ---------- */
+
+.top {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  column-gap: var(--gap);
+  align-items: end;
+  padding-bottom: clamp(22px, 3vw, 40px);
+  border-bottom: 1px solid var(--line);
+}
+
+.kicker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--night-ink-2);
+}
+
+.kickerN {
+  color: var(--seal-on-night);
+}
+
+.title {
+  --press-to: 800;
+  margin-top: 14px;
+  font-size: clamp(34px, 5.6vw, 96px);
+  line-height: 0.94;
+  max-width: 15ch;
+  text-wrap: balance;
+}
+
+.pick {
+  justify-self: end;
+  width: min(100%, 460px);
+}
+
+.pickLabel {
+  display: block;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--night-ink-2);
+}
+
+.selectWrap {
+  position: relative;
+  margin-top: 6px;
+}
+
+.select {
+  appearance: none;
+  width: 100%;
+  height: 42px;
+  padding: 0 38px 0 12px;
+  background: var(--night);
+  border: 1px solid var(--line);
+  font-family: var(--mono);
+  font-size: 12.5px;
+  color: var(--night-ink);
+  text-overflow: ellipsis;
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.select option {
+  background: var(--night);
+  color: var(--night-ink);
+}
+
+@media (hover: hover) {
+  .select:hover {
+    border-color: var(--night-ink);
+    background: var(--night-2);
+  }
+}
+
+.selectCaret {
+  position: absolute;
+  right: 13px;
+  top: 50%;
+  margin-top: -6px;
+  color: var(--seal-on-night);
+  pointer-events: none;
+}
+
+.pickNote {
+  margin-top: 7px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  line-height: 1.5;
+  color: var(--night-ink-3);
+}
+
+/* ---------- loading, error, 404 ---------- */
+
+.state {
+  display: grid;
+  justify-items: center;
+  gap: 18px;
+  padding-block: clamp(60px, 12vh, 140px);
+}
+
+.stateFigure {
+  width: min(220px, 56vw);
+}
+
+.stateLine {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--night-ink-2);
+}
+
+.notice {
+  max-width: 880px;
+  padding-block: clamp(36px, 6vw, 84px);
+}
+
+.noticeTag {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--seal-on-night);
+  border: 1px solid var(--seal-on-night);
+  padding: 4px 7px 3px;
+}
+
+.noticeTitle {
+  margin-top: 16px;
+  font-size: clamp(24px, 3vw, 40px);
+  line-height: 1.06;
+  font-variation-settings: "wght" 760;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.noticeBody {
+  margin-top: 14px;
+  font-family: var(--read);
+  font-size: 16.5px;
+  line-height: 1.5;
+  color: var(--night-ink-2);
+  max-width: 62ch;
+}
+
+.code {
+  font-family: var(--mono);
+  font-size: 0.86em;
+  letter-spacing: 0;
+  color: var(--night-ink);
+  overflow-wrap: anywhere;
+}
+
+.command {
+  margin: 18px 0 0;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--seal-on-night);
+  background: var(--night-2);
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--night-ink);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+
+/* ---------- run header ---------- */
+
+.band {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: baseline;
+  gap: 6px 16px;
+  margin-top: 18px;
+  padding: 11px 14px;
+  border: 1px solid var(--seal-on-night);
+  color: var(--night-ink);
+}
+
+.bandTag {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--night);
+  background: var(--seal-on-night);
+  padding: 4px 8px 3px;
+  white-space: nowrap;
+}
+
+.bandText {
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.bandText code {
+  font-family: var(--mono);
+  font-size: 0.88em;
+}
+
+.bandQuiet {
+  border-color: var(--line);
+}
+
+.bandQuiet .bandTag {
+  background: none;
+  color: var(--night-ink-2);
+  border: 1px solid var(--line);
+}
+
+.head {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  column-gap: var(--gap);
+  row-gap: 26px;
+  padding-top: clamp(22px, 2.6vw, 36px);
+}
+
+.lede {
+  font-family: var(--read);
+  font-size: clamp(16.5px, 1.35vw, 20px);
+  line-height: 1.45;
+  color: var(--night-ink-2);
+  max-width: 40ch;
+}
+
+.lede strong {
+  font-weight: 500;
+  color: var(--night-ink);
+}
+
+.ledger {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: var(--gap);
+  row-gap: 0;
+  align-content: start;
+}
+
+.field {
+  display: grid;
+  align-content: start;
+  gap: 3px;
+  padding: 9px 0 11px;
+  border-top: var(--hair) solid var(--line);
+  min-width: 0;
+}
+
+.fieldWide {
+  grid-column: span 2;
+}
+
+.field dt {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--night-ink-3);
+}
+
+.field dd {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: var(--night-ink);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.field dd small {
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--night-ink-3);
+}
+
+.serial {
+  color: var(--gold-on-night);
+}
+
+.pairs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 16px;
+}
+
+.pairs span {
+  white-space: nowrap;
+}
+
+.bandFigure {
+  margin-top: clamp(20px, 2.4vw, 32px);
+  opacity: 0.9;
+}
+
+/* ---------- sections ---------- */
+
+.section {
+  padding-top: clamp(40px, 5.4vw, 84px);
+  scroll-margin-top: calc(var(--header-h) + 16px);
+}
+
+.sectionHead {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  column-gap: var(--gap);
+  row-gap: 10px;
+  align-items: end;
+  margin-top: 16px;
+  margin-bottom: clamp(18px, 2vw, 28px);
+}
+
+.h2 {
+  font-size: clamp(24px, 2.7vw, 44px);
+  line-height: 1.02;
+  font-variation-settings: "wght" 780;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.sectionNote {
+  font-family: var(--read);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--night-ink-2);
+  max-width: 56ch;
+}
+
+.folioTag {
+  margin-left: 10px;
+}
+
+.pair {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  column-gap: clamp(28px, 4vw, 72px);
+  row-gap: 0;
+}
+
+/* ---------- method ---------- */
+
+.method {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: var(--gap);
+  row-gap: 22px;
+  margin-top: 18px;
+}
+
+.methodItem h3 {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--night-ink);
+  padding-bottom: 8px;
+}
+
+.methodItem p {
+  font-family: var(--read);
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--night-ink-2);
+}
+
+.methodItem p + p {
+  margin-top: 8px;
+}
+
+.methodItem b {
+  font-family: var(--mono);
+  font-size: 0.86em;
+  font-weight: 400;
+  color: var(--night-ink);
+}
+
+/* ---------- tablet ---------- */
+
+@media (max-width: 1100px) {
+  .head {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lede {
+    max-width: 62ch;
+  }
+
+  .pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .method {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .top {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 22px;
+  }
+
+  .pick {
+    justify-self: start;
+    width: min(100%, 520px);
+  }
+
+  .sectionHead {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* ---------- phone ---------- */
+
+@media (max-width: 640px) {
+  .ledger {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .band {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: start;
+  }
+
+  .method {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,28 @@
+{
+ "_placeholder": true,
+ "_note": "PLACEHOLDER fixture written by web/scripts/make-samples.mjs. Not RBI text, not a measurement. Replace with a real recording.",
+ "id": 111,
+ "document_id": "mc-specimen-c",
+ "ordinal": 2,
+ "heading_path": [
+  "Part B: Categories",
+  "11. Housing"
+ ],
+ "section_no": null,
+ "text": "[Specimen text, not RBI wording.] A loan to an individual for the purchase of a dwelling unit qualifies up to the ceiling set for the centre in which the unit is located.",
+ "document": {
+  "id": "mc-specimen-c",
+  "source_type": "master_circular",
+  "rbi_id": "SPECIMEN-C",
+  "department": "Financial Inclusion and Development Department",
+  "title": "Specimen Master Circular C: Lending to priority sectors",
+  "reference_no": "SPECIMEN/C/2024",
+  "issued_on": "2024-07-01",
+  "url": "https://www.rbi.org.in/",
+  "pdf_url": null,
+  "fetched_at": "2026-01-01T00:00:00Z",
+  "n_chunks": 4
+ },
+ "prev": "[Specimen text, not RBI wording.] Loans to micro, small and medium enterprises engaged in manufacturing or services qualify under this category without a ceiling on the loan amount.",
+ "next": "[Specimen text, not RBI wording.] A bank that falls short of its target shall contribute the shortfall to the funds named by the regulator at the rate announced for that year."
+}

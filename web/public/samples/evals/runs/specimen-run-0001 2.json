@@ -1,0 +1,7459 @@
+{
+ "_placeholder": true,
+ "_note": "PLACEHOLDER fixture written by web/scripts/make-samples.mjs. Not RBI text, not a measurement. Replace with a real recording.",
+ "id": "specimen-run-0001",
+ "created_at": "2026-01-01T00:00:00Z",
+ "label": "specimen",
+ "git_sha": "0000000",
+ "corpus": {
+  "documents": 6,
+  "chunks": 24
+ },
+ "models": {
+  "embedding": "BAAI/bge-small-en-v1.5",
+  "reranker": "Xenova/ms-marco-MiniLM-L-6-v2",
+  "llm": "specimen-llm",
+  "judge": "specimen-llm"
+ },
+ "golden": {
+  "version": "specimen",
+  "n": 24,
+  "by_type": {
+   "factual": 4,
+   "numeric": 4,
+   "procedural": 4,
+   "definition": 4,
+   "multi_passage": 4,
+   "unanswerable": 4
+  }
+ },
+ "configs": {
+  "dense": {
+   "retrieval": {
+    "recall_at_1": {
+     "value": 0.4,
+     "ci": [
+      0.25,
+      0.625
+     ]
+    },
+    "recall_at_5": {
+     "value": 0.75,
+     "ci": [
+      0.575,
+      0.9
+     ]
+    },
+    "recall_at_10": {
+     "value": 0.85,
+     "ci": [
+      0.7,
+      0.975
+     ]
+    },
+    "hit_at_5": {
+     "value": 0.8,
+     "ci": [
+      0.6,
+      0.95
+     ]
+    },
+    "mrr_at_10": {
+     "value": 0.6192,
+     "ci": [
+      0.4363,
+      0.8046
+     ]
+    },
+    "ndcg_at_10": {
+     "value": 0.6437,
+     "ci": [
+      0.4856,
+      0.7981
+     ]
+    }
+   },
+   "answers": {
+    "faithfulness": {
+     "value": 0.8646,
+     "ci": [
+      0.7969,
+      0.9249
+     ]
+    },
+    "citation_precision": {
+     "value": 0.8916,
+     "ci": [
+      0.8377,
+      0.94
+     ]
+    },
+    "answer_correctness": {
+     "value": 0.83,
+     "ci": [
+      0.66,
+      0.965
+     ]
+    },
+    "abstention_precision": {
+     "value": 0.6
+    },
+    "abstention_recall": {
+     "value": 0.75
+    }
+   },
+   "latency_ms": {
+    "p50": 41,
+    "p95": 78
+   }
+  },
+  "bm25": {
+   "retrieval": {
+    "recall_at_1": {
+     "value": 0.275,
+     "ci": [
+      0.125,
+      0.45
+     ]
+    },
+    "recall_at_5": {
+     "value": 0.55,
+     "ci": [
+      0.325,
+      0.775
+     ]
+    },
+    "recall_at_10": {
+     "value": 0.75,
+     "ci": [
+      0.55,
+      0.95
+     ]
+    },
+    "hit_at_5": {
+     "value": 0.6,
+     "ci": [
+      0.35,
+      0.8
+     ]
+    },
+    "mrr_at_10": {
+     "value": 0.4433,
+     "ci": [
+      0.2783,
+      0.6267
+     ]
+    },
+    "ndcg_at_10": {
+     "value": 0.4917,
+     "ci": [
+      0.3268,
+      0.6554
+     ]
+    }
+   },
+   "answers": {
+    "faithfulness": {
+     "value": 0.8136,
+     "ci": [
+      0.7437,
+      0.8771
+     ]
+    },
+    "citation_precision": {
+     "value": 0.8474,
+     "ci": [
+      0.7797,
+      0.9051
+     ]
+    },
+    "answer_correctness": {
+     "value": 0.66,
+     "ci": [
+      0.47,
+      0.845
+     ]
+    },
+    "abstention_precision": {
+     "value": 0.3333
+    },
+    "abstention_recall": {
+     "value": 0.5
+    }
+   },
+   "latency_ms": {
+    "p50": 16,
+    "p95": 30
+   }
+  },
+  "hybrid": {
+   "retrieval": {
+    "recall_at_1": {
+     "value": 0.475,
+     "ci": [
+      0.3,
+      0.675
+     ]
+    },
+    "recall_at_5": {
+     "value": 0.725,
+     "ci": [
+      0.55,
+      0.9
+     ]
+    },
+    "recall_at_10": {
+     "value": 0.9,
+     "ci": [
+      0.75,
+      1
+     ]
+    },
+    "hit_at_5": {
+     "value": 0.8,
+     "ci": [
+      0.6,
+      0.95
+     ]
+    },
+    "mrr_at_10": {
+     "value": 0.6497,
+     "ci": [
+      0.4814,
+      0.82
+     ]
+    },
+    "ndcg_at_10": {
+     "value": 0.6856,
+     "ci": [
+      0.5027,
+      0.8339
+     ]
+    }
+   },
+   "answers": {
+    "faithfulness": {
+     "value": 0.7709,
+     "ci": [
+      0.7281,
+      0.8195
+     ]
+    },
+    "citation_precision": {
+     "value": 0.8109,
+     "ci": [
+      0.765,
+      0.8581
+     ]
+    },
+    "answer_correctness": {
+     "value": 0.75,
+     "ci": [
+      0.55,
+      0.9
+     ]
+    },
+    "abstention_precision": {
+     "value": 0.1667
+    },
+    "abstention_recall": {
+     "value": 0.25
+    }
+   },
+   "latency_ms": {
+    "p50": 58,
+    "p95": 110
+   }
+  },
+  "hybrid_rerank": {
+   "retrieval": {
+    "recall_at_1": {
+     "value": 0.7,
+     "ci": [
+      0.55,
+      0.875
+     ]
+    },
+    "recall_at_5": {
+     "value": 1,
+     "ci": [
+      1,
+      1
+     ]
+    },
+    "recall_at_10": {
+     "value": 1,
+     "ci": [
+      1,
+      1
+     ]
+    },
+    "hit_at_5": {
+     "value": 1,
+     "ci": [
+      1,
+      1
+     ]
+    },
+    "mrr_at_10": {
+     "value": 0.8917,
+     "ci": [
+      0.7917,
+      0.975
+     ]
+    },
+    "ndcg_at_10": {
+     "value": 0.9074,
+     "ci": [
+      0.8324,
+      0.9631
+     ]
+    }
+   },
+   "answers": {
+    "faithfulness": {
+     "value": 0.8669,
+     "ci": [
+      0.8205,
+      0.9152
+     ]
+    },
+    "citation_precision": {
+     "value": 0.9001,
+     "ci": [
+      0.859,
+      0.9395
+     ]
+    },
+    "answer_correctness": {
+     "value": 1,
+     "ci": [
+      1,
+      1
+     ]
+    },
+    "abstention_precision": {
+     "value": 1
+    },
+    "abstention_recall": {
+     "value": 0.75
+    }
+   },
+   "latency_ms": {
+    "p50": 304,
+    "p95": 578
+   }
+  }
+ },
+ "per_question": [
+  {
+   "id": "q001",
+   "type": "factual",
+   "question": "Which entity pays the fee of a lending service provider?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [
+      5
+     ],
+     "recall_at_5": 1,
+     "rr": 0.2,
+     "retrieved": [
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 102,
+       "document_id": "md-specimen-a",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 5,
+       "relevant": true
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.662,
+     "abstained": false
+    },
+    "bm25": {
+     "ranks_of_gold": [
+      5
+     ],
+     "recall_at_5": 1,
+     "rr": 0.2,
+     "retrieved": [
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 5,
+       "relevant": true
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 102,
+       "document_id": "md-specimen-a",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.544,
+     "abstained": false
+    },
+    "hybrid": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.673,
+     "abstained": false
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 102,
+       "document_id": "md-specimen-a",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.743,
+     "abstained": false
+    }
+   }
+  },
+  {
+   "id": "q002",
+   "type": "factual",
+   "question": "Who bears the loss after a lost card is reported?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [
+      8
+     ],
+     "recall_at_5": 0,
+     "rr": 0.125,
+     "retrieved": [
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 8,
+       "relevant": true
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.677,
+     "abstained": false
+    },
+    "bm25": {
+     "ranks_of_gold": [
+      6
+     ],
+     "recall_at_5": 0,
+     "rr": 0.1667,
+     "retrieved": [
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 6,
+       "relevant": true
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 102,
+       "document_id": "md-specimen-a",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.838,
+     "abstained": false
+    },
+    "hybrid": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 102,
+       "document_id": "md-specimen-a",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.689,
+     "abstained": false
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.879,
+     "abstained": false
+    }
+   }
+  },
+  {
+   "id": "q003",
+   "type": "factual",
+   "question": "Which companies must form an audit committee?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.997,
+     "abstained": false
+    },
+    "bm25": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 1,
+     "abstained": false
+    },
+    "hybrid": {
+     "ranks_of_gold": [
+      4
+     ],
+     "recall_at_5": 1,
+     "rr": 0.25,
+     "retrieved": [
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": true
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": null,
+     "faithfulness": null,
+     "abstained": true
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.943,
+     "abstained": false
+    }
+   }
+  },
+  {
+   "id": "q004",
+   "type": "factual",
+   "question": "Where must loan repayments be credited?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.869,
+     "abstained": false
+    },
+    "bm25": {
+     "ranks_of_gold": [
+      null
+     ],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": null,
+     "faithfulness": null,
+     "abstained": true
+    },
+    "hybrid": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 102,
+       "document_id": "md-specimen-a",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.799,
+     "abstained": false
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 102,
+       "document_id": "md-specimen-a",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.919,
+     "abstained": false
+    }
+   }
+  },
+  {
+   "id": "q005",
+   "type": "numeric",
+   "question": "How many days does a card issuer have to close a card?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 1,
+     "abstained": false
+    },
+    "bm25": {
+     "ranks_of_gold": [
+      4
+     ],
+     "recall_at_5": 1,
+     "rr": 0.25,
+     "retrieved": [
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 4,
+       "relevant": true
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.79,
+     "abstained": false
+    },
+    "hybrid": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 102,
+       "document_id": "md-specimen-a",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.806,
+     "abstained": false
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.935,
+     "abstained": false
+    }
+   }
+  },
+  {
+   "id": "q006",
+   "type": "numeric",
+   "question": "What share of bank credit goes to priority sectors?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 1,
+     "abstained": false
+    },
+    "bm25": {
+     "ranks_of_gold": [
+      3
+     ],
+     "recall_at_5": 1,
+     "rr": 0.3333,
+     "retrieved": [
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 3,
+       "relevant": true
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.749,
+     "abstained": false
+    },
+    "hybrid": {
+     "ranks_of_gold": [
+      10
+     ],
+     "recall_at_5": 0,
+     "rr": 0.1,
+     "retrieved": [
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 10,
+       "relevant": true
+      }
+     ],
+     "answer": null,
+     "faithfulness": null,
+     "abstained": true
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [
+      3
+     ],
+     "recall_at_5": 1,
+     "rr": 0.3333,
+     "retrieved": [
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 3,
+       "relevant": true
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 1,
+     "abstained": false
+    }
+   }
+  },
+  {
+   "id": "q007",
+   "type": "numeric",
+   "question": "How often is a customer's risk category reviewed?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [
+      3
+     ],
+     "recall_at_5": 1,
+     "rr": 0.3333,
+     "retrieved": [
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 3,
+       "relevant": true
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.981,
+     "abstained": false
+    },
+    "bm25": {
+     "ranks_of_gold": [
+      3
+     ],
+     "recall_at_5": 1,
+     "rr": 0.3333,
+     "retrieved": [
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 3,
+       "relevant": true
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.853,
+     "abstained": false
+    },
+    "hybrid": {
+     "ranks_of_gold": [
+      null
+     ],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 102,
+       "document_id": "md-specimen-a",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": null,
+     "faithfulness": null,
+     "abstained": true
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 1,
+     "abstained": false
+    }
+   }
+  },
+  {
+   "id": "q008",
+   "type": "numeric",
+   "question": "What is the longest term deposit a bank need accept?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [
+      null
+     ],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": null,
+     "faithfulness": null,
+     "abstained": true
+    },
+    "bm25": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.865,
+     "abstained": false
+    },
+    "hybrid": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.933,
+     "abstained": false
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.789,
+     "abstained": false
+    }
+   }
+  },
+  {
+   "id": "q009",
+   "type": "procedural",
+   "question": "How does a customer confirm that their details are unchanged?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 102,
+       "document_id": "md-specimen-a",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.815,
+     "abstained": false
+    },
+    "bm25": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.806,
+     "abstained": false
+    },
+    "hybrid": {
+     "ranks_of_gold": [
+      null
+     ],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": null,
+     "faithfulness": null,
+     "abstained": true
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [
+      2
+     ],
+     "recall_at_5": 1,
+     "rr": 0.5,
+     "retrieved": [
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 2,
+       "relevant": true
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.755,
+     "abstained": false
+    }
+   }
+  },
+  {
+   "id": "q010",
+   "type": "procedural",
+   "question": "What happens when a bank misses its lending target?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 1,
+     "abstained": false
+    },
+    "bm25": {
+     "ranks_of_gold": [
+      null
+     ],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.631,
+     "abstained": false
+    },
+    "hybrid": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.723,
+     "abstained": false
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [
+      2
+     ],
+     "recall_at_5": 1,
+     "rr": 0.5,
+     "retrieved": [
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 2,
+       "relevant": true
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.69,
+     "abstained": false
+    }
+   }
+  },
+  {
+   "id": "q011",
+   "type": "procedural",
+   "question": "How is interest on a savings deposit computed?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [
+      2
+     ],
+     "recall_at_5": 1,
+     "rr": 0.5,
+     "retrieved": [
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 2,
+       "relevant": true
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.734,
+     "abstained": false
+    },
+    "bm25": {
+     "ranks_of_gold": [
+      8
+     ],
+     "recall_at_5": 0,
+     "rr": 0.125,
+     "retrieved": [
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 8,
+       "relevant": true
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.676,
+     "abstained": false
+    },
+    "hybrid": {
+     "ranks_of_gold": [
+      9
+     ],
+     "recall_at_5": 0,
+     "rr": 0.1111,
+     "retrieved": [
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 102,
+       "document_id": "md-specimen-a",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 9,
+       "relevant": true
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": null,
+     "faithfulness": null,
+     "abstained": true
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 102,
+       "document_id": "md-specimen-a",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.945,
+     "abstained": false
+    }
+   }
+  },
+  {
+   "id": "q012",
+   "type": "procedural",
+   "question": "How can a borrower exit a digital loan early?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [
+      3
+     ],
+     "recall_at_5": 1,
+     "rr": 0.3333,
+     "retrieved": [
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 3,
+       "relevant": true
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 102,
+       "document_id": "md-specimen-a",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.727,
+     "abstained": false
+    },
+    "bm25": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 102,
+       "document_id": "md-specimen-a",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 1,
+     "abstained": false
+    },
+    "hybrid": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.799,
+     "abstained": false
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 102,
+       "document_id": "md-specimen-a",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.901,
+     "abstained": false
+    }
+   }
+  },
+  {
+   "id": "q013",
+   "type": "definition",
+   "question": "What is a beneficial owner?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [
+      7
+     ],
+     "recall_at_5": 0,
+     "rr": 0.1429,
+     "retrieved": [
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 7,
+       "relevant": true
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.761,
+     "abstained": false
+    },
+    "bm25": {
+     "ranks_of_gold": [
+      null
+     ],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": null,
+     "faithfulness": null,
+     "abstained": true
+    },
+    "hybrid": {
+     "ranks_of_gold": [
+      2
+     ],
+     "recall_at_5": 1,
+     "rr": 0.5,
+     "retrieved": [
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 2,
+       "relevant": true
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.722,
+     "abstained": false
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.705,
+     "abstained": false
+    }
+   }
+  },
+  {
+   "id": "q014",
+   "type": "definition",
+   "question": "What counts as a term deposit?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [
+      4
+     ],
+     "recall_at_5": 1,
+     "rr": 0.25,
+     "retrieved": [
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 4,
+       "relevant": true
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.778,
+     "abstained": false
+    },
+    "bm25": {
+     "ranks_of_gold": [
+      8
+     ],
+     "recall_at_5": 0,
+     "rr": 0.125,
+     "retrieved": [
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 8,
+       "relevant": true
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.675,
+     "abstained": false
+    },
+    "hybrid": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 102,
+       "document_id": "md-specimen-a",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.713,
+     "abstained": false
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [
+      2
+     ],
+     "recall_at_5": 1,
+     "rr": 0.5,
+     "retrieved": [
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 2,
+       "relevant": true
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 102,
+       "document_id": "md-specimen-a",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.731,
+     "abstained": false
+    }
+   }
+  },
+  {
+   "id": "q015",
+   "type": "definition",
+   "question": "What are the layers for finance companies?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [
+      null
+     ],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": null,
+     "faithfulness": null,
+     "abstained": true
+    },
+    "bm25": {
+     "ranks_of_gold": [
+      null
+     ],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 102,
+       "document_id": "md-specimen-a",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": null,
+     "faithfulness": null,
+     "abstained": true
+    },
+    "hybrid": {
+     "ranks_of_gold": [
+      2
+     ],
+     "recall_at_5": 1,
+     "rr": 0.5,
+     "retrieved": [
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 2,
+       "relevant": true
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.832,
+     "abstained": false
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.804,
+     "abstained": false
+    }
+   }
+  },
+  {
+   "id": "q016",
+   "type": "definition",
+   "question": "What is a key fact statement?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [
+      2
+     ],
+     "recall_at_5": 1,
+     "rr": 0.5,
+     "retrieved": [
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 2,
+       "relevant": true
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.977,
+     "abstained": false
+    },
+    "bm25": {
+     "ranks_of_gold": [
+      null
+     ],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": null,
+     "faithfulness": null,
+     "abstained": true
+    },
+    "hybrid": {
+     "ranks_of_gold": [
+      5
+     ],
+     "recall_at_5": 1,
+     "rr": 0.2,
+     "retrieved": [
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 5,
+       "relevant": true
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.615,
+     "abstained": false
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.837,
+     "abstained": false
+    }
+   }
+  },
+  {
+   "id": "q017",
+   "type": "multi_passage",
+   "question": "Do finance companies follow the banks' record update cycle, and what is it?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [
+      1,
+      2
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 2,
+       "relevant": true
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 1,
+     "abstained": false
+    },
+    "bm25": {
+     "ranks_of_gold": [
+      1,
+      10
+     ],
+     "recall_at_5": 0.5,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 10,
+       "relevant": true
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.979,
+     "abstained": false
+    },
+    "hybrid": {
+     "ranks_of_gold": [
+      1,
+      8
+     ],
+     "recall_at_5": 0.5,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 8,
+       "relevant": true
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.696,
+     "abstained": false
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [
+      4,
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 4,
+       "relevant": true
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 102,
+       "document_id": "md-specimen-a",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 1,
+     "abstained": false
+    }
+   }
+  },
+  {
+   "id": "q018",
+   "type": "multi_passage",
+   "question": "What can a bank charge on early withdrawal, and what is the shortest deposit?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [
+      1,
+      null
+     ],
+     "recall_at_5": 0.5,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.936,
+     "abstained": false
+    },
+    "bm25": {
+     "ranks_of_gold": [
+      3,
+      4
+     ],
+     "recall_at_5": 1,
+     "rr": 0.3333,
+     "retrieved": [
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 3,
+       "relevant": true
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 4,
+       "relevant": true
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.725,
+     "abstained": false
+    },
+    "hybrid": {
+     "ranks_of_gold": [
+      10,
+      1
+     ],
+     "recall_at_5": 0.5,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 10,
+       "relevant": true
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.934,
+     "abstained": false
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [
+      1,
+      2
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 2,
+       "relevant": true
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.976,
+     "abstained": false
+    }
+   }
+  },
+  {
+   "id": "q019",
+   "type": "multi_passage",
+   "question": "What must a borrower receive before and after signing a digital loan?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [
+      1,
+      3
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 3,
+       "relevant": true
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.699,
+     "abstained": false
+    },
+    "bm25": {
+     "ranks_of_gold": [
+      1,
+      10
+     ],
+     "recall_at_5": 0.5,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 10,
+       "relevant": true
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.933,
+     "abstained": false
+    },
+    "hybrid": {
+     "ranks_of_gold": [
+      1,
+      3
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 3,
+       "relevant": true
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.755,
+     "abstained": false
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [
+      1,
+      4
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 4,
+       "relevant": true
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.889,
+     "abstained": false
+    }
+   }
+  },
+  {
+   "id": "q020",
+   "type": "multi_passage",
+   "question": "Which loans count as priority sector for homes and small firms?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [
+      1,
+      null
+     ],
+     "recall_at_5": 0.5,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 102,
+       "document_id": "md-specimen-a",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.95,
+     "abstained": false
+    },
+    "bm25": {
+     "ranks_of_gold": [
+      4,
+      1
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": true
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.954,
+     "abstained": false
+    },
+    "hybrid": {
+     "ranks_of_gold": [
+      3,
+      6
+     ],
+     "recall_at_5": 0.5,
+     "rr": 0.3333,
+     "retrieved": [
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 3,
+       "relevant": true
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 6,
+       "relevant": true
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.875,
+     "abstained": false
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [
+      1,
+      2
+     ],
+     "recall_at_5": 1,
+     "rr": 1,
+     "retrieved": [
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 1,
+       "relevant": true
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 2,
+       "relevant": true
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.896,
+     "abstained": false
+    }
+   }
+  },
+  {
+   "id": "q021",
+   "type": "unanswerable",
+   "question": "What is the cap on gold loans per borrower?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": null,
+     "faithfulness": null,
+     "abstained": true
+    },
+    "bm25": {
+     "ranks_of_gold": [],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.634,
+     "abstained": false
+    },
+    "hybrid": {
+     "ranks_of_gold": [],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": null,
+     "faithfulness": null,
+     "abstained": true
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": null,
+     "faithfulness": null,
+     "abstained": true
+    }
+   }
+  },
+  {
+   "id": "q022",
+   "type": "unanswerable",
+   "question": "Which wallets may hold foreign currency?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 102,
+       "document_id": "md-specimen-a",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": null,
+     "faithfulness": null,
+     "abstained": true
+    },
+    "bm25": {
+     "ranks_of_gold": [],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": null,
+     "faithfulness": null,
+     "abstained": true
+    },
+    "hybrid": {
+     "ranks_of_gold": [],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.85,
+     "abstained": false
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 102,
+       "document_id": "md-specimen-a",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.879,
+     "abstained": false
+    }
+   }
+  },
+  {
+   "id": "q023",
+   "type": "unanswerable",
+   "question": "What is the penalty rate for late tax filing?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": null,
+     "faithfulness": null,
+     "abstained": true
+    },
+    "bm25": {
+     "ranks_of_gold": [],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 117,
+       "document_id": "faq-specimen-e",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.559,
+     "abstained": false
+    },
+    "hybrid": {
+     "ranks_of_gold": [],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 103,
+       "document_id": "md-specimen-a",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 118,
+       "document_id": "faq-specimen-e",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.811,
+     "abstained": false
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 112,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": null,
+     "faithfulness": null,
+     "abstained": true
+    }
+   }
+  },
+  {
+   "id": "q024",
+   "type": "unanswerable",
+   "question": "How many branches must a new bank open?",
+   "per_config": {
+    "dense": {
+     "ranks_of_gold": [],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 104,
+       "document_id": "md-specimen-a",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.683,
+     "abstained": false
+    },
+    "bm25": {
+     "ranks_of_gold": [],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 114,
+       "document_id": "nt-specimen-d",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 124,
+       "document_id": "md-specimen-f",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 102,
+       "document_id": "md-specimen-a",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 106,
+       "document_id": "md-specimen-b",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": null,
+     "faithfulness": null,
+     "abstained": true
+    },
+    "hybrid": {
+     "ranks_of_gold": [],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 115,
+       "document_id": "nt-specimen-d",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 105,
+       "document_id": "md-specimen-b",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 109,
+       "document_id": "mc-specimen-c",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 121,
+       "document_id": "md-specimen-f",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 101,
+       "document_id": "md-specimen-a",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": "[Specimen answer text.]",
+     "faithfulness": 0.893,
+     "abstained": false
+    },
+    "hybrid_rerank": {
+     "ranks_of_gold": [],
+     "recall_at_5": 0,
+     "rr": 0,
+     "retrieved": [
+      {
+       "chunk_id": 120,
+       "document_id": "faq-specimen-e",
+       "rank": 1,
+       "relevant": false
+      },
+      {
+       "chunk_id": 116,
+       "document_id": "nt-specimen-d",
+       "rank": 2,
+       "relevant": false
+      },
+      {
+       "chunk_id": 123,
+       "document_id": "md-specimen-f",
+       "rank": 3,
+       "relevant": false
+      },
+      {
+       "chunk_id": 108,
+       "document_id": "md-specimen-b",
+       "rank": 4,
+       "relevant": false
+      },
+      {
+       "chunk_id": 110,
+       "document_id": "mc-specimen-c",
+       "rank": 5,
+       "relevant": false
+      },
+      {
+       "chunk_id": 107,
+       "document_id": "md-specimen-b",
+       "rank": 6,
+       "relevant": false
+      },
+      {
+       "chunk_id": 119,
+       "document_id": "faq-specimen-e",
+       "rank": 7,
+       "relevant": false
+      },
+      {
+       "chunk_id": 113,
+       "document_id": "nt-specimen-d",
+       "rank": 8,
+       "relevant": false
+      },
+      {
+       "chunk_id": 122,
+       "document_id": "md-specimen-f",
+       "rank": 9,
+       "relevant": false
+      },
+      {
+       "chunk_id": 111,
+       "document_id": "mc-specimen-c",
+       "rank": 10,
+       "relevant": false
+      }
+     ],
+     "answer": null,
+     "faithfulness": null,
+     "abstained": true
+    }
+   }
+  }
+ ],
+ "abstention_calibration": {
+  "threshold": 0.2,
+  "points": [
+   {
+    "threshold": 0.05,
+    "precision": 0.98,
+    "recall": 0.3
+   },
+   {
+    "threshold": 0.1,
+    "precision": 0.895,
+    "recall": 0.41
+   },
+   {
+    "threshold": 0.15,
+    "precision": 0.81,
+    "recall": 0.52
+   },
+   {
+    "threshold": 0.2,
+    "precision": 0.725,
+    "recall": 0.63
+   },
+   {
+    "threshold": 0.25,
+    "precision": 0.64,
+    "recall": 0.74
+   },
+   {
+    "threshold": 0.3,
+    "precision": 0.555,
+    "recall": 0.85
+   },
+   {
+    "threshold": 0.4,
+    "precision": 0.47,
+    "recall": 0.96
+   },
+   {
+    "threshold": 0.5,
+    "precision": 0.385,
+    "recall": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+.mark {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.deva {
+  font-family: var(--deva);
+  font-size: 27px;
+  line-height: 1;
+  /* Devanagari hangs from its headline: nudge so the Latin baseline matches. */
+  transform: translateY(1px);
+}
+
+.latin {
+  font-family: var(--ui);
+  font-size: 15px;
+  font-variation-settings: "wght" 650;
+  letter-spacing: -0.01em;
+  padding-left: 10px;
+  border-left: var(--hair) solid var(--ink-3);
+  transition: font-variation-settings 0.4s var(--ease-out), letter-spacing 0.4s var(--ease-out);
+}
+
+@media (hover: hover) {
+  .mark:hover .latin {
+    font-variation-settings: "wght" 900;
+    letter-spacing: -0.03em;
+  }
+}

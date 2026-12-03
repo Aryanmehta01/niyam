@@ -1,0 +1,116 @@
+.plate {
+  --plate-line: var(--ink);
+  --plate-bg: var(--paper);
+  position: relative;
+  border: 1px solid var(--plate-line);
+  background: var(--plate-bg);
+  padding: clamp(18px, 2vw, 28px);
+}
+
+/* The inner rule of the double border. */
+.plate::before {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border: var(--hair) solid var(--plate-line);
+  pointer-events: none;
+}
+
+.flush {
+  padding: 0;
+}
+
+.night {
+  --plate-line: var(--night-ink-3);
+  --plate-bg: var(--night);
+  color: var(--night-ink);
+}
+
+.seal {
+  --plate-line: var(--seal);
+}
+
+.corner {
+  position: absolute;
+  fill: none;
+  stroke: var(--plate-line);
+  stroke-width: 1;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.cornerMask {
+  fill: var(--plate-bg);
+  stroke: none;
+}
+
+.cornerDot {
+  fill: var(--plate-line);
+  stroke: none;
+}
+
+.tl {
+  top: -1px;
+  left: -1px;
+}
+
+.tr {
+  top: -1px;
+  right: -1px;
+  transform: scaleX(-1);
+}
+
+.bl {
+  bottom: -1px;
+  left: -1px;
+  transform: scaleY(-1);
+}
+
+.br {
+  bottom: -1px;
+  right: -1px;
+  transform: scale(-1);
+}
+
+.head {
+  position: absolute;
+  top: 0;
+  left: 26px;
+  right: 26px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.legend,
+.serial {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  line-height: 1;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: var(--plate-bg);
+  padding: 2px 8px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.legend {
+  color: var(--plate-line);
+}
+
+.serial {
+  color: var(--gold);
+}
+
+.night .serial {
+  color: var(--gold-on-night);
+}
+
+.seal .legend {
+  color: var(--seal);
+}

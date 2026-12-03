@@ -1,0 +1,121 @@
+.switch {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-bottom: 1px solid var(--ink);
+}
+
+.option {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: 2px;
+  padding: 11px 14px 13px 0;
+  text-align: left;
+  color: var(--ink-2);
+  transition: color 0.2s;
+}
+
+.option + .option {
+  padding-left: 14px;
+  border-left: var(--hair) solid var(--ink-3);
+}
+
+.option::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 4px;
+  background: var(--seal);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.45s var(--ease-out);
+}
+
+.code {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  color: var(--ink-2);
+}
+
+.name {
+  font-size: clamp(15px, 1.5vw, 21px);
+  line-height: 1.1;
+  font-variation-settings: "wght" 450;
+  letter-spacing: 0.005em;
+  white-space: nowrap;
+  /* Type as motion: the name is pressed heavier and tighter when its configuration is live. */
+  transition: font-variation-settings 0.5s var(--ease-press), letter-spacing 0.5s var(--ease-press);
+}
+
+.blurb {
+  margin-top: 3px;
+  font-size: 12px;
+  line-height: 1.35;
+  color: var(--ink-2);
+  max-width: 28ch;
+}
+
+.option[aria-checked="true"] {
+  color: var(--ink);
+}
+
+.option[aria-checked="true"]::after {
+  transform: scaleX(1);
+}
+
+.option[aria-checked="true"] .name {
+  font-variation-settings: "wght" 880;
+  letter-spacing: -0.035em;
+}
+
+.option[aria-checked="true"] .code {
+  color: var(--seal);
+}
+
+@media (hover: hover) {
+  .option:hover {
+    color: var(--ink);
+  }
+
+  .option:not([aria-checked="true"]):hover .name {
+    font-variation-settings: "wght" 650;
+    letter-spacing: -0.015em;
+  }
+}
+
+@media (max-width: 900px) {
+  .blurb {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .switch {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .option {
+    padding: 9px 10px 11px 0;
+    border-bottom: var(--hair) solid var(--ink-3);
+  }
+
+  .option:nth-child(odd) {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .option:nth-child(even) {
+    padding-left: 12px;
+  }
+
+  .option:nth-child(n + 3) {
+    border-bottom: 0;
+  }
+
+  .option::after {
+    height: 3px;
+  }
+}

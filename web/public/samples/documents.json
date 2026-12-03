@@ -1,0 +1,85 @@
+{
+ "_placeholder": true,
+ "_note": "PLACEHOLDER fixture written by web/scripts/make-samples.mjs. Not RBI text, not a measurement. Replace with a real recording.",
+ "total": 6,
+ "items": [
+  {
+   "id": "md-specimen-a",
+   "source_type": "master_direction",
+   "rbi_id": "SPECIMEN-A",
+   "department": "Department of Regulation",
+   "title": "Specimen Master Direction A: Customer due diligence",
+   "reference_no": "SPECIMEN/A/2024",
+   "issued_on": "2024-02-12",
+   "url": "https://www.rbi.org.in/",
+   "pdf_url": null,
+   "fetched_at": "2026-01-01T00:00:00Z",
+   "n_chunks": 4
+  },
+  {
+   "id": "md-specimen-b",
+   "source_type": "master_direction",
+   "rbi_id": "SPECIMEN-B",
+   "department": "Department of Regulation",
+   "title": "Specimen Master Direction B: Interest rate on deposits",
+   "reference_no": "SPECIMEN/B/2023",
+   "issued_on": "2023-08-01",
+   "url": "https://www.rbi.org.in/",
+   "pdf_url": null,
+   "fetched_at": "2026-01-01T00:00:00Z",
+   "n_chunks": 4
+  },
+  {
+   "id": "mc-specimen-c",
+   "source_type": "master_circular",
+   "rbi_id": "SPECIMEN-C",
+   "department": "Financial Inclusion and Development Department",
+   "title": "Specimen Master Circular C: Lending to priority sectors",
+   "reference_no": "SPECIMEN/C/2024",
+   "issued_on": "2024-07-01",
+   "url": "https://www.rbi.org.in/",
+   "pdf_url": null,
+   "fetched_at": "2026-01-01T00:00:00Z",
+   "n_chunks": 4
+  },
+  {
+   "id": "nt-specimen-d",
+   "source_type": "notification",
+   "rbi_id": "SPECIMEN-D",
+   "department": "Department of Regulation",
+   "title": "Specimen Notification D: Digital lending",
+   "reference_no": "SPECIMEN/D/2022",
+   "issued_on": "2022-09-02",
+   "url": "https://www.rbi.org.in/",
+   "pdf_url": null,
+   "fetched_at": "2026-01-01T00:00:00Z",
+   "n_chunks": 4
+  },
+  {
+   "id": "faq-specimen-e",
+   "source_type": "faq",
+   "rbi_id": "SPECIMEN-E",
+   "department": "Department of Payment and Settlement Systems",
+   "title": "Specimen FAQ E: Credit and debit cards",
+   "reference_no": null,
+   "issued_on": "2023-04-21",
+   "url": "https://www.rbi.org.in/",
+   "pdf_url": null,
+   "fetched_at": "2026-01-01T00:00:00Z",
+   "n_chunks": 4
+  },
+  {
+   "id": "md-specimen-f",
+   "source_type": "master_direction",
+   "rbi_id": "SPECIMEN-F",
+   "department": "Department of Supervision",
+   "title": "Specimen Master Direction F: Non-banking financial companies",
+   "reference_no": "SPECIMEN/F/2023",
+   "issued_on": "2023-10-19",
+   "url": "https://www.rbi.org.in/",
+   "pdf_url": null,
+   "fetched_at": "2026-01-01T00:00:00Z",
+   "n_chunks": 4
+  }
+ ]
+}

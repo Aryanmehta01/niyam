@@ -1,0 +1,305 @@
+/* Niyam design tokens. DESIGN.md is the source: these are the only colours in the product. */
+:root {
+  --paper: #f3f1ea;
+  --paper-2: #e9e6dc;
+  --paper-3: #dad6c8;
+  --ink: #0e1a2b;
+  --ink-2: #3a4658;
+  --ink-3: #7c8696;
+  --engrave: #1f3a5f;
+  --seal: #b3261e;
+  --verify: #1c6b4a;
+  --gold: #a6812f;
+  --night: #0b1320;
+  --night-ink: #e8e4d8;
+
+  /* Tints are mixes of the palette, never new hues. */
+  --engrave-12: color-mix(in srgb, var(--engrave) 12%, transparent);
+  --engrave-30: color-mix(in srgb, var(--engrave) 30%, transparent);
+  --seal-10: color-mix(in srgb, var(--seal) 10%, transparent);
+  --verify-12: color-mix(in srgb, var(--verify) 12%, transparent);
+  --gold-20: color-mix(in srgb, var(--gold) 20%, transparent);
+  --ink-08: color-mix(in srgb, var(--ink) 8%, transparent);
+  --night-2: color-mix(in srgb, var(--night-ink) 7%, var(--night));
+  --night-3: color-mix(in srgb, var(--night-ink) 16%, var(--night));
+  --night-ink-2: color-mix(in srgb, var(--night-ink) 68%, var(--night));
+  --night-ink-3: color-mix(in srgb, var(--night-ink) 54%, var(--night));
+  /* The palette colours lifted for use on --night (AA on the dark surface). */
+  --seal-on-night: color-mix(in srgb, var(--seal) 62%, var(--night-ink));
+  --verify-on-night: color-mix(in srgb, var(--verify) 48%, var(--night-ink));
+  --gold-on-night: color-mix(in srgb, var(--gold) 78%, var(--night-ink));
+  --engrave-on-night: color-mix(in srgb, var(--engrave) 42%, var(--night-ink));
+
+  --ui: var(--font-ui), "Helvetica Neue", Arial, sans-serif;
+  --read: var(--font-read), "Iowan Old Style", Georgia, serif;
+  --mono: var(--font-mono), ui-monospace, "SF Mono", Menlo, monospace;
+  --deva: var(--font-deva), "Kohinoor Devanagari", "Noto Serif Devanagari", serif;
+
+  --hair: 1px;
+  --rule: var(--hair) solid var(--ink);
+  --rule-soft: var(--hair) solid var(--paper-3);
+
+  --gutter: clamp(16px, 4.2vw, 64px);
+  --gap: clamp(14px, 1.7vw, 28px);
+  --header-h: 60px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-press: cubic-bezier(0.3, 0, 0.1, 1);
+
+  color-scheme: light;
+}
+
+@media (min-resolution: 2dppx) {
+  :root {
+    --hair: 0.5px;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-padding-top: calc(var(--header-h) + 24px);
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--ui);
+  font-size: 15px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+main {
+  flex: 1;
+  display: block;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ol,
+ul,
+dl,
+dd,
+figure,
+blockquote {
+  margin: 0;
+  padding: 0;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+}
+
+button {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+img,
+svg,
+canvas {
+  display: block;
+}
+
+::selection {
+  background: var(--engrave);
+  color: var(--paper);
+}
+
+:focus {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--seal);
+  outline-offset: 3px;
+}
+
+/* ---------- layout primitives ---------- */
+
+.wrap {
+  width: 100%;
+  max-width: 1680px;
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--gap);
+}
+
+/* ---------- type primitives ---------- */
+
+.micro {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  line-height: 1.4;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+.mono {
+  font-family: var(--mono);
+  letter-spacing: 0;
+}
+
+.read {
+  font-family: var(--read);
+  font-optical-sizing: auto;
+}
+
+.deva {
+  font-family: var(--deva);
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.display {
+  font-family: var(--ui);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 0.92;
+}
+
+/* Tabular figures only where numbers line up: in the UI face `tnum` also widens punctuation. */
+.tnum {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.link {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 100% var(--hair);
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  padding-bottom: 1px;
+  transition: background-size 0.35s var(--ease-out), color 0.2s;
+}
+
+@media (hover: hover) {
+  .link:hover {
+    color: var(--seal);
+    background-size: 0% var(--hair);
+    background-position: 100% 100%;
+  }
+}
+
+/* Type as motion: a headline arrives light and wide, then is pressed to its weight. */
+@keyframes press {
+  from {
+    font-variation-settings: "wght" 400;
+    letter-spacing: 0.01em;
+    opacity: 0;
+  }
+  35% {
+    opacity: 1;
+  }
+  to {
+    font-variation-settings: "wght" var(--press-to, 800);
+    letter-spacing: var(--press-track, -0.035em);
+    opacity: 1;
+  }
+}
+
+.press {
+  font-variation-settings: "wght" var(--press-to, 800);
+  letter-spacing: var(--press-track, -0.035em);
+  animation: press 0.9s var(--ease-press) both;
+  animation-delay: var(--press-delay, 0s);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.rise {
+  animation: rise 0.7s var(--ease-out) both;
+  animation-delay: var(--rise-delay, 0s);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.skip {
+  position: absolute;
+  left: var(--gutter);
+  top: -80px;
+  z-index: 100;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 10px 14px;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.skip:focus {
+  top: 8px;
+}

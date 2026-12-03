@@ -1,0 +1,27 @@
+{
+ "_placeholder": true,
+ "_note": "PLACEHOLDER fixture written by web/scripts/make-samples.mjs. Not RBI text, not a measurement. Replace with a real recording.",
+ "id": 119,
+ "document_id": "faq-specimen-e",
+ "ordinal": 2,
+ "heading_path": [
+  "Q12. What is the liability for a lost card?"
+ ],
+ "section_no": null,
+ "text": "[Specimen text, not RBI wording.] Once the loss is reported to the issuer, the cardholder is not liable for any transaction made on the card after that report.",
+ "document": {
+  "id": "faq-specimen-e",
+  "source_type": "faq",
+  "rbi_id": "SPECIMEN-E",
+  "department": "Department of Payment and Settlement Systems",
+  "title": "Specimen FAQ E: Credit and debit cards",
+  "reference_no": null,
+  "issued_on": "2023-04-21",
+  "url": "https://www.rbi.org.in/",
+  "pdf_url": null,
+  "fetched_at": "2026-01-01T00:00:00Z",
+  "n_chunks": 4
+ },
+ "prev": "[Specimen text, not RBI wording.] A request to close a credit card shall be honoured within seven working days, provided all dues have been paid by the cardholder.",
+ "next": "[Specimen text, not RBI wording.] A cardholder shall be given a one-time option to change the billing cycle of a credit card."
+}

@@ -1,0 +1,16 @@
+[
+ {
+  "id": "specimen-run-0001",
+  "created_at": "2026-01-01T00:00:00Z",
+  "label": "specimen",
+  "n_questions": 24,
+  "configs": [
+   "dense",
+   "bm25",
+   "hybrid",
+   "hybrid_rerank"
+  ],
+  "fake": true,
+  "headline": false
+ }
+]
