@@ -1,0 +1,16 @@
+# Used only if someone builds with backend/ as the context (`docker build backend/`).
+# The supported build uses the repo root as context; see backend/Dockerfile.dockerignore
+# (an allow-list, so .venv, data/ and every *.nosync directory are already excluded there).
+.venv
+.venv.nosync
+*.nosync
+**/*.nosync
+data
+**/__pycache__
+**/*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+tests/
+.env
+.env.*

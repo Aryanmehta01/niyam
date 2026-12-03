@@ -1,0 +1,199 @@
+# Niyam local stack: Postgres 18 + pgvector, the API, the web app.
+#
+#   docker compose up -d --wait db api web          # db -> migrate (one-shot) -> api -> web
+#   docker compose --profile ingest run --rm ingest all --limit 20   # small corpus into the compose DB
+#   docker compose restart api                      # pick up a new corpus (BM25 rebuilt on start)
+#   scripts/smoke.sh http://localhost:8001          # contract check once everything is healthy
+#
+# Host ports default to 5433 (db), 8001 (api) and 3001 (web) so the stack runs next to `make dev`
+# (8000/3000) and Homebrew Postgres (5432). The web bundle and the API's CORS list follow API_PORT /
+# WEB_PORT; NEXT_PUBLIC_API_BASE and CORS_ORIGINS from .env are for `make dev` and are NOT used here.
+# Containers always use the compose `db`, never the host database in .env's DATABASE_URL.
+#
+# Data: ingest artefacts (crawl cache, processed docs, BM25 index) go to the `niyam-data` named volume,
+# isolated from the host's ./data. Set NIYAM_DATA=./data to share the host directory instead (it then
+# overwrites host artefacts, and on Linux ./data must be writable by uid 10001).
+#
+# Resource limits fit a 3 GB Colima VM (`colima start --cpu 2 --memory 3`).
+
+name: niyam
+
+x-backend-env: &backend-env
+  DATABASE_URL: postgresql://niyam:${POSTGRES_PASSWORD:-niyam}@db:5432/niyam
+  LLM_PROVIDER: ${LLM_PROVIDER:-gemini}
+  GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+  ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+  LLM_MODEL: ${LLM_MODEL:-}
+  JUDGE_MODEL: ${JUDGE_MODEL:-}
+  LLM_RPM: ${LLM_RPM:-10}
+  EMBEDDING_MODEL: ${EMBEDDING_MODEL:-BAAI/bge-small-en-v1.5}
+  RERANKER_MODEL: ${RERANKER_MODEL:-Xenova/ms-marco-MiniLM-L-6-v2}
+  LEXICAL_BACKEND: ${LEXICAL_BACKEND:-bm25s}
+  DEFAULT_CONFIG: ${DEFAULT_CONFIG:-hybrid_rerank}
+  # ABSTAIN_THRESHOLD is deliberately not passed: an empty value fails Settings validation (float),
+  # and unset means "use the calibrated value shipped with the eval run". Add it here to override.
+  CORS_ORIGINS: ${DOCKER_CORS_ORIGINS:-http://localhost:${WEB_PORT:-3001}}
+  RATE_LIMIT_PER_MINUTE: ${RATE_LIMIT_PER_MINUTE:-30}
+  LOG_LEVEL: ${LOG_LEVEL:-INFO}
+  CONTEXT_TWIN_CAP: ${CONTEXT_TWIN_CAP:-2}
+  # Match the api CPU limit below (default would be min(4, host CPUs)).
+  NIYAM_ONNX_THREADS: ${NIYAM_ONNX_THREADS:-2}
+  # Models are baked into the image at /models; the named volume below is seeded from the image on
+  # first use and keeps any extra model you try locally, so allow downloads here (prod sets 1).
+  HF_HUB_OFFLINE: ${HF_HUB_OFFLINE:-0}
+
+x-backend: &backend
+  image: niyam-api:${NIYAM_TAG:-local}
+  build:
+    context: .
+    dockerfile: backend/Dockerfile
+  environment: *backend-env
+  volumes:
+    - model-cache:/models
+    # Crawl cache, processed docs and the BM25 index (see the header for NIYAM_DATA).
+    - ${NIYAM_DATA:-niyam-data}:/app/data
+  init: true
+
+services:
+  db:
+    image: pgvector/pgvector:0.8.7-pg18-trixie@sha256:ab49524d18df7200b74ac9a475e1db6297fc1eb57da4c214c63d10ecc4b754fa
+    environment:
+      POSTGRES_USER: niyam
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-niyam}
+      POSTGRES_DB: niyam
+    # Small-VM tuning; maintenance_work_mem speeds up the HNSW build during ingest.
+    command:
+      - postgres
+      - -c
+      - shared_buffers=128MB
+      - -c
+      - maintenance_work_mem=256MB
+      - -c
+      - max_connections=40
+      - -c
+      - effective_cache_size=384MB
+    volumes:
+      # Postgres 18 images keep PGDATA at /var/lib/postgresql/18/docker; mount the parent.
+      - pgdata:/var/lib/postgresql
+    ports:
+      # 5433 on the host so it never collides with Homebrew postgresql@18 on 5432.
+      - "127.0.0.1:${DB_PORT:-5433}:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U niyam -d niyam -h 127.0.0.1"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 10s
+    shm_size: 128mb
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 512M
+    restart: unless-stopped
+
+  # One-shot: applies backend/niyam/db/schema.sql (idempotent). Runs on every `up` before the API;
+  # it is deliberately not behind a profile so `api` can depend on it.
+  migrate:
+    <<: *backend
+    command: ["python", "-m", "niyam.db.migrate"]
+    volumes: []
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: "no"
+    healthcheck:
+      disable: true
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 256M
+
+  # One-shot, opt-in: `docker compose --profile ingest run --rm ingest [stage] [--limit N]`.
+  ingest:
+    <<: *backend
+    profiles: ["ingest"]
+    entrypoint: ["python", "-m", "niyam.ingest"]
+    command: ["all"]
+    depends_on:
+      db:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    restart: "no"
+    healthcheck:
+      disable: true
+    deploy:
+      resources:
+        limits:
+          cpus: "2.0"
+          memory: 1536M
+
+  api:
+    <<: *backend
+    ports:
+      - "127.0.0.1:${API_PORT:-8001}:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - >-
+          import sys, urllib.request;
+          r = urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=4);
+          sys.exit(0 if r.status == 200 else 1)
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      # Covers model warm-up plus the BM25 build from Postgres on boot.
+      start_period: 120s
+    stop_grace_period: 30s
+    deploy:
+      resources:
+        limits:
+          cpus: "2.0"
+          # Measured peak RSS of embedder + reranker under the serving workload: ~0.8 GB.
+          memory: 1536M
+    restart: unless-stopped
+
+  web:
+    image: niyam-web:${NIYAM_TAG:-local}
+    build:
+      context: ./web
+      dockerfile: Dockerfile
+      args:
+        # Inlined into the browser bundle at build time: the browser talks to the API directly.
+        NEXT_PUBLIC_API_BASE: ${DOCKER_API_BASE:-http://localhost:${API_PORT:-8001}}
+    environment:
+      HOSTNAME: 0.0.0.0
+      PORT: "3000"
+      NODE_ENV: production
+    ports:
+      - "127.0.0.1:${WEB_PORT:-3001}:3000"
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+    init: true
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 384M
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  model-cache:
+  niyam-data:

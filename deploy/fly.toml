@@ -1,0 +1,72 @@
+# Fly.io config for the Niyam API. Deploy from the REPO ROOT with `make deploy-fly`.
+# Secrets (never in this file): fly secrets set DATABASE_URL=... GEMINI_API_KEY=... --config deploy/fly.toml
+# Full walkthrough: docs/DEPLOY.md
+
+app = "niyam-api"            # change to your globally unique app name
+primary_region = "sin"       # Singapore: closest Fly region to India (no Mumbai region); Neon aws-ap-southeast-1 is co-located
+
+# uvicorn drains in-flight requests (incl. SSE answer streams) for up to 25 s on SIGTERM.
+kill_signal = "SIGTERM"
+kill_timeout = 30
+
+# Headroom for the ONNX runtime's arena on a cold, first rerank; RAM stays the real budget.
+swap_size_mb = 512
+
+# The Dockerfile and ignore file are passed as flags relative to the repo root (see `make deploy-fly`):
+#   fly deploy . --config deploy/fly.toml --dockerfile backend/Dockerfile \
+#     --ignorefile backend/Dockerfile.dockerignore --ha=false
+# (Kept out of [build] because flyctl's resolution of relative [build] paths for a config file in a
+# subdirectory is not documented; flags relative to the working directory are unambiguous.)
+
+[deploy]
+  # Schema is idempotent; runs in a temporary machine from the new image before it takes traffic.
+  release_command = "python -m niyam.db.migrate"
+  release_command_timeout = "5m"
+  strategy = "rolling"
+
+[env]
+  LOG_LEVEL = "INFO"
+  LLM_PROVIDER = "gemini"
+  DEFAULT_CONFIG = "hybrid_rerank"
+  LEXICAL_BACKEND = "bm25s"
+  LLM_RPM = "10"
+  RATE_LIMIT_PER_MINUTE = "20"
+  # CORS_ORIGINS is set with `fly secrets set CORS_ORIGINS=https://<your-app>.vercel.app` (not secret,
+  # but secrets apply with a restart instead of a rebuild). Exact origins, comma-separated.
+  # Only Fly's proxy can reach the machine, so trust its X-Forwarded-For for per-IP rate limits.
+  FORWARDED_ALLOW_IPS = "*"
+  WEB_CONCURRENCY = "1"
+  NIYAM_ONNX_THREADS = "1"   # shared-cpu-1x has one vCPU
+  HF_HUB_OFFLINE = "1"
+
+[http_service]
+  internal_port = 8000
+  force_https = true
+  # Scale to zero when idle; the first request after idle pays the cold start (docs/DEPLOY.md).
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+
+  [http_service.concurrency]
+    type = "requests"
+    # The reranker is CPU-bound: past a handful of concurrent asks, start a second machine.
+    soft_limit = 8
+    hard_limit = 25
+
+  [[http_service.checks]]
+    grace_period = "60s"     # model load + warm-up + BM25 build from Postgres
+    interval = "30s"
+    method = "GET"
+    timeout = "5s"
+    path = "/api/health"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  # Measured on the dev Mac: ~0.8 GB peak RSS for embedder + reranker under the serving workload,
+  # before the BM25 index and request buffers. 1gb is too tight; 2gb leaves headroom. Scale-to-zero
+  # means you pay for this only while a machine is running.
+  memory = "2gb"
+
+[[restart]]
+  policy = "on-failure"
+  retries = 5

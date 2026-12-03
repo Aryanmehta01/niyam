@@ -1,0 +1,20 @@
+# Ignore file for backend/Dockerfile, whose build context is the REPO ROOT.
+# BuildKit uses <Dockerfile>.dockerignore in preference to <context>/.dockerignore.
+# Fly: `ignorefile` in deploy/fly.toml points here. Allow-list style: ignore everything,
+# then re-include only what the image needs.
+*
+!backend/pyproject.toml
+!backend/uv.lock
+!backend/niyam/
+!scripts/prefetch_models.py
+!evals/
+
+# Never ship caches or secrets even if re-included above.
+**/__pycache__
+**/*.pyc
+**/.env
+**/.env.*
+evals/cache/
+**/.venv
+**/.venv.nosync
+**/node_modules

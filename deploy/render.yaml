@@ -1,0 +1,64 @@
+# Render Blueprint for the Niyam API (alternative to Fly). In the Render dashboard:
+# New > Blueprint > pick this repo > Blueprint file path: deploy/render.yaml
+# Secrets marked `sync: false` are prompted for once at creation.
+# The database stays on Neon (see docs/DEPLOY.md); a Render Postgres block is included but commented
+# out because the smallest Render Postgres (256 MB RAM) is tight for HNSW + pgvector.
+
+services:
+  - type: web
+    name: niyam-api
+    runtime: docker
+    region: singapore
+    # 512 MB plans cannot hold both ONNX models (~0.8 GB measured peak). 1c-2g is the smallest fit.
+    plan: 1c-2g
+    dockerContext: .
+    dockerfilePath: ./backend/Dockerfile
+    healthCheckPath: /api/health
+    autoDeployTrigger: checksPass
+    preDeployCommand: python -m niyam.db.migrate
+    numInstances: 1
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
+      - key: LLM_PROVIDER
+        value: gemini
+      - key: DEFAULT_CONFIG
+        value: hybrid_rerank
+      - key: LEXICAL_BACKEND
+        value: bm25s
+      - key: LLM_RPM
+        value: "10"
+      - key: RATE_LIMIT_PER_MINUTE
+        value: "20"
+      - key: LOG_LEVEL
+        value: INFO
+      # Render's proxy is the only client of the container.
+      - key: FORWARDED_ALLOW_IPS
+        value: "*"
+      - key: WEB_CONCURRENCY
+        value: "1"
+      # 1c-2g has one CPU, but the container sees the host's CPU count.
+      - key: NIYAM_ONNX_THREADS
+        value: "1"
+      - key: UVICORN_PORT
+        value: "8000"
+      - key: PORT
+        value: "8000"
+      - key: HF_HUB_OFFLINE
+        value: "1"
+
+# databases:
+#   - name: niyam-db
+#     plan: 0.5c-1g
+#     region: singapore
+#     postgresMajorVersion: "18"
+#     databaseName: niyam
+#     user: niyam
+#     ipAllowList: []      # only Render services can connect
+# ...and replace DATABASE_URL above with:
+#   - key: DATABASE_URL
+#     fromDatabase: { name: niyam-db, property: connectionString }
